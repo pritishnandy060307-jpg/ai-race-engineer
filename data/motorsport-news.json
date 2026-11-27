@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T11:07:25.177Z",
+  "lastUpdated": "2026-11-27T21:15:55.309Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,136 @@
     }
   ],
   "items": [
+    {
+      "id": "3e9bc14a9e4406",
+      "title": "F1 – Antonelli leads Mercedes one-two in disrupted Qatar FP2",
+      "summary": "Sport news Kimi Antonelli continued Mercedes’ strong start to the Qatar Grand Prix weekend by topping the second free practice session at Lusail International Circuit, ahead of team-mate George Russell and McLaren’s Lando Norris, as two red flags disrupted the evening’s running. With FP2 taking place under the lights at 20:00 local time, the cooler conditions offered a more representative picture of the track ahead o",
+      "link": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-disrupted-qatar-fp2",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T18:52:00.000Z"
+    },
+    {
+      "id": "a154c2a150e3b7",
+      "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
+      "summary": "Kimi Antonelli has swept Friday's running at Formula 1's Qatar Grand Prix in Doha after topping a second practice session that was interrupted by two red flags. Second practice in the cooler evening conditions presented more relevant conditions ahead of Saturday's qualifying session around the same time, with the track temperatures around 10 degrees lower than the afternoon's sweltering FP1 ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-27T18:20:55.000Z"
+    },
+    {
+      "id": "c4e9ac497e351a",
+      "title": "Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why",
+      "summary": "More than two months after the Formula 1 race at Monza, the result of the Italian Grand Prix has finally been confirmed. Audi believed that Racing Bulls driver Yuki Tsunoda – who was given the opportunity to stand in following Isack Hadjar's wrist injury and Liam Lawson's subsequent promotion – deserved a penalty for a potential restart infringement. Following Charles Leclerc's heavy ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878359/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-27T17:58:05.000Z"
+    },
+    {
+      "id": "8c4100ced9f6f0",
+      "title": "FIA details F1 engine freeze and imposes testing restrictions ahead of V8 return",
+      "summary": "Formula 1 manufacturers will no longer be allowed to work on the current generation of power units from mid-2028, the FIA's single-seater director Nikolas Tombazis has revealed in an exclusive interview with Autosport. First revealed by Autosport over the Las Vegas Grand Prix weekend, the measure is intended to prevent manufacturers from having to work on two projects simultaneously and also ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXbRdK2/s6/arvid-lindblad-racing-bulls-la-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T17:14:37.000Z"
+    },
+    {
+      "id": "9b6d225909f0ee",
+      "title": "F1 - 2026 Qatar Grand Prix - Friday Press Conference Transcript",
+      "summary": "Sport news TEAM REPRESENTATIVES - Laurent MEKIES (Red Bull), Ayao KOMATSU (Haas), James VOWLES (Williams) Q: Why don’t we start with the man in the middle? Ayao, please. You’ve announced Ollie for 2027. Just how much of a relief is it to get that across the line, and what do you think he can achieve next year? Ayao KOMATSU: Yes, like I’ve been saying, it was always our intention. We always wanted to continue with Oll",
+      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T16:24:00.000Z"
+    },
+    {
+      "id": "e4b4d65b7541e6",
+      "title": "MotoGP Valencia GP: Marquez ends first day of final MotoGP weekend on top",
+      "summary": "Marc Marquez shook off the emotion of his retirement announcement to break the lap record on his way to the fastest time of Friday afternoon's Practice session. The factory Ducati rider set up a straightforward passage into Q2 by registering a 1m28.483s lap with under two minutes remaining. That time was almost half a second faster than the existing lap record, which Marco Bezzecchi had set ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marquez-ends-first-day-of-final-motogp-weekend-on-top/10878289/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNVAX2/s6/marc-marquez-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-27T15:31:21.000Z"
+    },
+    {
+      "id": "907f1c7c774f9a",
+      "title": "FIA World Cup winner Q&A: Kenzo Craigie",
+      "summary": "Sport news How great does it feel to be a winner in Macau? “It’s an amazing feeling, it’s incredible, I’m really happy and I can’t thank the team enough. On Thursday [after I crashed] I probably wouldn’t have expected this, probably my hopes were just a top three result. It all changed after yesterday with [the Qualification Race win and] everyone having a big moment in the first couple of laps and we were able to ca",
+      "link": "https://www.fia.com/news/fia-world-cup-winner-qa-kenzo-craigie",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T15:04:00.000Z"
+    },
+    {
+      "id": "862075fd6db220",
+      "title": "F1 – Antonelli leads Mercedes one-two in Qatar opening practice",
+      "summary": "Sport news Kimi Antonelli set the pace in Free Practice 1 for the 2026 FIA Formula 1 Qatar Grand Prix, beating Mercedes team-mate George Russell by half a second despite setting his best time on harder compound tyres then the Briton. The newly crowned World Champion posted a best time of 1:23.217 to finish 0.507 seconds clear of Russell, with Isack Hadjar putting Red Bull in third as the teams faced a markedly differ",
+      "link": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-qatar-opening-practice",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T15:03:00.000Z"
+    },
+    {
+      "id": "3692539fdc480a",
+      "title": "F1 Qatar GP: Antonelli leads Russell in opening practice",
+      "summary": "Newly crowned world champion Kimi Antonelli has comfortably topped first practice at Formula 1's Qatar Grand Prix, holding off Mercedes team-mate George Russell as drivers grappled with the tricky Lusail circuit. One week on from the high-speed drag race on the streets of Las Vegas, drivers and teams were facing a completely different challenge as they sampled the high downforce motorcycle ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp1-report-10878259/10878259/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T14:39:27.000Z"
+    },
+    {
+      "id": "05d27c26e17e46",
+      "title": "Who will replace Marquez at Ducati?",
+      "summary": "Now that Marc Marquez has announced his retirement from MotoGP, following the bombshell news this Friday in Valencia, Ducati will have to find a rider to take his place. The task facing the Italian manufacturer will not be easy at all, as it involves replacing a 10-time world champion at a time when the season is almost over and all the positions on the 2027 grid are completely filled. Read ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/who-will-replace-marc-marquez-at-ducati/10878225/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2eZxjOmY/s6/fermin-aldeguer-gresini-racing.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-27T13:28:50.000Z"
+    },
+    {
+      "id": "24e4e1c3ab969b",
+      "title": "A retirement in true Marc Marquez style",
+      "summary": "Marc Marquez's retirement announcement was entirely in keeping with a unique personality, one that is fundamental to understanding the achievements of one of the greatest sporting figures of all time, and whose departure leaves an irreplaceable void in MotoGP. In an age dominated by artificial intelligence and supercomputers, Marquez opted for a simple message written on five white cards to ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/a-retirement-in-true-marc-marquez-style/10878220/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0kZXbwv6/s6/marc-marquez-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-27T13:24:39.000Z"
+    },
+    {
+      "id": "7ef82ab1e9bc6f",
+      "title": "Marquez explains decision behind shock MotoGP retirement",
+      "summary": "Marc Marquez has opened up on his sudden decision to retire from MotoGP, admitting his compromised physical state left him at the “limit” in 2026. Having announced that he will hang up his helmet at the end of this weekend’s Valencia Grand Prix finale, Marquez held a special press conference at Circuit Ricardo Tormo to discuss the reasons behind his decision to call time on his ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/marquez-explains-decision-behind-shock-motogp-retirement/10878190/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0JXRDQRY/s6/marc-marquez-ducati-team.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-27T12:42:58.000Z"
+    },
+    {
+      "id": "2233f8664ca482",
+      "title": "Sainz proposes intriguing DRS solution for F1 2030",
+      "summary": "With F1 close to signing off on the overarching tenets of its 2030 return to V8 power units, some of its leading drivers have fleshed out ideas of how to make those into a compelling product. F1 is set to move to all-new turbo V8 engines in 2030, with a smaller electric unit of up to 200kW and sustainable fuel. That should make engines simpler, cheaper and lighter, and therefore reduce the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YN7vBrV6/s6/carlos-sainz-williams-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T11:48:18.000Z"
+    },
     {
       "id": "06dca5df34f6cf",
       "title": "Honda can't find an issue after Fernando Alonso's intriguing \"broken engine\" radio message",
@@ -792,136 +922,6 @@
       "source": "Autosport F1",
       "category": "Engineering",
       "publishedAt": "2026-11-20T01:43:05.000Z"
-    },
-    {
-      "id": "0a240d54662e7e",
-      "title": "Nike joins F1 as apparel partner",
-      "summary": "Athletic apparel giant Nike has joined F1 as its official partner and uniform supplier, taking over from Puma at the start of 2027. As was long rumoured, Nike will start supplying F1 personnel with apparel and footwear from the start of next season, a partnership that also extends to F1 Academy, which had both been using Puma kit until this year. The athletic company will also come up with ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/nike-joins-f1-as-apparel-partner/10875757/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7zEMP6/s6/nike-x-formula-1.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-20T00:24:50.000Z"
-    },
-    {
-      "id": "2afe775fd53698",
-      "title": "FIA to phase in full-time F1 stewards from 2027",
-      "summary": "The consistency of stewards’ decisions has been a topic of discussion in the Formula 1 paddock for years. While the complexity of the sporting regulations and racing guidelines is one factor, another question keeps coming up: would a permanent panel of stewards improve consistency? From 2027, the FIA will take a step in that direction. The governing body announced on Thursday that it will ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/fia-to-introduce-full-time-f1-stewards-from-2027-to-improve-consistency/10875719/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QerjAY/s6/start-action-3.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-19T21:01:44.000Z"
-    },
-    {
-      "id": "312cd43948d3b7",
-      "title": "Hamilton insists there are no \"trust\" problems at Ferrari",
-      "summary": "Lewis Hamilton has insisted there are zero “trust” problems at Ferrari despite him overruling strategic calls becoming a repeated occurrence across recent Formula 1 grands prix. The seven-time world champion has ignored calls to pit in two of the last four rounds - Singapore and Brazil - with both backfiring on the Scuderia driver. In Singapore he elected to keep track position under a ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/lewis-hamilton-insists-there-are-no-trust-problems-at-ferrari/10875609/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68VwM4l2/s6/lewis-hamilton-ferrari.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-19T11:49:02.000Z"
-    },
-    {
-      "id": "a51125d329eb64",
-      "title": "Who has the best F1 power unit: Red Bull or Mercedes? Russell shares interesting theory",
-      "summary": "The Las Vegas Grand Prix promises to be an interesting challenge for Formula 1 teams in several respects, arguably even more so than in previous years. With the 2026 cars producing less downforce and relying on active aerodynamics, getting temperature into the Pirelli tyres – and, given the long straights, keeping it there – promises to be even more difficult than before. According to newly ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/who-has-the-best-f1-power-unit-red-bull-or-mercedes-russell-shares-interesting-theory/10875591/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0rVPwaJ0/s6/max-verstappen-red-bull-racing.jpg",
-      "source": "Autosport F1",
-      "category": "Engineering",
-      "publishedAt": "2026-11-19T10:47:32.000Z"
-    },
-    {
-      "id": "3ece7f3f6abab6",
-      "title": "Honda reveals key F1 power unit change for 2027",
-      "summary": "Immediately after the Brazilian Grand Prix, Honda was still unable to fully explain Lance Stroll's DNF. The Canadian was forced to retire for the 14th time, equalling the all-time record for the most retirements in a single Formula 1 season. Ahead of the race weekend in Las Vegas, Honda has gathered more information about the battery failure, with chief engineer Shintaro Orihara explaining when ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/honda-reveals-key-f1-power-unit-change-for-2027/10875538/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2jEAyEN0/s6/lance-stroll-aston-martin-raci-3.jpg",
-      "source": "Autosport F1",
-      "category": "Engineering",
-      "publishedAt": "2026-11-19T07:57:39.000Z"
-    },
-    {
-      "id": "2ab3e60aa04bc2",
-      "title": "Why Verstappen's ideal F1 rules would make some circuits off-limits",
-      "summary": "Although the FIA's announcement was only online for five minutes, there is no doubt in the paddock that V8 engines will return to Formula 1. An agreement in principle has been reached on a 2.1-litre turbocharged V8 with a smaller electrical component, which is set to be introduced in 2030 rather than 2031. Max Verstappen is one of the biggest critics of the current regulations and therefore one ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNGqZ2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-19T06:00:15.000Z"
-    },
-    {
-      "id": "d4ba8ddf73cb76",
-      "title": "Alonso won't stay for V8 return: \"F1 has lost 16 years of pure racing\"",
-      "summary": "Although the FIA's formal confirmation on Tuesday was only online for a few minutes before being temporarily taken down again, it is clear to everyone in the paddock that V8 engines will return to Formula 1. The agreement in principle involves a 2.1-litre turbocharged V8 – with the turbo being particularly important for Audi and Honda – and a significantly smaller electrical component. The ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/alonso-wont-stay-for-v8-return-f1-has-lost-16-years-of-pure-racing/10875426/",
-      "image": "https://cdn-1.motorsport.com/images/amp/63QaODg2/s6/fernando-alonso-aston-martin-r-2.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-19T03:53:45.000Z"
-    },
-    {
-      "id": "c598b7560a0e76",
-      "title": "Cadillac retaining Bottas for F1 2027 is the logical move",
-      "summary": "The longest-running contract saga of the Formula 1 season is now at an end. Not that it has been blockbuster material, since it revolves around a team struggling to lift itself from the back of the grid. Still, the easy option for Cadillac F1's stakeholders would have been to throw Valtteri Bottas under the bus after a year in which he has been outqualified by team-mate Sergio Perez 11-9 – ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/cadillac-retaining-bottas-for-f1-2027-is-the-logical-move/10875337/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2eZgEAjY/s6/valtteri-bottas-cadillac-racin-3.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-18T20:01:35.000Z"
-    },
-    {
-      "id": "ce9f10ce0cc79c",
-      "title": "Cadillac completes F1 2027 driver pairing",
-      "summary": "Incumbent Valtteri Bottas will remain with the Cadillac Formula 1 team through 2027 after the US-owned team decided against fast-tracking American test driver Colton Herta to a race seat. Bottas will stay on board with Cadillac alongside Sergio Perez as initially planned, with both race-winning veterans having signed a multi-year deal when they initially joined F1's 11th team. But after ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6DGqnGVY/s6/valtteri-bottas-cadillac-racin-2.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-18T20:01:11.000Z"
-    },
-    {
-      "id": "2713511c9f6232",
-      "title": "F1 to showcase driver health data in new partnership",
-      "summary": "Formula 1 has signed a deal with wearables company WHOOP which will see a number of drivers wear the company's health trackers and showcase their data on the TV broadcasts in 2027. WHOOP will become an Official Partner of F1 in a deal that will see an increasing number of drivers start wearing tech bracelets provided by the company while inside the car. Per F1's plans, that data such as heart ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-announces-new-partnership-with-whoop/10875346/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2y7Q83g6/s6/ahmed-domenicali.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-18T17:39:21.000Z"
-    },
-    {
-      "id": "46b462828ced5c",
-      "title": "The factors behind the abortive 2030 F1 rules announcement",
-      "summary": "Famously, when the papal conclave gathers to elect a new pope, a successful vote is communicated to the huddled masses via smoke from the Sistine Chapel chimney as the chemically impregnated ballot papers are burned: white smoke signifies a decision, black means yet another round of voting. The practice derives from the 13th century, when the cardinals took three years to debate a successor to ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/the-factors-behind-the-abortive-f1-2030-rules-announcement/10875290/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0rVx13O0/s6/stefano-domenicali-mohammed-be-2.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-18T14:08:08.000Z"
-    },
-    {
-      "id": "e97f2ce2f617ef",
-      "title": "What McLaren has learned from a tough 2026 as it aims for a return to glory in 2027",
-      "summary": "McLaren's 2026 Formula 1 season has been characterised by a recovery effort that never quite came to fruition. Yet, team principal Andrea Stella insists the reasons for this are well understood, so he can be optimistic about 2027: \"We are in a completely different place compared to the start of the season,\" he told Autosport. Whenever it seemed to have caught its rivals, McLaren found itself ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-mclaren-has-learned-from-a-tough-f1-2026/10875268/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-2.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-18T13:30:02.000Z"
-    },
-    {
-      "id": "bd7d6203d4ef90",
-      "title": "All the stories that got the Qatar paddock talking",
-      "summary": "F1.com's Mike Seymour looks back on the stories that got the paddock talking ahead of the 2026 Qatar Grand Prix.",
-      "link": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-qatar-paddock-talking.7oePpDkNxzG1j0359UuyOo",
-      "image": "",
-      "source": "Formula 1",
-      "category": "Formula 1",
-      "publishedAt": null
     }
   ]
 }
