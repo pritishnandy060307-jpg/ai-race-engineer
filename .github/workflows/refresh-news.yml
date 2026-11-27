@@ -1,6 +1,10 @@
 name: Refresh motorsport news
 
 on:
+  push:
+    paths:
+      - "scripts/refresh-news.mjs"
+      - ".github/workflows/refresh-news.yml"
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
