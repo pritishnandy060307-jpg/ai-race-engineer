@@ -1,26 +1,927 @@
 {
-  "lastUpdated": null,
+  "lastUpdated": "2026-11-27T11:07:25.177Z",
   "feeds": [
     {
       "name": "Formula 1",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 10
     },
     {
       "name": "FIA",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 10
     },
     {
       "name": "Autosport",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 50
     },
     {
       "name": "Autosport F1",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 50
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "06dca5df34f6cf",
+      "title": "Honda can't find an issue after Fernando Alonso's intriguing \"broken engine\" radio message",
+      "summary": "On his final lap of the Formula 1 Las Vegas Grand Prix, Fernando Alonso called it a day. The two-time world champion locked up at the end of the long straight before telling the team over the radio: “Box, box, broken engine.” In the media pen afterwards, the Spaniard reiterated that something was wrong with the power unit in his Aston Martin: “The engine was down from the beginning of the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878121/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YK15zBk0/s6/fernando-alonso-aston-martin-r.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-27T11:03:47.000Z"
+    },
+    {
+      "id": "ddfb6b0e804375",
+      "title": "MotoGP Valencia GP: Bezzecchi leads retiring Marquez in cold FP1",
+      "summary": "Marco Bezzecchi set the pace in the opening practice for the Valencia Grand Prix, leading the soon-to-be-retiring Marc Marquez. Just before the track action began on a cold but sunny Circuit Ricardo Tormo, Marquez announced his shock decision to retire from MotoGP at the end of the weekend, sending shockwaves down the paddock. Read Also: MotoGPMarquez to retire from MotoGP after ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marco-bezzecchi-leads-marc-marquez-in-cold-fp1/10878165/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9ErjPY/s6/marco-bezzecchi-aprilia-racing.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-27T10:44:41.000Z"
+    },
+    {
+      "id": "869de621b600aa",
+      "title": "F1 drivers go through quizzical exercise in stewarding debate",
+      "summary": "Few matters of day-to-day business in a Formula 1 weekend divide opinion as deeply as stewarding decisions, particularly their consistency. A vocal minority of drivers tend to dominate this debate while others pointedly avoid getting involved. The FIA leaned into this in its annual summit with the drivers, deploying the online quiz platform Kahoot! to solicit a broad spectrum of opinion. It's ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-drivers-go-through-quizzical-exercise-in-stewarding-debate/10878073/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63QaD4b2/s6/gettyimages-2306409943.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-27T10:30:13.000Z"
+    },
+    {
+      "id": "2b06f097884c83",
+      "title": "Cammish commits to NAPA Ford for two more years",
+      "summary": "Leading British Touring Car Championship contender Dan Cammish is to remain with the Alliance Racing-run NAPA Ford squad for the next two seasons. Cammish was third in the championship this season for the second year in succession and fourth in total, and the news means that the 37-year-old Yorkshireman’s collaboration with five-time champion Ash Sutton will extend to at least seven ... Keep reading",
+      "link": "https://www.autosport.com/btcc/news/cammish-commits-to-napa-ford-for-two-more-years/10878141/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6lmAp5x0/s6/cammish-0rl23989.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-27T10:00:07.000Z"
+    },
+    {
+      "id": "2db6c8da5d2546",
+      "title": "Marquez to retire from MotoGP after Valencia GP",
+      "summary": "Newly-crowned 10-time world champion Marc Marquez has announced that he is retiring from MotoGP with immediate effect after this weekend's Valencia Grand Prix. The factory Ducati rider made the shock announcement just minutes before the start of the opening practice session of the weekend on Friday. Marquez had a valid two-year contract with Ducati covering the 2027-28 seasons, having agreed ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/marc-marquez-announces-immediate-retirement-from-motogp-in-bombshell-announcement/10878137/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6lmAKbK0/s6/marc-marquez-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-27T09:48:49.000Z"
+    },
+    {
+      "id": "037cce11792250",
+      "title": "How Rosberg beat Hamilton – and his demons – to clinch F1 world title",
+      "summary": "“My superpower was preparation.” This may not make for a fascinating storyline but perfectly encapsulates how Nico Rosberg surpassed Lewis Hamilton on his way the 2016 Formula 1 world title. You won’t often hear drivers downplay their natural ability, but 10 years on from his triumph with Mercedes, Rosberg was very open about it in the latest Beyond The Grid podcast. He couldn’t ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/how-nico-rosberg-beat-lewis-hamilton-and-his-demon-to-clinch-f1-world-title/10878126/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyxz46/s6/nico-rosberg-mercedes.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-27T09:35:50.000Z"
+    },
+    {
+      "id": "1a5c30a1563563",
+      "title": "Supercars Adelaide: Kostecki boosts title hopes as rivals hit trouble in Race 1",
+      "summary": "Brodie Kostecki has given his Supercars title hopes a considerable boost, after he and Dick Johnson Racing delivered a much-needed and thrilling win in the first-ever Friday Supercars race at the Adelaide 500. The 2023 Supercars champion put his hand up for a second title after starting from fifth before taking the lead in the pit cycle and building a handy lead by mid-race. “They won that ... Keep reading",
+      "link": "https://www.autosport.com/supercars/news/supercars-adelaide-brodie-kostecki-boosts-title-hopes-as-rivals-hit-trouble-in-race-1/10878111/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2eZxjE9Y/s6/ev14-26-021622-mh6-2238.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-27T09:15:15.000Z"
+    },
+    {
+      "id": "014ce735b0f875",
+      "title": "Verstappen to work with new race engineer Tom Hart again at Qatar GP",
+      "summary": "Max Verstappen will be without his regular right-hand man Gianpiero Lambiase this weekend at the Lusail International Circuit. Red Bull had already opted for a rotation system for the latter part of this Formula 1 season, primarily to allow Tom Hart to settle into the role ahead of his expected permanent appointment while Lambiase is still with the team. The initial plan was for Lambiase to ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/verstappen-to-work-with-new-race-engineer-tom-hart-again-at-qatar-gp/10878044/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP74Zm42/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-26T20:02:57.000Z"
+    },
+    {
+      "id": "18aebbc9db6344",
+      "title": "Why Aprilia really wants the MotoGP constructors title, while Ducati could hardly care less",
+      "summary": "MotoGP's long and winding road around the globe finally runs out of puff at Valencia this weekend. With the riders championship already decided in favour of Marc Marquez, the closing round boils down to emotional farewells and competing for scraps. The farewells are layered and varied. At the top level, it's goodbye to Michelin and the 1000cc MotoGP monsters, which get their last hurrah in ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/why-aprilia-really-wants-the-motogp-constructors-title-while-ducati-could-hardly-care-less/10878018/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2QedXMO2/s6/marco-bezzecchi-aprilia-racing.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-26T18:36:10.000Z"
+    },
+    {
+      "id": "95e5281fa483f0",
+      "title": "Ford pays tribute to its legendary GT40 with WEC 2027 hypercar",
+      "summary": "Ford has officially named its upcoming 2027 World Endurance Championship LMDh contender the GT41 - unveiling the car on Thanksgiving Thursday. It was a fittingly American stage for the reveal of the naturally-aspirated V8-powered prototype, with which the Blue Oval aims to echo the historic Le Mans 24 Hours triumphs of its legendary GT40 predecessor. The car broke cover sporting a ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/ford-pays-tribute-to-gt40-with-wec-2027-car/10877998/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2jEAOJk0/s6/ford-gt41-hypercar.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-11-26T18:00:20.000Z"
+    },
+    {
+      "id": "0e530a8fd32374",
+      "title": "Neuville, Fourmaux and Meeke in latest Rally2 test for Hyundai",
+      "summary": "Thierry Neuville, Kris Meeke and Adrien Fourmaux have been testing Hyundai's upgraded Rally2 machine this week as the service park awaits official confirmation of the brand’s 2027 World Rally Championship plans. The Korean marque’s future in the WRC has been a hot topic for several months but amid the uncertainty surrounding its involvement in top-level rallying, it has continued with the ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/neuville-in-latest-rally-2-test-for-hyundai/10878010/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2eZxO7jY/s6/thierry-neuville-martijn-wydae-2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-11-26T17:48:15.000Z"
+    },
+    {
+      "id": "1de0b8221a4b25",
+      "title": "Hamilton convinced Ferrari will \"figure it out\" following Leclerc skirmish",
+      "summary": "Ferrari driver Lewis Hamilton says he is confident that he and team-mate Charles Leclerc will \"figure it out\" following their latest on-track skirmish at last week's Las Vegas Grand Prix. A fortnight on from a costly on-track incident fighting for the lead in Mexico, which drew the ire of team boss Fred Vasseur, history repeated itself when Leclerc was found responsible for contact with ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/hamilton-convinced-ferrari-will-figure-it-out/10877979/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2wlKzmeY/s6/charles-leclerc-ferrari-lewis--2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-26T17:07:17.000Z"
+    },
+    {
+      "id": "e80b4860175d25",
+      "title": "F1 - 2026 Qatar Grand Prix - Thursday Press Conference Transcript",
+      "summary": "Sport news PART ONE – George RUSSELL (Mercedes), Isack HADJAR (Red Bull), Oliver BEARMAN (Haas) Q: Ollie, if we could start with you please. Many congratulations on the new contract, signed and sealed with Haas for 2027. Tell us what it means to have your future finally sorted out. Oliver BEARMAN: Yeah, we got there in the end. Even though it was very, very sure that I would continue with Haas since forever, it's alw",
+      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript",
+      "image": "",
+      "source": "FIA",
+      "category": "Endurance",
+      "publishedAt": "2026-11-26T16:37:00.000Z"
+    },
+    {
+      "id": "39d1cbec59b7e7",
+      "title": "Leclerc furious with integrity being questioned after Hamilton clashes",
+      "summary": "Charles Leclerc was left furious by those ‘questioning his integrity and love for Ferrari’ after yet another clash with Formula 1 team-mate Lewis Hamilton - having urged to find a “solution”. The Ferrari pair have been at loggerheads several times during the second half of the 2026 F1 campaign, clashing at Monza, Zandvoort and Mexico before their latest spat in Las Vegas. Last ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/leclerc-furious-with-integrity-being-questioned-after-hamilton-clashes/10877960/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-26T16:26:29.000Z"
+    },
+    {
+      "id": "c79bc35c3712c6",
+      "title": "Russell stands by Verstappen comments at Las Vegas GP - despite \"amusing\" reaction",
+      "summary": "Two years after their last major spat around this time of the year, George Russell and Max Verstappen clashed again last week in Las Vegas after an impeding incident in free practice. It infuriated the Briton, with Verstappen ruining the Mercedes driver's lap by passing him into the last corner - an unwritten rule that the Dutchman doesn't tend to mind breaking. Russell responded by sending ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/russell-defends-las-vegas-f1-comments/10877940/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5AMMjY/s6/george-russell-mercedes-4.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-26T15:56:53.000Z"
+    },
+    {
+      "id": "bb1460b06a01ab",
+      "title": "HAVE YOUR SAY: FIA AND WRC INVITE FANS TO VOTE FOR THEIR FAVOURITE FIA WRC EVENT OF 2026",
+      "summary": "Sport news The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, is today, in collaboration with WRC Promoter, inviting fans to have their say in determining the winner of the 2026 FIA World Rally Championship (WRC) Event of the Year Award. Fans can cast their vote from Thursday 26th November until Wednesday 2 December a",
+      "link": "https://www.fia.com/news/have-your-say-fia-and-wrc-invite-fans-vote-their-favourite-fia-wrc-event-2026",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-11-26T15:55:00.000Z"
+    },
+    {
+      "id": "225d4b937738c9",
+      "title": "WRC2 star of interest to new WRC constructor for 2027",
+      "summary": "WRC2 event winner Leo Rossel is the latest name on Project Rally One’s driver wish list as it weighs up its options ahead of a maiden World Rally Championship season next year. The tuner operation is planning to field two of its all-new 2027 WRC challengers at January’s Rally Monte Carlo as part of a partial campaign. The Belgium squad is yet to lock in its driver line-up for its debut ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/wrc2-star-of-interest-to-new-wrc-constructor/10877923/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QedbqY/s6/leo-rossel-guillaume-mercoiret-2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-11-26T15:34:18.000Z"
+    },
+    {
+      "id": "9282e8c3e065b2",
+      "title": "Emotional Bagnaia pays tribute to Ducati ahead of Aprilia move",
+      "summary": "Francesco Bagnaia was at a loss for words as he bid farewell to Ducati on the eve of the Valencia Grand Prix - revealing he cannot take part in this weekend’s 2026 MotoGP finale due to a head injury. The three-time world champion was violently thrown off his bike in the Lusail sprint race after being hit by an out-of-control Fermin Aldeguer at the first corner. The Italian was immediately ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/bagnaia-ducati-tribute-ahead-of-motogp-move-to-aprilia/10877906/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKARwVY/s6/francesco-bagnaia-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-26T15:08:59.000Z"
+    },
+    {
+      "id": "b1c7b6b87ddd25",
+      "title": "F1 - 2026 Qatar Grand Prix Preview",
+      "summary": "Sport news FIA Formula One World Championship Formula 1 SEASON 2026 Sport Circuit 1SportFIA Formula One World ChampionshipCircuitSEASON 2026Formula 100 Thursday, November 26, 2026 - 3:00pm Thursday, November 26, 2026 - 3:00pm",
+      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-preview-0",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-26T14:00:00.000Z"
+    },
+    {
+      "id": "7097ff246087d7",
+      "title": "F1 2027 grid: Who will be racing and where?",
+      "summary": "The 2027 Formula 1 grid is now complete following the announcement from Haas that it has retained star youngster Oliver Bearman. But the American squad is also the only team that is altering its driver pairing for next season, as many potentially enthralling storylines failed to materialise. So, here’s a look at the situation. Mercedes: Kimi Antonelli, George Russell George ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-2027-grid-who-will-be-racing-and-where/10847600/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GdKBmOY/s6/rafael-camara-haas-f1-team-lan-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-26T12:13:37.000Z"
+    },
+    {
+      "id": "00c5cc6df93409",
+      "title": "Alonso to not let his age determine F1 retirement",
+      "summary": "Fernando Alonso says he will quit Formula 1 when he feels slow and he doesn’t need to be as fit as a football player to be competitive. Alonso is the most experienced driver in F1’s history, having competed in 23 seasons from 2001 to 2026, and the two-time champion has maintained his involvement well beyond his peers’ retirement age despite his current 245-race winless streak. Read ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/alonso-to-not-let-age-determine-f1-retirement/10877846/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQVmGY/s6/fernando-alonso-aston-martin-r-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-26T10:42:24.000Z"
+    },
+    {
+      "id": "b34b12ae643041",
+      "title": "Excelr8 goes for customer BTCC engine for 2027",
+      "summary": "Tom Ingram’s bid for a third British Touring Car Championship title in 2027 will be powered by a customer TOCA engine. Excelr8 Motorsport, the team with which Ingram has raced since 2021 and won both his crowns, has confirmed its switch to the M-Sport-built powerplant for its squad of four Hyundai i30 N Fastbacks. The news comes as little surprise. Veteran Tom Chilton abandoned the ... Keep reading",
+      "link": "https://www.autosport.com/btcc/news/excelr8-goes-for-customer-btcc-engine-for-2027/10877832/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7AxQe6/s6/tom-ingram-team-vertu.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-26T09:54:56.000Z"
+    },
+    {
+      "id": "9a34fa6c19ebe9",
+      "title": "Haas finally announces Bearman for F1 2027",
+      "summary": "Oliver Bearman will officially stay at Haas for the 2027 Formula 1 season after he and the team finally put pen to paper on a new deal. The American squad announced the renewal on Thursday, meaning the 21-year-old Briton will partner Brazilian rookie Rafael Camara at Haas next season. It means the 2027 grid is now complete ahead of the final two rounds of the 2026 campaign, one in which ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/haas-announce-bearman-f1-2027/10877815/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VwB882/s6/oliver-bearman-haas-f1-team-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-26T09:04:37.000Z"
+    },
+    {
+      "id": "c945339d184ce0",
+      "title": "Williams breaches F1 2025 cost cap, Alpine guilty of procedural violation",
+      "summary": "Williams and Alpine have fallen foul of Formula 1's 2025 cost cap, reaching an Accepted Breach Agreement with the FIA, with Williams incurring a sporting penalty for overspending and Alpine handed a fine. The FIA announced on Wednesday that Williams overspent the 2025 cost cap by £627,000 or 0.48%. The overspend was found to be unintentional through the way the team interpreted the financial ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/williams-breaches-2025-f1-cost-cap-reveals-penalty/10877744/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lLL572/s6/pierre-gasly-alpine-carlos-sai-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-25T16:42:17.000Z"
+    },
+    {
+      "id": "42cf6a4f36beac",
+      "title": "FIA completes its review of compliance with the 2025 FIA Formula 1 Financial Regulations",
+      "summary": "Sport news The review of the Reporting Documentation was a very thorough and intensive process spanning almost eight months. FIA confirms that the review process is particularly time consuming considering both the complexities of the Financial Regulations and the necessity to assess technical aspects (and related cost treatment) of activities of development undertaken by F1 Teams and PU Manufacturers. The FIA confirm",
+      "link": "https://www.fia.com/news/fia-completes-its-review-compliance-2025-fia-formula-1-financial-regulations",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-25T16:00:00.000Z"
+    },
+    {
+      "id": "a763ddd46c7942",
+      "title": "Accepted Breach agreement between Alpine Racing Limited and the FIA for procedural breach of the FIA Formula 1 Financial Regulations for F1 Teams",
+      "summary": "Sport news Alpine Racing Limited (“ALPINE”) was found to have committed a Procedural Breach under the Financial Regulations notwithstanding the fact that its Relevant Costs during the 2025 Reporting Period were below the Cost Cap. The Cost Cap Administration offered ALPINE an Accepted Breach Agreement (“ABA”) to resolve this matter. That offer was accepted by ALPINE. The Cost Cap Administration recognised that ALPINE",
+      "link": "https://www.fia.com/news/accepted-breach-agreement-between-alpine-racing-limited-and-fia-procedural-breach-fia-formula-1",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-25T15:59:00.000Z"
+    },
+    {
+      "id": "4c8ea7b406f2f2",
+      "title": "Accepted breach agreement between Williams Grand Prix Engineering Limited and the FIA for breach of the FIA Formula 1 Financial Regulations for F1 Teams",
+      "summary": "Sport news Williams Grand Prix Engineering Limited (“WGPE”) was found to have unintentionally committed a Minor Overspend Breach and a Procedural Breach under the Financial Regulations, arising out of WGPE’s adoption of a good faith interpretation of the Financial Regulations which has now been resolved further to discussions between WGPE and the FIA. The Cost Cap Administration offered WGPE an Accepted Breach Agreem",
+      "link": "https://www.fia.com/news/accepted-breach-agreement-between-williams-grand-prix-engineering-limited-and-fia-breach-fia",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-25T15:58:00.000Z"
+    },
+    {
+      "id": "7dc98593017593",
+      "title": "FIA announces Moza Racing as official partner of the FIA Esports Global Rally Tour Finals in Shanghai",
+      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced a partnership with MOZA Racing for the FIA Esports Global Rally Tour Finals, in Shanghai, China, during FIA General Assemblies week. The highlight will be a spectacular Grand Final on stage during the FIA Awards on December 12th evening. A",
+      "link": "https://www.fia.com/news/fia-announces-moza-racing-official-partner-fia-esports-global-rally-tour-finals-shanghai",
+      "image": "",
+      "source": "FIA",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-25T15:56:00.000Z"
+    },
+    {
+      "id": "de83d7a4ee1c09",
+      "title": "Injured Bagnaia will miss last GP with Ducati, first MotoGP test with Aprilia",
+      "summary": "Francesco Bagnaia will not be able to say goodbye to Ducati as a rider as injury has ruled him out of both the Valencia Grand Prix and his debut MotoGP test for Aprilia. The Italian, who has taken two world titles and 31 wins with Ducati, suffered a heavy crash on Saturday at the Qatar GP, when Fermin Aldeguer attempted a manoeuvre that ended with Bagnaia hitting the ground violently and ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/embargo-injured-francesco-bagnaia-will-miss-last-gp-with-ducati-first-test-with-aprilia/10877705/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKARwVY/s6/francesco-bagnaia-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-25T15:50:12.000Z"
+    },
+    {
+      "id": "9a2adae251baf9",
+      "title": "What Peugeot had planned for its abandoned 2027 WEC Hypercar",
+      "summary": "The 2027-spec 9X8 LMH was set to offer Peugeot its best chance of becoming a consistent World Endurance Championship frontrunner against some stiff Hypercar competition. The French manufacturer had invested considerable resources into developing a revised version of the car that had fallen short of the expectations set by its predecessor, the 908 LMP1. This would have been the third major ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/what-peugeot-had-planned-for-its-abandoned-2027-wec-hypercar-/10877678/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2wlKkxBY/s6/9x8-2027.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-11-25T15:11:04.000Z"
+    },
+    {
+      "id": "437c3d479a6297",
+      "title": "Top five roles on Motorsport Jobs this week",
+      "summary": "1. McLaren Endurance Racing - Brand Experience Coordinator - Woking McLaren Endurance Racing is recruiting a Brand Experience Coordinator. You will support the planning and delivery of Brand Experience activity across the WEC calendar, including races, tests, hospitality and networking events and coordinate guest logistics including ticketing, accreditation, accommodation, transport and ... Keep reading",
+      "link": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10877698/10877698/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-11-25T14:34:31.000Z"
+    },
+    {
+      "id": "85ce7cdb20732d",
+      "title": "Skoda considers WRC Rally1 update kit for 2027",
+      "summary": "Skoda Motorsport is considering developing a Rally1 kit, enabling its Rally2 car to contest the World Rally Championship top tier next year. New technical regulations for 2027 afford Rally2 manufacturers the opportunity to upgrade their machinery to Rally1 classification through the FIA’s update kit launched in June this year. The kit, costing €7,500, comprises new front bumpers and ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/skoda-considers-wrc-rally1-update-kit-for-2027/10877650/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvMXGY/s6/robert-virves.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-11-25T14:03:21.000Z"
+    },
+    {
+      "id": "dca42972d5b006",
+      "title": "World’s Smartest Driver crowned in Paris | The FIA has announced the winner of its Smart Driving Challenge 2026",
+      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced Alexandre Stricher as the winner of the FIA Smart Driving Challenge 2026 (FIA SDC) following a live, head-to-head final in Paris. Alexandre secured the title of World’s Smartest Driver for the sixth time following a live final against runn",
+      "link": "https://www.fia.com/news/worlds-smartest-driver-crowned-paris-fia-has-announced-winner-its-smart-driving-challenge-2026",
+      "image": "",
+      "source": "FIA",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-25T13:09:00.000Z"
+    },
+    {
+      "id": "b99ae29f86c0d2",
+      "title": "F1 - 2026 Qatar GP Schedule of Press Conferences",
+      "summary": "Sport news DATE TIME DRIVER / TEAM MEMBER Thursday, 26 November 1730hrs 1800hrs Oliver Bearman (Haas) George Russell (Mercedes) Isack Hadjar (Red Bull) Sergio Pérez (Cadillac) Charles Leclerc (Ferrari) Oscar Piastri (McLaren) Friday, 27 November 1830hrs Ayao Komatsu (Haas) Laurent Mekies (Red Bull) James Vowles (Williams) Saturday, 28 November Post-Qualifying Top three fastest drivers Sunday, 29 November Post-Race Fi",
+      "link": "https://www.fia.com/news/f1-2026-qatar-gp-schedule-press-conferences",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-25T11:12:00.000Z"
+    },
+    {
+      "id": "02eda918d85c51",
+      "title": "Opel and Citroen exit is not a betrayal of Formula E, but a major blow at the worst possible time",
+      "summary": "What many had feared has unfortunately come to pass. In light of the substantial financial hole that emerged at the end of 2025 and the losses recorded in the third quarter of this year, Stellantis has decided to close almost all of its programmes, including those in Formula E, which at the end of 2027 will lose Citroen and Opel. However, it is important to understand that this decision goes ... Keep reading",
+      "link": "https://www.autosport.com/formula-e/news/opel-and-citroen-exit-is-not-a-betrayal-of-formula-e-but-a-major-blow-at-the-worst-possible-time/10877649/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKA31DY/s6/citroen-racing-citroen-e-cx-2.jpg",
+      "source": "Autosport",
+      "category": "Formula E",
+      "publishedAt": "2026-11-25T11:04:50.000Z"
+    },
+    {
+      "id": "d62df87d5b2779",
+      "title": "Browning reveals hardest aspect of maiden Super Formula season",
+      "summary": "Williams Formula 1 reserve driver Luke Browning says getting up to speed on new circuits was the hardest aspect of his Super Formula season, as he sealed the Rookie of the Year title. Driving for the Toyota-powered Kondo Racing squad, Browning concluded his first campaign in the Japanese single-seater series 13th overall with a pair of fourth-place finishes at Motegi and Suzuka as his best ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877643/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0ZqAezM6/s6/luke-browning-realize-kondo-ra.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-25T10:50:43.000Z"
+    },
+    {
+      "id": "37340f1d462730",
+      "title": "Six ways Marquez outgunned Aprilia to the 2026 MotoGP title",
+      "summary": "For a rider who could always win on raw speed, Marc Marquez had to become creative both on and off the track to compensate for his physical limitations in MotoGP this year. Winning the 2026 MotoGP title required the Ducati star to become more strategic than ever, both in how he attacked race weekends and how he conducted himself away from the track. This continuous pursuit of ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/six-ways-marc-marquez-outgunned-aprilia-to-the-2026-motogp-title/10877609/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXb4Vn2/s6/marc-marquez-ducati-team-jorge-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-25T09:43:46.000Z"
+    },
+    {
+      "id": "cc43873136a731",
+      "title": "Alonso: “We can't be competitive with the power unit we have”",
+      "summary": "Fernando Alonso says Honda is “a very long way behind” its Formula 1 rivals and Aston Martin therefore “can’t be competitive” with the Japanese engine, albeit expressing hope for the future. As F1 switched to power units featuring 47% electrical energy, Honda’s new powertrain has been lacking both power and reliability. The ADUO upgrade introduced by the manufacturer at the Dutch ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VwBRQ2/s6/fernando-alonso-aston-martin-r-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-25T09:16:47.000Z"
+    },
+    {
+      "id": "d31ad59f617cc3",
+      "title": "What's next for Herta after F1 2027 snub?",
+      "summary": "Cadillac's decision to stick with veteran incumbent Valtteri Bottas to partner Sergio Perez is a choice for continuity and stability after a debut campaign plagued with issues for Formula 1's 11th team in 2026. It also raises key questions over what's next for Colton Herta. With Cadillac's majority owner TWG enamoured with the prospect of having an American driver in one of its cars before too ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/whats-next-for-herta-after-f1-2027-snub/10877533/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arKWNy2/s6/colton-herta-hitech-gp-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-24T17:59:55.000Z"
+    },
+    {
+      "id": "edb618b77b7e6a",
+      "title": "LOEB AND KRISTOFFERSSON TO HEADLINE INAUGURAL FIA RALLYCROSS WORLD CUP AS ENTRY LIST IS REVEALED",
+      "summary": "Sport news Bringing together some of the biggest names in international motor sport alongside the next generation of rallycross talent, the landmark event will see drivers go head-to-head on a brand-new rallycross layout at the Ancol Rallycross Circuit Jakarta, each with their sights set on becoming an FIA Rallycross World Cup winner. RX1 - A CLASH OF TITANS With a remarkable 17 FIA World Championship titles between ",
+      "link": "https://www.fia.com/news/loeb-and-kristoffersson-headline-inaugural-fia-rallycross-world-cup-entry-list-revealed",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-11-24T17:33:00.000Z"
+    },
+    {
+      "id": "8e63e6e38edd39",
+      "title": "Rovanpera: New 2027 WRC cars will see \"everybody start from zero\"",
+      "summary": "Kalle Rovanpera expects the 2027 World Rally Championship to be a reset for the drivers with ‘everybody starting from zero’ as they adapt to all-new Rally1 cars. After a year on the sidelines, the two-time world champion will rejoin the WRC next season to contest a partial campaign with Toyota, piloting a new 2027 specification GR Yaris. Next season is not only a comeback to rallying for ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/rovanpera-new-2027-wrc-cars-will-see-everybody-start-from-zero/10877526/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQnexY/s6/kalle-rovanpera-2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-11-24T17:14:16.000Z"
+    },
+    {
+      "id": "af248503aafc63",
+      "title": "Richards set to step down as Motorsport UK chairman",
+      "summary": "David Richards is set to step down as chairman of Motorsport UK with Morgan Motor Company’s Steve Armstrong serving as his replacement. The change will go through on 1 January 2027 and comes after Richards served the maximum of three, three-year periods as chairman of the governing body for British four-wheeled motorsport. Richards’ time at Motorsport UK has been an overwhelming ... Keep reading",
+      "link": "https://www.autosport.com/general/news/richards-set-to-step-down-as-motorsport-uk-chairman/10877268/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP74V1e2/s6/motorsport-uk-chairman-announc-2.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-24T15:01:18.000Z"
+    },
+    {
+      "id": "b7d7f7d484dfbc",
+      "title": "Slater to replace Camara for rest of F2 season as Tsolov becomes title favourite",
+      "summary": "Freddie Slater will make his Formula 2 debut in this year’s season-ending Qatar and Abu Dhabi rounds. The butterfly effect originating in Esteban Ocon’s fallout with the Haas Formula 1 team means Rafael Camara has been drafted in by the American squad ahead of his full-time debut in the world championship, ending the F2 standings leader’s title bid. Consequently, Slater has been ... Keep reading",
+      "link": "https://www.autosport.com/formula2/news/slater-replaces-camara-in-f2/10877445/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKAlGkY/s6/freddie-slater-audi-f1-team-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-24T12:32:26.000Z"
+    },
+    {
+      "id": "67a5804184b3f8",
+      "title": "New Super Formula champion eyes dream IndyCar move to \"demonstrate\" Japan's quality",
+      "summary": "New Super Formula champion Kakunoshin Ohta says he wants to demonstrate the value of the Japanese racing scene as he continues to work towards his IndyCar dream. Honda-backed Ohta secured the title with a race to spare in Saturday’s opening contest of last weekend’s Suzuka finale with a second-place finish behind Ayumu Iwasa, and rounded off his title-winning campaign by finishing runner-up ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/super-formula-champion-eyes-indycar-move/10877424/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGgOQDY/s6/kakunoshin-ohta-docomo-team-da.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-24T11:40:46.000Z"
+    },
+    {
+      "id": "22cb27fbec41f2",
+      "title": "The reasons behind Peugeot's WEC Hypercar exit",
+      "summary": "Peugeot’s decision to step away from the World Endurance Championship at the end of 2026 has come as a major surprise. It was one of the first mainstream manufacturers to commit to the new Hypercar regulations, making its debut midway through the 2022 season, six months before the next wave of entrants joined the class. Even as results remained below expectations, Peugeot stayed committed ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/the-reasons-behind-peugeots-wec-hypercar-exit/10877384/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YN7vwpP6/s6/94-peugeot-totalenergies-peuge-3.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-11-24T10:24:21.000Z"
+    },
+    {
+      "id": "97e3c7da4f4f0e",
+      "title": "Max Verstappen considering 2027 Daytona 24 Hours entry",
+      "summary": "Ahead of the Formula 1 Las Vegas Grand Prix, Max Verstappen first paid a visit to Daytona. The Dutchman said he was primarily there to film content with Red Bull, but the visit also raises the question of whether he is seriously considering taking part in the Rolex 24, the endurance race held on the road course of Daytona International Speedway. When Autosport put that question to him during ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6VyKxMwY/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-11-23T17:43:13.000Z"
+    },
+    {
+      "id": "7a01e824792650",
+      "title": "Autosport Business Awards open nominations to recognise excellence across global motorsport industry",
+      "summary": "Nominations are open for the Autosport Business Awards, sponsored by LIQUI MOLY, that will be presented at the Autosport Awards. The four awards celebrate the commercial achievements that underpin motorsport, and highlight the businesses and initiatives making an impact both on and off the track. Industry professionals can nominate themselves, their organisations or peers, to allow ... Keep reading",
+      "link": "https://www.autosport.com/autosport-awards/news/autosport-business-awards-open-nominations-to-recognise-excellence-across-global-motorsport-industry/10877252/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25d3GRE0/s6/greg-james-bbc-radio-1-present.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-23T15:38:17.000Z"
+    },
+    {
+      "id": "51a002b960d822",
+      "title": "Peugeot quits WEC, Citroen and Opel to wind down Formula E programmes",
+      "summary": "Peugeot has withdrawn from the World Endurance Championship with immediate effect, while sister brands Citroen and Opel will pull out of Formula E after the 2027 season, as one of the world's biggest automotive groups turns its back on motorsport. On Monday, Stellantis announced that it is winding down its entire motorsport division at Satory, affecting all factory programmes operated out of ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/peugeot-quits-wec-citroen-and-opel-to-wind-down-formula-e-programmes/10877231/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6x7LlqrY/s6/94-peugeot-totalenergies-peuge-2.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-11-23T14:49:31.000Z"
+    },
+    {
+      "id": "5679ba25a0b7ed",
+      "title": "Cataclean acquires former Plato Mercedes team assets",
+      "summary": "The CPRL Mercedes team looks set to continue in the British Touring Car Championship next season with the acquisition of its assets by Cataclean. The team, originally known as Plato Racing, went into administration in August, just days after Adam Morgan had scored the first full-points Sunday race win for the Mercedes A35 Saloon at Knockhill. Team founder Jason Plato was ousted from the helm ... Keep reading",
+      "link": "https://www.autosport.com/btcc/news/cataclean-acquires-mercedes-team-assets/10877240/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvMp1Y/s6/morgan-r6tb0837-jpg.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-11-23T14:42:42.000Z"
+    },
+    {
+      "id": "31fa5035bfa9e1",
+      "title": "Was the Las Vegas GP best race of the year - or too fake?",
+      "summary": "The nature of the Las Vegas Grand Prix divided opinion in Formula 1's fanbase, and these opposing views were shared across the grid as the myriad overlapping passes were lauded and derided in equal measure. Among the numerous changes for the lead, as Max Verstappen had to bat away passes from George Russell, Kimi Antonelli, and Lando Norris at various intervals throughout, the race was ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/was-the-las-vegas-gp-best-race-of-the-year-or-too-fake/10877213/",
+      "image": "https://cdn-1.motorsport.com/images/amp/01QNEJe0/s6/lando-norris-mclaren-andrea-ki.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-23T13:44:36.000Z"
+    },
+    {
+      "id": "0324a284327899",
+      "title": "Why Ferrari believes written rules won't help manage Leclerc and Hamilton",
+      "summary": "The post-race media session with Ferrari Formula 1 team boss Frederic Vasseur in Las Vegas was, in several respects, almost a carbon copy of the conversation in Mexico City. On both occasions, the discussion with the written press took place in a small, almost cosy room at the back of the Ferrari hospitality area, partly because Formula 1 teams cannot rely on the hospitality units used during ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-ferrari-believes-written-rules-wont-help-manage-leclerc-and-hamilton/10877158/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVj7MWY/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-23T12:15:05.000Z"
+    },
+    {
+      "id": "7d38355759197d",
+      "title": "The star performers of a wild Macau weekend",
+      "summary": "Crazy. That is probably the only word to summarise the action during last weekend’s entertaining Macau event. From a controversial clash involving the FIA GT World Cup leaders, to a 10-car Formula 4 pile-up and an intriguing Grand Prix itself, there were certainly no shortage of talking points. Here is a rundown of some of the drivers who stood out amid the mayhem. Nakamura-Berta kean ... Keep reading",
+      "link": "https://www.autosport.com/general/news/the-star-performers-of-a-wild-macau-weekend/10877186/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoR3nY/s6/knb.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-23T11:56:12.000Z"
+    },
+    {
+      "id": "fcf1cc8268c8fa",
+      "title": "While Marquez makes history, Rossi keeps revisiting it",
+      "summary": "In one of those curious twists of fate, Marc Marquez sealed his eighth MotoGP world title at Portimo just as Valentino Rossi was touring Italy to promote his autobiography, La Mia Storia, which was released on 10 November. Throughout those appearances, mainly on television and radio programmes, references to Marquez were a constant feature, subsequently picked up and amplified by the media. Not ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/while-marquez-makes-history-rossi-keeps-revisiting-it/10877164/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgKmvkY/s6/marc-marquez-ducati.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-23T11:00:07.000Z"
+    },
+    {
+      "id": "bb088209db6fff",
+      "title": "Herta replaced at Hitech to end F2 season early",
+      "summary": "Colton Herta will end his torrid time in Formula 2 early by not returning for the final two rounds of the 2026 season following a “mutual agreement” with Hitech. The nine-time IndyCar race winner made the transition to European single-seaters this year as part of his bid to gain an FIA Superlicence that is required to compete in Formula 1. But F2 has not gone as planned for Herta, who is ... Keep reading",
+      "link": "https://www.autosport.com/formula2/news/colton-herta-replaced-at-hitech-to-end-poor-f2-season-early/10877140/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7QPOK6/s6/colton-herta-hitech.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-23T09:42:39.000Z"
+    },
+    {
+      "id": "687b2d52d15649",
+      "title": "Why Bearman’s expected 2027 Haas F1 deal remains unsigned",
+      "summary": "Ferrari protege Oliver Bearman remains the only driver on the F1 grid without a contract for 2027. It is a situation that would have been hard to imagine just a few weeks ago, given that his retention at Haas had been taken for granted since last summer. The announcement of Rafael Camara as Bearman's 2027 team-mate, which came ahead of the Brazilian Grand Prix, was expected to be swiftly ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-bearmans-expected-2027-haas-f1-deal-remains-unsigned/10877066/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvVJqY/s6/oliver-bearman-haas-f1-team-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-23T09:05:17.000Z"
+    },
+    {
+      "id": "c6bbcbd60594cc",
+      "title": "F1 plans two-team engine supply limit under 2030 V8 rules",
+      "summary": "Formula 1 is planning a shift to just two power unit supplies per manufacturer in 2030, Autosport has learned, raising questions over the status of Mercedes' three current customers. Over the Las Vegas weekend the FIA announced there was unanimous support to bring the next generation of power unit regulations forward to 2030. That includes a move to 2.1-litre V8 engines, including a ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877058/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-22T20:32:03.000Z"
+    },
+    {
+      "id": "ad550f78c092b1",
+      "title": "Camara to finish F1 season with Haas, ending F2 title bid",
+      "summary": "Haas rookie Rafael Camara will see out the season with Haas in Qatar and Abu Dhabi, effectively ending his F2 championship challenge. Camara was confirmed in October as a full-time replacement for Esteban Ocon in 2027, and was fast-tracked into the seat after Ocon's relationship with the US-owned team deteriorated. After test driver Ryo Hirakawa took over Ocon's car midway through the Mexico ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/haas-keeps-rafael-camara-in-f1-ending-his-2026-f2-title-bid/10877044/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP74VKA2/s6/rafael-camara-haas-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-22T18:32:32.000Z"
+    },
+    {
+      "id": "3217592b552eb1",
+      "title": "Marquez overtakes Rossi - now only Nieto and Agostini have more titles",
+      "summary": "Marc Marquez continues to cement his legacy in motorcycle racing and sport as a whole. If his return to the top in 2025, with an impeccable season until he was injured, already left everyone stunned, the legendary Cervera rider has pushed his limits once again in 2026, overcoming every obstacle thrown his way to claim his 10th world title, and his eighth in MotoGP. This is a tally that allows ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/marc-marquez-overtakes-valentino-rossi-now-only-angel-nieto-and-giacomo-agostini-have-more-titles/10877016/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXbRNv2/s6/marc-marquez-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-22T17:06:36.000Z"
+    },
+    {
+      "id": "4c19e29d18ac57",
+      "title": "MotoGP Portuguese GP: Marquez crowned 2026 champion as Bezzecchi wins tense race",
+      "summary": "Marc Marquez sealed the 2026 MotoGP title with a conservative ride to eighth at the Portuguese Grand Prix, as Marco Bezzecchi led a 1-2-3 finish for Aprilia. Having missed out on a chance to seal the title in both the Qatar Grand Prix and the Portimao sprint, Marquez only needed to finish inside the top nine on Sunday to secure the championship. While the Ducati rider led the race on the ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/motogp-portuguese-gp-marquez-crowned-2026-champion-as-bezzecchi-wins-tense-race/10876968/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZA5w2/s6/marc-marquez-ducati-team.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-22T13:53:43.000Z"
+    },
+    {
+      "id": "c8087042b336d8",
+      "title": "Hadjar penalised after backing up Russell in Las Vegas GP, Perez given grid drop for Qatar GP",
+      "summary": "Isack Hadjar has received a 10-second penalty for driving unnecessarily slowly in Formula 1’s Las Vegas Grand Prix – the result of his actions under the safety car. The race was neutralised on lap 19 when Sergio Perez and Rafael Camara collided; Max Verstappen was leading team-mate Hadjar but the Red Bulls and Mercedes cars lay within just over a second; the double-stack meant Hadjar ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/hadjar-penalised-after-backing-up-russell-in-las-vegas-gp-perez-given-grid-drop-for-qatar-gp/10876867/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy8v2/s6/george-russell-mercedes-pierre-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-22T09:11:46.000Z"
+    },
+    {
+      "id": "d6ec7b63c84c87",
+      "title": "Vasseur furious with \"unprofessional\" Ferrari clash and demands fresh talks after Las Vegas GP",
+      "summary": "Ferrari team boss Fred Vasseur says Charles Leclerc's contact with Lewis Hamilton in the Las Vegas Grand Prix was \"unacceptable\" and showed \"lack of respect for the team\", with the Formula 1 team set for fresh crisis talks just three weeks after their spat in Mexico. Vasseur had to hold talks with both Leclerc and Hamilton for their costly Mexico skirmish and will do so again after his two ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/vasseur-furious-with-unprofessional-ferrari-clash-and-demands-fresh-talks-after-las-vegas-gp/10876847/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis-.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-22T08:40:17.000Z"
+    },
+    {
+      "id": "92d82e8e889c31",
+      "title": "Verstappen hits back after Russell criticism: “He’s so far below my level”",
+      "summary": "Max Verstappen has hit back at George Russell’s Friday comments by winning Formula 1’s Las Vegas Grand Prix – and delivering scathing remarks afterwards. The pair were involved in an incident in Free Practice 3, with Verstappen breaching what Russell deemed to be a gentlemen’s agreement by overtaking him ahead of a flying lap. The Briton moved to get back ahead but Verstappen ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-karma-is-a-bitch/10876811/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YK15yEz0/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-22T07:56:20.000Z"
+    },
+    {
+      "id": "26fcb6644fe5f7",
+      "title": "“My mistake was to lift” – Why Antonelli lost power in Las Vegas GP victory battle",
+      "summary": "Kimi Antonelli has explained the quirky “mistake” that cost him a shot at Formula 1 victory in the Las Vegas Grand Prix. The fastest driver in qualifying, Antonelli was sixth on the grid owing to a five-place drop for an engine change and was the only top-10 starter on mediums rather than softs, which contributed to a further two-position drop on lap one. The new world champion recovered ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/my-mistake-was-to-lift-why-antonelli-lost-power-in-las-vegas-gp-victory-battle/10876786/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6VyKxydY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-22T07:27:37.000Z"
+    },
+    {
+      "id": "ab2cbc41010a91",
+      "title": "F1 Las Vegas GP: Verstappen wins thriller as Russell hits the wall late on",
+      "summary": "Max Verstappen won a wild Las Vegas Grand Prix, holding off both Mercedes drivers as Formula 1’s ‘yo-yo’ racing returned – with no Silver Arrow on the eventual podium. With qualifying pacesetter Andrea Kimi Antonelli taking a five-place grid penalty for exceeding his engine allocation, Max Verstappen inherited pole position and retained the lead from George Russell at the start with an ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-report/10876677/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QGyQAY/s6/max-verstappen-red-bull-racing-3.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-22T05:45:47.000Z"
+    },
+    {
+      "id": "6abafc20e4f9d5",
+      "title": "Antonelli and Russell set for Mercedes talks over Las Vegas GP qualifying mix-up",
+      "summary": "George Russell and Kimi Antonelli will discuss the fallout from Formula 1’s Las Vegas Grand Prix qualifying “offline” following confusion over team orders and track position. Traffic played a significant role in qualifying on Friday night with drivers reluctant to go first, considering the advantage of a tow is huge around the low-downforce street circuit. There was the added ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/kimi-antonelli-and-george-russell-set-for-mercedes-talks-over-las-vegas-gp-qualifying-woes/10876456/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKAVQOY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-21T11:05:19.000Z"
+    },
+    {
+      "id": "9aa59290d0882b",
+      "title": "Verstappen reveals mysterious Red Bull F1 car issue that cannot be fixed in Las Vegas",
+      "summary": "Thanks to Kimi Antonelli 's grid penalty, Max Verstappen will start Formula 1's Las Vegas Grand Prix from pole position, but that is not necessarily a reason for the Dutch driver to be satisfied. Yes, Red Bull has made significant progress with its power unit on energy-poor circuits and, following the balance problems during free practice, the team also managed to make effective set-up changes ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/verstappen-reveals-mysterious-red-bull-f1-car-issue-that-cannot-be-fixed-in-las-vegas/10876404/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LderEP0/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-21T08:52:06.000Z"
+    },
+    {
+      "id": "7d18086a515641",
+      "title": "Verstappen responds to Russell after Las Vegas GP practice clash over 'gentleman's agreement'",
+      "summary": "During the final practice session for the Formula 1 Las Vegas Grand Prix, Max Verstappen and George Russell crossed paths once again. The Dutchman overtook the Mercedes driver, but then slowed down in front of him and, according to the stewards, changed direction several times. Russell subsequently went down the inside of the four-time world champion, leading to contact between the two at Turn ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/verstappen-responds-to-russell-after-las-vegas-gp-practice-clash-over-gentlemans-agreement/10876337/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OJb6/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-21T07:05:12.000Z"
+    },
+    {
+      "id": "eca1ea617aba72",
+      "title": "Floor damage, deployment down to Hamilton's Las Vegas GP Q2 exit",
+      "summary": "Lewis Hamilton put Ferrari's Q2 exit in qualifying for the Las Vegas Grand Prix down to energy deployment and floor damage, as the seven-time Formula 1 world champion felt he'd rallied from difficulties with overall tyre grip. The Briton struggled throughout FP3 under braking, as the front tyres proved particularly lock-up prone and resulted in Hamilton enduring multiple excursions into the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/floor-damage-deployment-down-to-lewis-hamiltons-las-vegas-q2-exit/10876316/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9EbowY/s6/lewis-hamilton-ferrari-2.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-21T06:33:00.000Z"
+    },
+    {
+      "id": "e846d947dbb657",
+      "title": "Russell slams Verstappen after Las Vegas GP practice clash: ‘He walks around like he’s bigger and better than everyone’",
+      "summary": "George Russell has hit out at Max Verstappen after they collided in Free Practice 3 at Formula 1’s Las Vegas Grand Prix. Verstappen overtook the Mercedes ahead of Turn 14 in a quest for free air, but Russell moved to get back ahead, with the Dutchman unsuccessfully closing the door. Russell eventually muscled his rival out of the way, with the Red Bull racer later giving him the middle ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/george-russell-slams-max-verstappen-after-las-vegas-clash-he-walks-around-like-hes-bigger-and-bette/10876309/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQkLjY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-21T06:28:41.000Z"
+    },
+    {
+      "id": "bf374f61ce0e7b",
+      "title": "F1 Las Vegas GP: Antonelli tops qualifying but Verstappen gets pole",
+      "summary": "Max Verstappen will start on pole at the Formula 1 Las Vegas Grand Prix despite Kimi Antonelli going fastest - while Charles Leclerc and Lewis Hamilton both failed to make Q3. The 2026 world champion beat the Red Bull driver by 0.258s, but is set for a five-place grid drop due to a new internal combustion engine on his Mercedes. It came after Verstappen took provisional pole with a ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-antonelli-tops-qualifying-but-verstappen-gets-pole/10876233/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVPkgW0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-21T05:20:37.000Z"
+    },
+    {
+      "id": "341a9b1f60af25",
+      "title": "F1 Las Vegas GP: Russell fastest in final practice after Verstappen collision",
+      "summary": "George Russell collided with Max Verstappen in a tense third practice session at the Las Vegas Grand Prix as the Mercedes Formula 1 driver topped the timesheets. After both of Thursday's practice sessions had been derailed by rain, the Las Vegas Strip was buzzing with activity at dusk on Friday. The sole remaining practice session became crucial as it presented the only dry running heading ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-russell-fastest-in-final-practice-after-verstappen-collision/10876189/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2wlKzDpY/s6/george-russell-mercedes-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-21T01:46:05.000Z"
+    },
+    {
+      "id": "73418fedb3e1b5",
+      "title": "F1 set for V8 return from 2030",
+      "summary": "Formula 1 has moved closer to a return to V8 engines from the 2030 season as the FIA announced that a unanimous agreement has been reached between the governing body, F1 management and the power unit manufacturers. F1 has long worked towards cheaper and simpler engines for the next regulation cycle, which starts in 2031, having recognised the current formula is too complex and physically ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-set-for-v8-return-from-2030/10875119/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKAgeVY/s6/charles-leclerc-ferrari-lewis--2.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-20T19:02:00.000Z"
+    },
+    {
+      "id": "69178ea4feb431",
+      "title": "Pirelli reintroduces stint limit for F1 Qatar GP",
+      "summary": "Formula 1 teams will again have to follow a prescribed stint limit for each car at the Qatar Grand Prix to protect the Pirelli tyres around the high-degradation track. Drivers must complete no more than 27 laps per stint at Lusail International Circuit, meaning teams will likely opt for a two-stop strategy in the 57-lap race. It is a similar situation to last year when stints were limited ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/pirelli-reintroduces-stint-limit-for-f1-qatar-gp/10875958/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGqG9JY/s6/lando-norris-mclaren-oscar-pia-2.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-20T08:21:11.000Z"
+    },
+    {
+      "id": "aeed677af2fcf4",
+      "title": "\"Same as Brazil\" – Red Bull \"trying to understand\" the root cause of Verstappen's complaints",
+      "summary": "After Thursday's practice sessions in Las Vegas, Red Bull – like all Formula 1 teams – has been left with very few answers. Isack Hadjar eventually finished fourth on the timesheets, but that means very little given that no more rain is forecast for the remainder of the weekend. The conditions were therefore not representative during the practice day, and that was precisely why Max ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/same-as-brazil-red-bull-trying-to-understand-the-root-cause-of-verstappens-complaints/10875945/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arEG1p2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-20T08:12:55.000Z"
+    },
+    {
+      "id": "dc2b056b1d7194",
+      "title": "F1 Las Vegas GP: Russell fastest in damp FP2 from Gasly",
+      "summary": "George Russell pipped Pierre Gasly to go fastest in second practice for the Formula 1 Las Vegas Grand Prix thanks to a late time in slippery conditions. The Mercedes driver set a 1m47.272s at the chequered flag which put him 0.071s ahead of Gasly, who benefitted from track evolution to take a shock second for Alpine. This was the first relatively meaningful session of the weekend after a ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-russell-fastest-in-damp-fp2-from-gasly/10875841/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9EbBMY/s6/george-russell-mercedes-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-20T05:15:28.000Z"
+    },
+    {
+      "id": "14fd2541b0e4b5",
+      "title": "Cadillac ditches plan to produce own V6 hybrid engine ahead of F1’s V8 push",
+      "summary": "Cadillac is set to delay the introduction of its in-house Formula 1 power unit by a year to 2030. The American squad's initial plan was to compete in the championship with its own General Motors power unit for the first time in 2029. However, that was based on the idea that the current regulations cycle would run its full course and that the next generation of power units would not be ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/cadillac-ditches-plan-to-produce-own-v6-hybrid-engine-ahead-of-f1s-v8-push/10875807/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2jEAkpP0/s6/valtteri-bottas-cadillac-2.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-20T04:01:54.000Z"
+    },
+    {
+      "id": "1b2a81e3fc811a",
+      "title": "F1 Las Vegas GP: Rain drowns out FP1",
+      "summary": "\"If we're on a track like Vegas and it rains, honestly, I think we're in trouble,\" Racing Bulls driver Liam Lawson predicted after sampling this year's rain tyres in Brazil. His comments reflected the general mood in the paddock as the Pirelli tyres are difficult to bring up to temperature, especially at a circuit with low corner speeds and glacial temperatures like the 6km street circuit in ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-las-vegas-gp-fp1-report/10875770/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGgOo9Y/s6/george-russell-mercedes-2.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-20T01:43:05.000Z"
+    },
+    {
+      "id": "0a240d54662e7e",
+      "title": "Nike joins F1 as apparel partner",
+      "summary": "Athletic apparel giant Nike has joined F1 as its official partner and uniform supplier, taking over from Puma at the start of 2027. As was long rumoured, Nike will start supplying F1 personnel with apparel and footwear from the start of next season, a partnership that also extends to F1 Academy, which had both been using Puma kit until this year. The athletic company will also come up with ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/nike-joins-f1-as-apparel-partner/10875757/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7zEMP6/s6/nike-x-formula-1.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-20T00:24:50.000Z"
+    },
+    {
+      "id": "2afe775fd53698",
+      "title": "FIA to phase in full-time F1 stewards from 2027",
+      "summary": "The consistency of stewards’ decisions has been a topic of discussion in the Formula 1 paddock for years. While the complexity of the sporting regulations and racing guidelines is one factor, another question keeps coming up: would a permanent panel of stewards improve consistency? From 2027, the FIA will take a step in that direction. The governing body announced on Thursday that it will ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/fia-to-introduce-full-time-f1-stewards-from-2027-to-improve-consistency/10875719/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QerjAY/s6/start-action-3.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-19T21:01:44.000Z"
+    },
+    {
+      "id": "312cd43948d3b7",
+      "title": "Hamilton insists there are no \"trust\" problems at Ferrari",
+      "summary": "Lewis Hamilton has insisted there are zero “trust” problems at Ferrari despite him overruling strategic calls becoming a repeated occurrence across recent Formula 1 grands prix. The seven-time world champion has ignored calls to pit in two of the last four rounds - Singapore and Brazil - with both backfiring on the Scuderia driver. In Singapore he elected to keep track position under a ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/lewis-hamilton-insists-there-are-no-trust-problems-at-ferrari/10875609/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VwM4l2/s6/lewis-hamilton-ferrari.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-19T11:49:02.000Z"
+    },
+    {
+      "id": "a51125d329eb64",
+      "title": "Who has the best F1 power unit: Red Bull or Mercedes? Russell shares interesting theory",
+      "summary": "The Las Vegas Grand Prix promises to be an interesting challenge for Formula 1 teams in several respects, arguably even more so than in previous years. With the 2026 cars producing less downforce and relying on active aerodynamics, getting temperature into the Pirelli tyres – and, given the long straights, keeping it there – promises to be even more difficult than before. According to newly ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/who-has-the-best-f1-power-unit-red-bull-or-mercedes-russell-shares-interesting-theory/10875591/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVPwaJ0/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-19T10:47:32.000Z"
+    },
+    {
+      "id": "3ece7f3f6abab6",
+      "title": "Honda reveals key F1 power unit change for 2027",
+      "summary": "Immediately after the Brazilian Grand Prix, Honda was still unable to fully explain Lance Stroll's DNF. The Canadian was forced to retire for the 14th time, equalling the all-time record for the most retirements in a single Formula 1 season. Ahead of the race weekend in Las Vegas, Honda has gathered more information about the battery failure, with chief engineer Shintaro Orihara explaining when ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/honda-reveals-key-f1-power-unit-change-for-2027/10875538/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2jEAyEN0/s6/lance-stroll-aston-martin-raci-3.jpg",
+      "source": "Autosport F1",
+      "category": "Engineering",
+      "publishedAt": "2026-11-19T07:57:39.000Z"
+    },
+    {
+      "id": "2ab3e60aa04bc2",
+      "title": "Why Verstappen's ideal F1 rules would make some circuits off-limits",
+      "summary": "Although the FIA's announcement was only online for five minutes, there is no doubt in the paddock that V8 engines will return to Formula 1. An agreement in principle has been reached on a 2.1-litre turbocharged V8 with a smaller electrical component, which is set to be introduced in 2030 rather than 2031. Max Verstappen is one of the biggest critics of the current regulations and therefore one ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNGqZ2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-19T06:00:15.000Z"
+    },
+    {
+      "id": "d4ba8ddf73cb76",
+      "title": "Alonso won't stay for V8 return: \"F1 has lost 16 years of pure racing\"",
+      "summary": "Although the FIA's formal confirmation on Tuesday was only online for a few minutes before being temporarily taken down again, it is clear to everyone in the paddock that V8 engines will return to Formula 1. The agreement in principle involves a 2.1-litre turbocharged V8 – with the turbo being particularly important for Audi and Honda – and a significantly smaller electrical component. The ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/alonso-wont-stay-for-v8-return-f1-has-lost-16-years-of-pure-racing/10875426/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63QaODg2/s6/fernando-alonso-aston-martin-r-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-19T03:53:45.000Z"
+    },
+    {
+      "id": "c598b7560a0e76",
+      "title": "Cadillac retaining Bottas for F1 2027 is the logical move",
+      "summary": "The longest-running contract saga of the Formula 1 season is now at an end. Not that it has been blockbuster material, since it revolves around a team struggling to lift itself from the back of the grid. Still, the easy option for Cadillac F1's stakeholders would have been to throw Valtteri Bottas under the bus after a year in which he has been outqualified by team-mate Sergio Perez 11-9 – ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/cadillac-retaining-bottas-for-f1-2027-is-the-logical-move/10875337/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2eZgEAjY/s6/valtteri-bottas-cadillac-racin-3.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-18T20:01:35.000Z"
+    },
+    {
+      "id": "ce9f10ce0cc79c",
+      "title": "Cadillac completes F1 2027 driver pairing",
+      "summary": "Incumbent Valtteri Bottas will remain with the Cadillac Formula 1 team through 2027 after the US-owned team decided against fast-tracking American test driver Colton Herta to a race seat. Bottas will stay on board with Cadillac alongside Sergio Perez as initially planned, with both race-winning veterans having signed a multi-year deal when they initially joined F1's 11th team. But after ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGqnGVY/s6/valtteri-bottas-cadillac-racin-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-18T20:01:11.000Z"
+    },
+    {
+      "id": "2713511c9f6232",
+      "title": "F1 to showcase driver health data in new partnership",
+      "summary": "Formula 1 has signed a deal with wearables company WHOOP which will see a number of drivers wear the company's health trackers and showcase their data on the TV broadcasts in 2027. WHOOP will become an Official Partner of F1 in a deal that will see an increasing number of drivers start wearing tech bracelets provided by the company while inside the car. Per F1's plans, that data such as heart ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-announces-new-partnership-with-whoop/10875346/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7Q83g6/s6/ahmed-domenicali.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-18T17:39:21.000Z"
+    },
+    {
+      "id": "46b462828ced5c",
+      "title": "The factors behind the abortive 2030 F1 rules announcement",
+      "summary": "Famously, when the papal conclave gathers to elect a new pope, a successful vote is communicated to the huddled masses via smoke from the Sistine Chapel chimney as the chemically impregnated ballot papers are burned: white smoke signifies a decision, black means yet another round of voting. The practice derives from the 13th century, when the cardinals took three years to debate a successor to ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/the-factors-behind-the-abortive-f1-2030-rules-announcement/10875290/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVx13O0/s6/stefano-domenicali-mohammed-be-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-18T14:08:08.000Z"
+    },
+    {
+      "id": "e97f2ce2f617ef",
+      "title": "What McLaren has learned from a tough 2026 as it aims for a return to glory in 2027",
+      "summary": "McLaren's 2026 Formula 1 season has been characterised by a recovery effort that never quite came to fruition. Yet, team principal Andrea Stella insists the reasons for this are well understood, so he can be optimistic about 2027: \"We are in a completely different place compared to the start of the season,\" he told Autosport. Whenever it seemed to have caught its rivals, McLaren found itself ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-mclaren-has-learned-from-a-tough-f1-2026/10875268/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-2.jpg",
+      "source": "Autosport F1",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-18T13:30:02.000Z"
+    },
+    {
+      "id": "bd7d6203d4ef90",
+      "title": "All the stories that got the Qatar paddock talking",
+      "summary": "F1.com's Mike Seymour looks back on the stories that got the paddock talking ahead of the 2026 Qatar Grand Prix.",
+      "link": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-qatar-paddock-talking.7oePpDkNxzG1j0359UuyOo",
+      "image": "",
+      "source": "Formula 1",
+      "category": "Formula 1",
+      "publishedAt": null
+    }
+  ]
 }
