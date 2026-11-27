@@ -57,15 +57,17 @@ let activeToolCategory = "All";
 function setMainView(view) {
   const allTools = document.getElementById("allToolsSection");
   const rulebook = document.getElementById("rulebookSection");
+  const paddock = document.getElementById("paddockNewsSection");
   const cards = document.querySelector(".cards");
   const sessionControls = document.querySelector(".session-controls");
   const toolNavigation = document.querySelector("#toolNavigation");
-  const mainContent = document.querySelectorAll(".cards, .telemetry-section, .calculator-section, .status, .timer, #sessionButton, .session-controls, .engineering-upgrades, .tool-category-title");
+  const mainContent = document.querySelectorAll(".cards, .telemetry-section, .calculator-section, .status, .timer, #sessionButton, .session-controls, .engineering-upgrades, .tool-category-title, #paddockNewsSection");
 
   mainContent.forEach(el => { el.hidden = true; });
   document.querySelectorAll(".engineering-upgrades > .upgrade-panel").forEach(el => { el.hidden = true; });
   if (allTools) allTools.hidden = true;
   if (rulebook) rulebook.hidden = true;
+  if (paddock) paddock.hidden = true;
   if (toolNavigation) toolNavigation.hidden = true;
 
   if (view === "dashboard") {
@@ -103,6 +105,11 @@ function setMainView(view) {
 
   if (view === "rulebooks") {
     if (rulebook) rulebook.hidden = false;
+  }
+
+  if (view === "paddock") {
+    if (paddock) paddock.hidden = false;
+    window.initPaddockNews?.();
   }
 
   document.querySelectorAll(".main-tab").forEach(tab => tab.classList.toggle("active", tab.dataset.view === view));
