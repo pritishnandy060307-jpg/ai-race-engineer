@@ -1,0 +1,44 @@
+name: Refresh motorsport news
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motorsport-news-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: \${{ github.ref_name }}
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch and normalize RSS feeds
+        run: node scripts/refresh-news.mjs
+
+      - name: Publish updated news feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/motorsport-news.json
+          if git diff --cached --quiet; then
+            echo "News feed has no changes."
+            exit 0
+          fi
+          git commit -m "chore: refresh motorsport news feed"
+          git push
