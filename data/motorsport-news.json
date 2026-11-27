@@ -1,0 +1,26 @@
+{
+  "lastUpdated": null,
+  "feeds": [
+    {
+      "name": "Formula 1",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "FIA",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Autosport",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Autosport F1",
+      "ok": false,
+      "count": 0
+    }
+  ],
+  "items": []
+}
