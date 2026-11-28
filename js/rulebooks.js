@@ -54,6 +54,110 @@ const TOOLBOX = [
 ];
 let activeToolCategory = "All";
 
+
+/*
+ * This is a topic/metadata index, not a full-text transcription of external
+ * rulebooks. Open the official source for exact, applicable rule wording.
+ */
+const RULEBOOK_TOPIC_INDEX = {
+  fs: ["brake","brakes","braking","brake pedal","brake system","brake test","master cylinder","caliper","rotor","disc","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","accumulator","battery","tractive system","electrical","ev","scrutineering","chassis","frame","cockpit","driver","safety","rain","noise","powertrain","motor","shutdown","insulation","ground clearance","cost","design","endurance","skidpad","autocross","efficiency"],
+  f1: ["brake","brakes","braking","brake system","brake-by-wire","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","drag","floor","wing","power unit","engine","ers","energy recovery","fuel","safety","crash","halo","cockpit","sporting","technical","parc ferme","pit lane","penalty","qualifying"],
+  nascar: ["brake","brakes","braking","brake system","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","engine","powertrain","safety","roll cage","stock car","competition","technical","pit road","inspection"],
+  indycar: ["brake","brakes","braking","brake system","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","engine","hybrid","powertrain","safety","chassis","cockpit","technical","sporting","pit lane"],
+  daytona: ["brake","brakes","braking","aerodynamics","aero","downforce","drag","drafting","superspeedway","nascar","safety","stock car","technical","competition","tyre","tire","engine"],
+  fe: ["brake","brakes","braking","brake-by-wire","suspension","steering","tyre","tire","aerodynamics","aero","downforce","battery","accumulator","energy","regeneration","regen","motor","powertrain","inverter","safety","technical","sporting","charging","attack mode"]
+};
+
+function rulebookEscape(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[char]);
+}
+
+function renderRulebooks() {
+  const grid = document.getElementById("rulebookGrid");
+  const searchInput = document.getElementById("rulebookSearch");
+  const seriesInput = document.getElementById("rulebookSeries");
+  if (!grid || !searchInput || !seriesInput) return;
+
+  const query = searchInput.value.trim().toLowerCase();
+  const tokens = query.split(/\s+/).filter(Boolean);
+  const selectedSeries = seriesInput.value;
+  const matches = RULEBOOKS.filter(book => {
+    if (selectedSeries !== "all" && book.id !== selectedSeries) return false;
+    const corpus = [
+      book.series, book.title, book.version, book.description,
+      ...(book.tags || []), ...(RULEBOOK_TOPIC_INDEX[book.id] || [])
+    ].join(" ").toLowerCase();
+    return tokens.every(token => corpus.includes(token));
+  });
+
+  let status = document.getElementById("rulebookResultsStatus");
+  if (!status) {
+    status = document.createElement("p");
+    status.id = "rulebookResultsStatus";
+    status.className = "rulebook-note";
+    status.setAttribute("role", "status");
+    status.setAttribute("aria-live", "polite");
+    grid.before(status);
+  }
+
+  status.textContent = query
+    ? matches.length + " source " + (matches.length === 1 ? "document" : "documents") +
+      " matched “" + searchInput.value.trim() + "”. Search covers indexed topics and document metadata, not the full text of linked regulations."
+    : matches.length + " official source " + (matches.length === 1 ? "document" : "documents") +
+      " available. Search by topic to find relevant source documents.";
+
+  if (!matches.length) {
+    grid.innerHTML = '<div class="rulebook-empty">No source documents matched that search. Try a broader term such as brake, safety, aero, battery or suspension.</div>';
+    return;
+  }
+
+  grid.innerHTML = matches.map(book =>
+    '<article class="rulebook-card">' +
+      '<span class="series">' + rulebookEscape(book.series) + '</span>' +
+      '<h3>' + rulebookEscape(book.title) + '</h3>' +
+      '<p>' + rulebookEscape(book.description) + '</p>' +
+      '<div class="rulebook-meta"><span class="rulebook-tag">' + rulebookEscape(book.version) + '</span>' +
+      (book.tags || []).map(tag => '<span class="rulebook-tag">' + rulebookEscape(tag) + '</span>').join("") +
+      '</div><div class="rulebook-actions">' +
+      '<a href="' + rulebookEscape(book.url) + '" target="_blank" rel="noopener noreferrer">Open regulation</a>' +
+      '<a class="secondary" href="' + rulebookEscape(book.official) + '" target="_blank" rel="noopener noreferrer">Official hub</a>' +
+      '</div></article>'
+  ).join("");
+}
+
+function renderToolbox() {
+  const grid = document.getElementById("allToolsGrid");
+  const search = document.getElementById("allToolsSearch");
+  const chips = document.getElementById("toolCategoryChips");
+  const count = document.getElementById("allToolsCount");
+  if (!grid || !search || !chips || !count) return;
+
+  const categories = ["All", ...TOOLBOX.map(group => group.category)];
+  chips.innerHTML = categories.map(category =>
+    '<button type="button" class="tool-chip' + (activeToolCategory === category ? " active" : "") +
+    '" data-tool-category="' + rulebookEscape(category) + '">' + rulebookEscape(category) + '</button>'
+  ).join("");
+
+  const query = search.value.trim().toLowerCase();
+  const visible = TOOLBOX.flatMap(group => {
+    if (activeToolCategory !== "All" && group.category !== activeToolCategory) return [];
+    return group.tools
+      .filter(([name, description]) => (name + " " + description + " " + group.category).toLowerCase().includes(query))
+      .map(([name, description, target]) => ({name, description, target, category:group.category, icon:group.icon}));
+  });
+
+  count.textContent = visible.length + " TOOL" + (visible.length === 1 ? "" : "S");
+  grid.innerHTML = visible.length ? visible.map(tool =>
+    '<article class="tool-card"><div class="tool-card-top"><span class="tool-card-category">' +
+    rulebookEscape(tool.category) + '</span><span>' + tool.icon + '</span></div><h3>' +
+    rulebookEscape(tool.name) + '</h3><p>' + rulebookEscape(tool.description) +
+    '</p><button type="button" class="open-tool-button" data-tool-target="' +
+    rulebookEscape(tool.target) + '">Open tool</button></article>'
+  ).join("") : '<div class="tool-empty">No tools match this search. Try another term or choose All.</div>';
+}
+
 function setMainView(view) {
   const allTools = document.getElementById("allToolsSection");
   const rulebook = document.getElementById("rulebookSection");
