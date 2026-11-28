@@ -47,8 +47,8 @@ async function checkApi() {
         const response = await fetch(`${apiBase()}/health`, { headers: { "Accept": "application/json" } });
         if (!response.ok) throw new Error(`Backend returned HTTP ${response.status}`);
         const data = await response.json();
-        setStatus(`Connected · API ${data.version || "available"} · SimScale adapter: ${data.simscale_configured ? "configured" : "not configured"}`, "success");
-        setSubmitEnabled(Boolean(data.simscale_configured));
+        setStatus(`Connected · API ${data.version || "available"} · SimScale key: ${data.simscale_configured ? "present" : "missing"} · adapter: ${data.simscale_adapter_ready ? "ready" : "not implemented yet"}`, "success");
+        setSubmitEnabled(Boolean(data.simscale_configured && data.simscale_adapter_ready));
     } catch (error) {
         setSubmitEnabled(false);
         setStatus(`Connection failed: ${error.message}. Start the FastAPI service and check CORS/API URL.`, "error");
