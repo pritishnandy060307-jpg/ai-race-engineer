@@ -598,3 +598,38 @@ input, select, textarea, button {
 .paddock-disclaimer{margin:12px 0 0;color:#778394;font-size:10px;line-height:1.55}
 @media(max-width:950px){.paddock-news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.paddock-feature-card{grid-template-columns:1fr}.paddock-feature-image{order:-1;max-height:230px}}
 @media(max-width:700px){.paddock-heading{flex-direction:column}.paddock-heading-actions{justify-content:flex-start}.paddock-controls{grid-template-columns:1fr}.paddock-news-grid{grid-template-columns:1fr}.paddock-feed-meta{flex-direction:column}.paddock-feature-image{max-height:190px;min-height:150px}.paddock-feature-image img{min-height:150px}}
+
+
+/* Aerodynamics Lab — SimScale API integration foundation */
+.aero-lab-section{margin:22px 0;padding:clamp(16px,3vw,28px);border:1px solid var(--border);border-radius:14px;background:linear-gradient(145deg,#151c24,#0e1319)}
+.aero-lab-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.aero-lab-heading h2{font-size:clamp(23px,3vw,32px);margin:7px 0}
+.aero-lab-heading p,.aero-lab-panel p{color:var(--muted);line-height:1.55}
+.aero-lab-provider,.aero-lab-notice{border:1px solid rgba(255,106,0,.35);background:var(--accent-soft);color:#ffad70;border-radius:8px;padding:8px 11px;font-size:11px;font-weight:800;letter-spacing:.7px}
+.aero-lab-notice{display:grid;gap:5px;margin-bottom:16px;font-size:13px;letter-spacing:0;color:var(--text)}
+.aero-lab-notice span{color:var(--muted);font-weight:400}
+.aero-lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.aero-lab-panel{min-width:0;padding:17px;border:1px solid var(--border);border-radius:11px;background:#10161d}
+.aero-lab-panel h3{margin:0 0 8px;font-size:16px}
+.aero-lab-panel p{font-size:13px;margin:7px 0 12px}
+.aero-upload{display:grid;justify-items:center;gap:7px;padding:23px 12px;border:1px dashed #536171;border-radius:9px;background:#0b1016;text-align:center;cursor:pointer}
+.aero-upload:hover{border-color:var(--accent);background:var(--accent-soft)}
+.aero-upload-icon{font-size:27px;color:var(--accent)}
+.aero-upload small,.aero-file-meta,.aero-form-hint,.aero-lab-footnote{color:var(--muted);font-size:12px;line-height:1.5}
+.aero-upload input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.aero-file-meta{margin-top:10px;overflow-wrap:anywhere}
+.aero-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.aero-form-grid label,.aero-lab-connection label{display:grid;gap:6px;color:#c6ced8;font-size:12px}
+.aero-form-grid label span{color:var(--muted);font-size:11px}
+.aero-form-grid input,.aero-form-grid select,.aero-lab-connection input{width:100%;min-width:0;padding:10px;border:1px solid #354252;border-radius:7px;background:#090e13;color:var(--text)}
+.aero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+.aero-actions button{margin:0;padding:10px 14px;border:1px solid #465363;border-radius:7px;background:#202a35;color:var(--text);cursor:pointer}
+.aero-actions button.primary{background:var(--accent);border-color:var(--accent);color:#111;font-weight:800}
+.aero-actions button:disabled{opacity:.45;cursor:not-allowed}
+.aero-status{padding:10px;border-radius:7px;background:#0b1016;border:1px solid var(--border);overflow-wrap:anywhere}
+.aero-job-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.aero-job-grid>div{padding:12px;border:1px solid var(--border);border-radius:8px;background:#0b1016;min-width:0}
+.aero-job-grid span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+.aero-job-grid strong{display:block;margin-top:6px;font-size:14px;overflow-wrap:anywhere}
+.aero-lab-footnote{margin:15px 0 0}
+@media(max-width:760px){.aero-lab-grid{grid-template-columns:1fr}.aero-lab-heading{flex-direction:column}.aero-form-grid{grid-template-columns:1fr}}
