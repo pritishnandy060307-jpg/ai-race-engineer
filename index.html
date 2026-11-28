@@ -16,9 +16,49 @@
             <button class="main-tab" id="openTelemetryImport" type="button">📥 Import Data</button>
             <button class="main-tab" data-view="analysis" type="button">📊 Analysis</button>
             <button class="main-tab" data-view="engineering-tools" type="button">🧰 Engineering Tools</button>
+            <button class="main-tab" id="openAeroLab" type="button">🌬️ Aerodynamics Lab</button>
             <button class="main-tab" data-view="rulebooks" type="button">📘 Rulebooks</button>
             <button class="main-tab" data-view="paddock" type="button">📰 The Paddock</button>
         </nav>
+        <section class="aero-lab-section" id="aeroLabSection" aria-label="Aerodynamics Lab" hidden>
+            <div class="aero-lab-heading">
+                <div><span class="eyebrow">CLOUD CFD WORKSPACE</span><h2>🌬️ Aerodynamics Lab</h2><p>Prepare an external-aerodynamics simulation and submit it through your private AI Race Engineer API.</p></div>
+                <span class="aero-lab-provider">SIMSCALE CONNECTOR</span>
+            </div>
+            <div class="aero-lab-notice"><strong>Integration status: Stage 1</strong><span>Geometry intake, configuration and backend API contract are ready. Actual SimScale execution requires a deployed backend and server-side API credentials.</span></div>
+            <div class="aero-lab-grid">
+                <article class="aero-lab-panel">
+                    <h3>01 / Geometry</h3>
+                    <p>Upload a CAD model. STEP is preferred for CAD geometry; STL is suitable for triangulated surfaces.</p>
+                    <label class="aero-upload" for="aeroGeometryFile"><span class="aero-upload-icon">＋</span><strong id="aeroFileName">Choose geometry file</strong><small>STEP, STP or STL · maximum 100 MB</small><input id="aeroGeometryFile" type="file" accept=".step,.stp,.stl,model/step,application/sla"></label>
+                    <div class="aero-file-meta" id="aeroFileMeta">No file selected</div>
+                </article>
+                <article class="aero-lab-panel">
+                    <h3>02 / Flow conditions</h3>
+                    <div class="aero-form-grid">
+                        <label>Inlet velocity <span>m/s</span><input id="aeroVelocity" type="number" min="0.01" max="500" step="0.1" value="15"></label>
+                        <label>Air density <span>kg/m³</span><input id="aeroDensity" type="number" min="0.1" max="5" step="0.001" value="1.225"></label>
+                        <label>Reference temperature <span>°C</span><input id="aeroTemperature" type="number" min="-50" max="100" step="0.1" value="20"></label>
+                        <label>Flow regime<select id="aeroFlowType"><option value="external">External aerodynamics</option><option value="internal">Internal flow</option></select></label>
+                        <label>Turbulence model<select id="aeroTurbulence"><option value="kOmegaSST">k-ω SST</option><option value="kEpsilon">k-ε</option><option value="laminar">Laminar</option></select></label>
+                        <label>Analysis type<select id="aeroAnalysis"><option value="steady">Steady-state</option><option value="transient">Transient</option></select></label>
+                    </div>
+                    <p class="aero-form-hint">These are requested setup values. The SimScale adapter must map them to a supported analysis template and validate boundary assignments before execution.</p>
+                </article>
+                <article class="aero-lab-panel aero-lab-connection">
+                    <h3>03 / Backend connection</h3>
+                    <label>AI Race Engineer API URL<input id="aeroApiUrl" type="url" placeholder="https://your-api.example.com" value="http://localhost:8000"></label>
+                    <div class="aero-actions"><button id="aeroCheckApi" type="button">Check connection</button><button id="aeroSubmitJob" class="primary" type="button" disabled>Submit CFD job</button></div>
+                    <p id="aeroApiStatus" class="aero-status" role="status" aria-live="polite">Backend not checked. Configure and check your API connection.</p>
+                </article>
+                <article class="aero-lab-panel aero-lab-job">
+                    <h3>04 / Simulation job</h3>
+                    <div class="aero-job-grid"><div><span>Job ID</span><strong id="aeroJobId">—</strong></div><div><span>Status</span><strong id="aeroJobStatus">NOT SUBMITTED</strong></div><div><span>Progress</span><strong id="aeroJobProgress">—</strong></div><div><span>Results</span><strong id="aeroJobResults">Awaiting a completed run</strong></div></div>
+                    <p id="aeroJobMessage" class="aero-form-hint">No CFD job has been submitted.</p>
+                </article>
+            </div>
+            <p class="aero-lab-footnote">Engineering note: a successful API response is not proof of a valid CFD model. Geometry preparation, flow-domain creation, boundary conditions, mesh checks, convergence and force-result definitions must all be validated.</p>
+        </section>
         <section class="paddock-section" id="paddockNewsSection" aria-label="Daily motorsport news" hidden>
             <div class="paddock-heading"><div><span class="eyebrow">MOTORSPORT INTELLIGENCE</span><h2>The Paddock</h2><p>Daily developments across racing, vehicle technology and motorsport engineering.</p></div><div class="paddock-heading-actions"><span class="paddock-live"><span class="paddock-live-dot"></span> RSS NEWSWIRE</span><button class="paddock-refresh" id="paddockRefresh" type="button">↻ Refresh feed</button></div></div>
             <div class="paddock-status-row"><span id="paddockFeedStatus" role="status" aria-live="polite">Waiting for news feed…</span><span id="paddockLastUpdated">Updates every 6 hours</span></div>
@@ -86,6 +126,6 @@
         <section class="calculator-section" id="humiditySection" aria-label="Humidity calculator"><h2>Humidity Calculator</h2><p class="calculator-description">Compute specific humidity, absolute humidity and water-vapour mass fraction from temperature, pressure and relative humidity.</p><div class="calculator-grid"><label>Temperature (°C)<input id="humidityTemp" type="number" step="0.1" value="25"></label><label>Pressure (Pa)<input id="humidityPressure" type="number" min="1" step="100" value="101325"></label><label>Relative Humidity (0–1)<input id="humidityRH" type="number" min="0" max="1" step="0.01" value="0.6"></label></div><button id="calculateHumidityButton" type="button">Calculate</button><div class="calculator-results calculator-results-3"><div class="result-card"><span>Spec. Hum. (kg/kg)</span><strong id="humiditySpecific">—</strong></div><div class="result-card"><span>Abs. Hum. (kg/kg)</span><strong id="humidityAbsolute">—</strong></div><div class="result-card"><span>Mass Frac. (–)</span><strong id="humidityMassFraction">—</strong></div></div><p id="humidityError" class="calculator-error" aria-live="polite"></p></section>
         <div class="status"><span class="status-dot"></span><span id="sessionStatus">OFFLINE</span></div><div class="timer"><h2>Session Time</h2><p id="sessionTimer">00:00:00</p></div><button id="sessionButton" type="button">Start Session</button>
     </main>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script><script src="js/rulebooks.js?v=2"></script><script type="module" src="js/vehicle-dynamics.js?v=2"></script><script type="module" src="script.js?v=12"></script><script type="module" src="js/vehicle-navigation.js?v=1"></script><script type="module" src="js/engineering-upgrades.js?v=1"></script><script src="js/telemetry-charts.js?v=4"></script><script type="module" src="js/telemetry-import.js?v=3"></script><script type="module" src="js/paddock-news.js?v=1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script><script src="js/rulebooks.js?v=2"></script><script type="module" src="js/vehicle-dynamics.js?v=2"></script><script type="module" src="script.js?v=12"></script><script type="module" src="js/aero-lab.js?v=1"></script><script type="module" src="js/vehicle-navigation.js?v=1"></script><script type="module" src="js/engineering-upgrades.js?v=1"></script><script src="js/telemetry-charts.js?v=4"></script><script type="module" src="js/telemetry-import.js?v=3"></script><script type="module" src="js/paddock-news.js?v=1"></script>
 </body>
 </html>
