@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T20:00:09.342Z",
+  "lastUpdated": "2026-11-29T07:25:34.789Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,46 @@
     }
   ],
   "items": [
+    {
+      "id": "cf60f4d9a030c6",
+      "title": "Verstappen points out why Mercedes has dominated in Qatar",
+      "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-28T21:16:14.000Z"
+    },
+    {
+      "id": "2d908ad51982e0",
+      "title": "F1 – Russell claims pole in Qatar as Mercedes lock out front row",
+      "summary": "Sport news George Russell claimed pole position for the Qatar Grand Prix as Mercedes secured a front-row lockout, the Briton edging team-mate Kimi Antonelli by 0.128s in a closely contested Qualifying session at Lusail International Circuit. Russell set a benchmark time of 1:21.695 on his first run in Q3 and, despite failing to improve on his final attempt, held on to take pole. Antonelli finished second on 1:21.823,",
+      "link": "https://www.fia.com/news/f1-russell-claims-pole-qatar-mercedes-lock-out-front-row",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-28T20:08:00.000Z"
+    },
+    {
+      "id": "ac2b2f68801106",
+      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+      "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third. Despite it being a strong performance from Mercedes ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-28T19:59:06.000Z"
+    },
+    {
+      "id": "feb6c064ad8114",
+      "title": "F1 - 2026 Qatar Grand Prix Post-Qualifying Press Conference Transcript",
+      "summary": "Sport news DRIVERS 1 – George RUSSELL (Mercedes) 2 – Kimi ANTONELLI (Mercedes) 3 – Lando NORRIS (McLaren) PARC FERMÉ INTERVIEWS (Conducted by Anthony Davidson) Q: George Russell, what an amazing qualifying session that was. A brilliant lap by you, pole position. George RUSSELL: Yes, it's always incredible driving around this circuit because it's so fast, but the car's been absolutely brilliant this weekend. You know,",
+      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-11-28T19:47:00.000Z"
+    },
     {
       "id": "91076f94dc6e5a",
       "title": "F1 Qatar GP: Russell beats Antonelli to pole",
@@ -882,46 +922,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-11-22T13:53:43.000Z"
-    },
-    {
-      "id": "c8087042b336d8",
-      "title": "Hadjar penalised after backing up Russell in Las Vegas GP, Perez given grid drop for Qatar GP",
-      "summary": "Isack Hadjar has received a 10-second penalty for driving unnecessarily slowly in Formula 1’s Las Vegas Grand Prix – the result of his actions under the safety car. The race was neutralised on lap 19 when Sergio Perez and Rafael Camara collided; Max Verstappen was leading team-mate Hadjar but the Red Bulls and Mercedes cars lay within just over a second; the double-stack meant Hadjar ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/hadjar-penalised-after-backing-up-russell-in-las-vegas-gp-perez-given-grid-drop-for-qatar-gp/10876867/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy8v2/s6/george-russell-mercedes-pierre-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-22T09:11:46.000Z"
-    },
-    {
-      "id": "d6ec7b63c84c87",
-      "title": "Vasseur furious with \"unprofessional\" Ferrari clash and demands fresh talks after Las Vegas GP",
-      "summary": "Ferrari team boss Fred Vasseur says Charles Leclerc's contact with Lewis Hamilton in the Las Vegas Grand Prix was \"unacceptable\" and showed \"lack of respect for the team\", with the Formula 1 team set for fresh crisis talks just three weeks after their spat in Mexico. Vasseur had to hold talks with both Leclerc and Hamilton for their costly Mexico skirmish and will do so again after his two ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/vasseur-furious-with-unprofessional-ferrari-clash-and-demands-fresh-talks-after-las-vegas-gp/10876847/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis-.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-22T08:40:17.000Z"
-    },
-    {
-      "id": "92d82e8e889c31",
-      "title": "Verstappen hits back after Russell criticism: “He’s so far below my level”",
-      "summary": "Max Verstappen has hit back at George Russell’s Friday comments by winning Formula 1’s Las Vegas Grand Prix – and delivering scathing remarks afterwards. The pair were involved in an incident in Free Practice 3, with Verstappen breaching what Russell deemed to be a gentlemen’s agreement by overtaking him ahead of a flying lap. The Briton moved to get back ahead but Verstappen ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappens-snarky-revenge-on-george-russell-karma-is-a-bitch/10876811/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YK15yEz0/s6/max-verstappen-red-bull-racing-2.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-22T07:56:20.000Z"
-    },
-    {
-      "id": "26fcb6644fe5f7",
-      "title": "“My mistake was to lift” – Why Antonelli lost power in Las Vegas GP victory battle",
-      "summary": "Kimi Antonelli has explained the quirky “mistake” that cost him a shot at Formula 1 victory in the Las Vegas Grand Prix. The fastest driver in qualifying, Antonelli was sixth on the grid owing to a five-place drop for an engine change and was the only top-10 starter on mediums rather than softs, which contributed to a further two-position drop on lap one. The new world champion recovered ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/my-mistake-was-to-lift-why-antonelli-lost-power-in-las-vegas-gp-victory-battle/10876786/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6VyKxydY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "source": "Autosport F1",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-22T07:27:37.000Z"
     }
   ]
 }
