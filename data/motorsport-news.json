@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:29:42.785Z",
+  "lastUpdated": "2026-11-30T08:19:32.582Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,26 @@
     }
   ],
   "items": [
+    {
+      "id": "3485b4493d2415",
+      "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+      "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-29T22:12:58.000Z"
+    },
+    {
+      "id": "dda96b68529e8f",
+      "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
+      "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-11-29T20:49:15.000Z"
+    },
     {
       "id": "5917fb70bd8683",
       "title": "F1 – Antonelli wins in Qatar as damage hampers Russell",
@@ -102,6 +122,16 @@
       "source": "Autosport",
       "category": "Engineering",
       "publishedAt": "2026-11-29T11:29:29.000Z"
+    },
+    {
+      "id": "3934cfebcc0a9c",
+      "title": "FIA World Cup winner Q&A: Kean Nakamura-Berta",
+      "summary": "Sport news Starting sixth on the grid, what were you realistically anticipating based on how difficult progress was in the Qualification Race? “We thought, to be honest, we needed a bit of a Macau miracle to happen today to have a fighting chance, even for a podium. I never thought a win was really possible going into the night yesterday. I got a good start and somehow ended up P2 at Lisboa and from then on, we manag",
+      "link": "https://www.fia.com/news/fia-world-cup-winner-qa-kean-nakamura-berta",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-29T10:46:00.000Z"
     },
     {
       "id": "a5f8a12170c9c2",
@@ -892,36 +922,6 @@
       "source": "Autosport",
       "category": "General Motorsport",
       "publishedAt": "2026-11-23T15:38:17.000Z"
-    },
-    {
-      "id": "51a002b960d822",
-      "title": "Peugeot quits WEC, Citroen and Opel to wind down Formula E programmes",
-      "summary": "Peugeot has withdrawn from the World Endurance Championship with immediate effect, while sister brands Citroen and Opel will pull out of Formula E after the 2027 season, as one of the world's biggest automotive groups turns its back on motorsport. On Monday, Stellantis announced that it is winding down its entire motorsport division at Satory, affecting all factory programmes operated out of ... Keep reading",
-      "link": "https://www.autosport.com/wec/news/peugeot-quits-wec-citroen-and-opel-to-wind-down-formula-e-programmes/10877231/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6x7LlqrY/s6/94-peugeot-totalenergies-peuge-2.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-11-23T14:49:31.000Z"
-    },
-    {
-      "id": "5679ba25a0b7ed",
-      "title": "Cataclean acquires former Plato Mercedes team assets",
-      "summary": "The CPRL Mercedes team looks set to continue in the British Touring Car Championship next season with the acquisition of its assets by Cataclean. The team, originally known as Plato Racing, went into administration in August, just days after Adam Morgan had scored the first full-points Sunday race win for the Mercedes A35 Saloon at Knockhill. Team founder Jason Plato was ousted from the helm ... Keep reading",
-      "link": "https://www.autosport.com/btcc/news/cataclean-acquires-mercedes-team-assets/10877240/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvMp1Y/s6/morgan-r6tb0837-jpg.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-23T14:42:42.000Z"
-    },
-    {
-      "id": "31fa5035bfa9e1",
-      "title": "Was the Las Vegas GP best race of the year - or too fake?",
-      "summary": "The nature of the Las Vegas Grand Prix divided opinion in Formula 1's fanbase, and these opposing views were shared across the grid as the myriad overlapping passes were lauded and derided in equal measure. Among the numerous changes for the lead, as Max Verstappen had to bat away passes from George Russell, Kimi Antonelli, and Lando Norris at various intervals throughout, the race was ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/was-the-las-vegas-gp-best-race-of-the-year-or-too-fake/10877213/",
-      "image": "https://cdn-1.motorsport.com/images/amp/01QNEJe0/s6/lando-norris-mclaren-andrea-ki.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-23T13:44:36.000Z"
     }
   ]
 }
