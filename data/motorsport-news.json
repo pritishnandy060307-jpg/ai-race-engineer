@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T08:19:32.582Z",
+  "lastUpdated": "2026-12-01T02:00:53.167Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,86 @@
     }
   ],
   "items": [
+    {
+      "id": "125a3e15126c15",
+      "title": "Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’",
+      "summary": "Jorge Martin admitted he feels emotional about his departure from Aprilia, despite falling out with the team last year, saying he will miss the people he once “wanted to kill”. Martin is leaving Aprilia after just two seasons to start a new chapter with Yamaha, having joined the Noale factory in 2025 as the reigning MotoGP champion. Their relationship soured over the early part of last ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/jorge-martin-on-aprilia-exit-i-will-miss-the-people-i-wanted-to-kill-last-year/10879503/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdeX1a0/s6/jorge-martin-aprilia-racing-te.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-30T17:07:54.000Z"
+    },
+    {
+      "id": "8491dfbcd78695",
+      "title": "FIA to launch inaugural FIA Esports Cross Car Cup, with Finals set for Maastricht in January 2027",
+      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced the launch of the inaugural FIA Esports Cross Car Cup, a new global Esports competition designed to bring the excitement and accessibility of grassroots motor sport to sim racing. The FIA Esports Cross Car Cup aims to capture the magic of ",
+      "link": "https://www.fia.com/news/fia-launch-inaugural-fia-esports-cross-car-cup-finals-set-maastricht-january-2027",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-11-30T15:30:00.000Z"
+    },
+    {
+      "id": "a9bd329169c193",
+      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+      "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others stakeholders were sceptical of the prospective team's ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-30T14:56:30.000Z"
+    },
+    {
+      "id": "6f9309e704ccca",
+      "title": "Marquez and Bagnaia to take part in Valencia MotoGP test",
+      "summary": "Despite his retirement announcement on Friday, Marc Marquez will take part in Tuesday’s MotoGP test in Valencia riding Ducati’s new 850cc machine alongside new signing Pedro Acosta. Meanwhile, Francesco Bagnaia will make his debut with Aprilia, despite initially being declared unfit. The Valencia test, commonly considered as the first day of the 2027 campaign, will feature the public ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/marquez-and-bagnaia-set-to-take-part-in-valencia-motogp-test/10879453/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Gg2/s6/camiones-ducati-37-y-93-3.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-30T13:49:51.000Z"
+    },
+    {
+      "id": "1898164f285f45",
+      "title": "The seismic repercussions of Marquez’s MotoGP retirement",
+      "summary": "Four days after Marc Marquez caught the entire world off guard with the sudden announcement of his retirement, the MotoGP paddock is gradually emerging from its state of shock. So too are the fans, the journalists, the championship’s management and the Ducati executives, whose plans have been thrown into disarray by the reigning champion’s decision to walk away from the additional two years ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/the-seismic-repercussions-of-marquezs-motogp-retirement/10879430/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxGx2/s6/marc-marquez-ducati-team-3.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-11-30T13:00:12.000Z"
+    },
+    {
+      "id": "8a6a8549714892",
+      "title": "Wales secures new multi-year deal to host European Rally Championship",
+      "summary": "Wales will continue to host a round of the European Rally Championship next year following the announcement of a seven-round 2027 calendar for the championship’s 75th season. Rali Ceredigion joined the ERC on an initial three-year deal from 2024. Its challenging asphalt stages around host town Aberystwyth have proved to be a hit with drivers and teams. This year, five-time World Rally ... Keep reading",
+      "link": "https://www.autosport.com/erc/news/wales-secures-new-multi-year-deal-to-host-european-rally-championship-/10879396/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qX5gE46/s6/hayden-paddon-john-kennard-hyu.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-11-30T11:26:47.000Z"
+    },
+    {
+      "id": "c0b31d71e338af",
+      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
+      "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same pain that is understood to have bothered him since Friday. So it is a waiting game for Stroll with such a quick ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-11-30T10:36:11.000Z"
+    },
+    {
+      "id": "71c932057f7b5b",
+      "title": "FIA confirms seven-round calendar for 75th European Rally Championship season",
+      "summary": "Sport news The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today confirmed the calendar for the landmark 75th season of the FIA European Rally Championship (ERC), featuring seven rounds across Europe from April to October 2027. The 2027 calendar will see the championship visit Spain, Sweden, Poland, Czech Repub",
+      "link": "https://www.fia.com/news/fia-confirms-seven-round-calendar-75th-european-rally-championship-season",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-11-30T10:11:00.000Z"
+    },
     {
       "id": "3485b4493d2415",
       "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
@@ -842,86 +922,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-11-24T17:59:55.000Z"
-    },
-    {
-      "id": "edb618b77b7e6a",
-      "title": "LOEB AND KRISTOFFERSSON TO HEADLINE INAUGURAL FIA RALLYCROSS WORLD CUP AS ENTRY LIST IS REVEALED",
-      "summary": "Sport news Bringing together some of the biggest names in international motor sport alongside the next generation of rallycross talent, the landmark event will see drivers go head-to-head on a brand-new rallycross layout at the Ancol Rallycross Circuit Jakarta, each with their sights set on becoming an FIA Rallycross World Cup winner. RX1 - A CLASH OF TITANS With a remarkable 17 FIA World Championship titles between ",
-      "link": "https://www.fia.com/news/loeb-and-kristoffersson-headline-inaugural-fia-rallycross-world-cup-entry-list-revealed",
-      "image": "",
-      "source": "FIA",
-      "category": "Rally",
-      "publishedAt": "2026-11-24T17:33:00.000Z"
-    },
-    {
-      "id": "8e63e6e38edd39",
-      "title": "Rovanpera: New 2027 WRC cars will see \"everybody start from zero\"",
-      "summary": "Kalle Rovanpera expects the 2027 World Rally Championship to be a reset for the drivers with ‘everybody starting from zero’ as they adapt to all-new Rally1 cars. After a year on the sidelines, the two-time world champion will rejoin the WRC next season to contest a partial campaign with Toyota, piloting a new 2027 specification GR Yaris. Next season is not only a comeback to rallying for ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/rovanpera-new-2027-wrc-cars-will-see-everybody-start-from-zero/10877526/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQnexY/s6/kalle-rovanpera-2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-11-24T17:14:16.000Z"
-    },
-    {
-      "id": "af248503aafc63",
-      "title": "Richards set to step down as Motorsport UK chairman",
-      "summary": "David Richards is set to step down as chairman of Motorsport UK with Morgan Motor Company’s Steve Armstrong serving as his replacement. The change will go through on 1 January 2027 and comes after Richards served the maximum of three, three-year periods as chairman of the governing body for British four-wheeled motorsport. Richards’ time at Motorsport UK has been an overwhelming ... Keep reading",
-      "link": "https://www.autosport.com/general/news/richards-set-to-step-down-as-motorsport-uk-chairman/10877268/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YP74V1e2/s6/motorsport-uk-chairman-announc-2.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-24T15:01:18.000Z"
-    },
-    {
-      "id": "b7d7f7d484dfbc",
-      "title": "Slater to replace Camara for rest of F2 season as Tsolov becomes title favourite",
-      "summary": "Freddie Slater will make his Formula 2 debut in this year’s season-ending Qatar and Abu Dhabi rounds. The butterfly effect originating in Esteban Ocon’s fallout with the Haas Formula 1 team means Rafael Camara has been drafted in by the American squad ahead of his full-time debut in the world championship, ending the F2 standings leader’s title bid. Consequently, Slater has been ... Keep reading",
-      "link": "https://www.autosport.com/formula2/news/slater-replaces-camara-in-f2/10877445/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YWKAlGkY/s6/freddie-slater-audi-f1-team-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-24T12:32:26.000Z"
-    },
-    {
-      "id": "67a5804184b3f8",
-      "title": "New Super Formula champion eyes dream IndyCar move to \"demonstrate\" Japan's quality",
-      "summary": "New Super Formula champion Kakunoshin Ohta says he wants to demonstrate the value of the Japanese racing scene as he continues to work towards his IndyCar dream. Honda-backed Ohta secured the title with a race to spare in Saturday’s opening contest of last weekend’s Suzuka finale with a second-place finish behind Ayumu Iwasa, and rounded off his title-winning campaign by finishing runner-up ... Keep reading",
-      "link": "https://www.autosport.com/super-formula/news/super-formula-champion-eyes-indycar-move/10877424/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6DGgOQDY/s6/kakunoshin-ohta-docomo-team-da.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-24T11:40:46.000Z"
-    },
-    {
-      "id": "22cb27fbec41f2",
-      "title": "The reasons behind Peugeot's WEC Hypercar exit",
-      "summary": "Peugeot’s decision to step away from the World Endurance Championship at the end of 2026 has come as a major surprise. It was one of the first mainstream manufacturers to commit to the new Hypercar regulations, making its debut midway through the 2022 season, six months before the next wave of entrants joined the class. Even as results remained below expectations, Peugeot stayed committed ... Keep reading",
-      "link": "https://www.autosport.com/wec/news/the-reasons-behind-peugeots-wec-hypercar-exit/10877384/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YN7vwpP6/s6/94-peugeot-totalenergies-peuge-3.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-11-24T10:24:21.000Z"
-    },
-    {
-      "id": "97e3c7da4f4f0e",
-      "title": "Max Verstappen considering 2027 Daytona 24 Hours entry",
-      "summary": "Ahead of the Formula 1 Las Vegas Grand Prix, Max Verstappen first paid a visit to Daytona. The Dutchman said he was primarily there to film content with Red Bull, but the visit also raises the question of whether he is seriously considering taking part in the Rolex 24, the endurance race held on the road course of Daytona International Speedway. When Autosport put that question to him during ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappen-reveals-he-is-considering-2027-daytona-24-hours-entry/10877159/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6VyKxMwY/s6/max-verstappen-red-bull-racing.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-11-23T17:43:13.000Z"
-    },
-    {
-      "id": "7a01e824792650",
-      "title": "Autosport Business Awards open nominations to recognise excellence across global motorsport industry",
-      "summary": "Nominations are open for the Autosport Business Awards, sponsored by LIQUI MOLY, that will be presented at the Autosport Awards. The four awards celebrate the commercial achievements that underpin motorsport, and highlight the businesses and initiatives making an impact both on and off the track. Industry professionals can nominate themselves, their organisations or peers, to allow ... Keep reading",
-      "link": "https://www.autosport.com/autosport-awards/news/autosport-business-awards-open-nominations-to-recognise-excellence-across-global-motorsport-industry/10877252/",
-      "image": "https://cdn-1.motorsport.com/images/amp/25d3GRE0/s6/greg-james-bbc-radio-1-present.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-23T15:38:17.000Z"
     }
   ]
 }
