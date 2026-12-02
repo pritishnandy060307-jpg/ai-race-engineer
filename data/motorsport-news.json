@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T02:00:53.167Z",
+  "lastUpdated": "2026-12-02T02:25:06.269Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,86 @@
     }
   ],
   "items": [
+    {
+      "id": "54a095acb6b73a",
+      "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
+      "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail. That was ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-01T17:00:38.000Z"
+    },
+    {
+      "id": "b542c29e6afc7b",
+      "title": "MotoGP Valencia test: Quartararo fastest on Honda debut as 850cc era begins",
+      "summary": "Fabio Quartararo started his new chapter at Honda by topping the first pre-season test of 2027 at Valencia, as retiring MotoGP champion Marc Marquez finished fifth for Ducati. MotoGP’s new-generation, Pirelli-shod 850cc bikes made their public debut at Circuit Ricardo Tormo on Tuesday, just two days after the 2026 season ended at the same venue. While Ducati led the timesheets for the ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/motogp-valencia-test-quartararo-fastest-on-honda-debut/10879728/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6n7beyM0/s6/fabio-quartararo-honda-hrc-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-01T16:32:56.000Z"
+    },
+    {
+      "id": "1d521adf35a420",
+      "title": "Fernandez emerges as option to replace Marquez at Ducati for MotoGP 2027",
+      "summary": "Marc Marquez announced his retirement from MotoGP on Friday morning, a few minutes before the start of FP1 at the Valencia Grand Prix. He did so unexpectedly and in spectacular fashion, leaving everyone in a state of shock. Some riders' agents saw the announcement as an opportunity for their clients to find a potentially better seat on the grid. In particular, Raul Fernandez's manager began ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/fernandez-emerges-as-option-to-replace-marquez-at-ducati-for-motogp-2027/10879680/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0JXR5xNY/s6/raul-fernandez-trackhouse-raci-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-01T14:45:54.000Z"
+    },
+    {
+      "id": "7c52cda41b9fff",
+      "title": "WSR makes expansion for 2027 BTCC season",
+      "summary": "Multiple title-winning BMW team West Surrey Racing is plotting an expansion back up to four cars for next season’s British Touring Car Championship. That is the major takeaway from BTCC organiser TOCA’s unveiling of its TBL (TOCA BTCC Licence) holders for next season’s campaign, on which there are 24 putative entrants signed up. This is a small decline from the 26 that were announced ... Keep reading",
+      "link": "https://www.autosport.com/btcc/news/wsr-makes-expansion-for-2027-btcc-season/10879659/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VWbGx2/s6/daryl-de-leon-wsr.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-01T14:00:02.000Z"
+    },
+    {
+      "id": "87b68705d91acd",
+      "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
+      "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari faced in getting the SF-26 into its operating window, the outcome was also shaped by some episodes, and the performance gap to Red Bull's Max Verstappen and ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-01T11:50:32.000Z"
+    },
+    {
+      "id": "2630f7a96a1865",
+      "title": "Highly-anticipated Valencia test kickstarts MotoGP's 850cc era",
+      "summary": "MotoGP’s new 850cc era is finally under way, with Tuesday’s Valencia test marking the official start of the 2027 season. Although the manufacturers had already carried out extensive private testing with their new bikes, Tuesday marked the first opportunity for them to run the prototypes in public. The morning session officially started at 10am local time, but the track remained silent ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/valencia-test-kickstarts-new-motogp-era/10879596/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdeXnV0/s6/jorge-martin-yamaha-factory-ra-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-01T10:47:49.000Z"
+    },
+    {
+      "id": "6335416ce14156",
+      "title": "Hyundai reveals updated Rally2 car for WRC customers",
+      "summary": "Hyundai Motorsport has unveiled the updated i20 N Evo Rally2 car that will form the basis of its continuation in the World Rally Championship - albeit from a customer-racing standpoint. The Korean marque has spent several months developing a third iteration of its Rally2 car after electing against constructing an all-new Rally1 car built to the 2027 technical rules. Its reveal comes after ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/hyundai-reveals-updated-rally-car/10879586/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2-2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-01T10:22:53.000Z"
+    },
+    {
+      "id": "fe0fa3b5243dee",
+      "title": "What would you like to ask Juan Pablo Montoya?",
+      "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-a-half years in F1, during which he claimed 13 pole positions, seven grand prix victories, and made a mark as an uncompromising driver on track and ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-01T10:07:47.000Z"
+    },
     {
       "id": "125a3e15126c15",
       "title": "Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’",
@@ -842,86 +922,6 @@
       "source": "Autosport",
       "category": "Endurance",
       "publishedAt": "2026-11-25T14:34:31.000Z"
-    },
-    {
-      "id": "85ce7cdb20732d",
-      "title": "Skoda considers WRC Rally1 update kit for 2027",
-      "summary": "Skoda Motorsport is considering developing a Rally1 kit, enabling its Rally2 car to contest the World Rally Championship top tier next year. New technical regulations for 2027 afford Rally2 manufacturers the opportunity to upgrade their machinery to Rally1 classification through the FIA’s update kit launched in June this year. The kit, costing €7,500, comprises new front bumpers and ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/skoda-considers-wrc-rally1-update-kit-for-2027/10877650/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvMXGY/s6/robert-virves.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-11-25T14:03:21.000Z"
-    },
-    {
-      "id": "dca42972d5b006",
-      "title": "World’s Smartest Driver crowned in Paris | The FIA has announced the winner of its Smart Driving Challenge 2026",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced Alexandre Stricher as the winner of the FIA Smart Driving Challenge 2026 (FIA SDC) following a live, head-to-head final in Paris. Alexandre secured the title of World’s Smartest Driver for the sixth time following a live final against runn",
-      "link": "https://www.fia.com/news/worlds-smartest-driver-crowned-paris-fia-has-announced-winner-its-smart-driving-challenge-2026",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-25T13:09:00.000Z"
-    },
-    {
-      "id": "b99ae29f86c0d2",
-      "title": "F1 - 2026 Qatar GP Schedule of Press Conferences",
-      "summary": "Sport news DATE TIME DRIVER / TEAM MEMBER Thursday, 26 November 1730hrs 1800hrs Oliver Bearman (Haas) George Russell (Mercedes) Isack Hadjar (Red Bull) Sergio Pérez (Cadillac) Charles Leclerc (Ferrari) Oscar Piastri (McLaren) Friday, 27 November 1830hrs Ayao Komatsu (Haas) Laurent Mekies (Red Bull) James Vowles (Williams) Saturday, 28 November Post-Qualifying Top three fastest drivers Sunday, 29 November Post-Race Fi",
-      "link": "https://www.fia.com/news/f1-2026-qatar-gp-schedule-press-conferences",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-25T11:12:00.000Z"
-    },
-    {
-      "id": "02eda918d85c51",
-      "title": "Opel and Citroen exit is not a betrayal of Formula E, but a major blow at the worst possible time",
-      "summary": "What many had feared has unfortunately come to pass. In light of the substantial financial hole that emerged at the end of 2025 and the losses recorded in the third quarter of this year, Stellantis has decided to close almost all of its programmes, including those in Formula E, which at the end of 2027 will lose Citroen and Opel. However, it is important to understand that this decision goes ... Keep reading",
-      "link": "https://www.autosport.com/formula-e/news/opel-and-citroen-exit-is-not-a-betrayal-of-formula-e-but-a-major-blow-at-the-worst-possible-time/10877649/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YWKA31DY/s6/citroen-racing-citroen-e-cx-2.jpg",
-      "source": "Autosport",
-      "category": "Formula E",
-      "publishedAt": "2026-11-25T11:04:50.000Z"
-    },
-    {
-      "id": "d62df87d5b2779",
-      "title": "Browning reveals hardest aspect of maiden Super Formula season",
-      "summary": "Williams Formula 1 reserve driver Luke Browning says getting up to speed on new circuits was the hardest aspect of his Super Formula season, as he sealed the Rookie of the Year title. Driving for the Toyota-powered Kondo Racing squad, Browning concluded his first campaign in the Japanese single-seater series 13th overall with a pair of fourth-place finishes at Motegi and Suzuka as his best ... Keep reading",
-      "link": "https://www.autosport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877643/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0ZqAezM6/s6/luke-browning-realize-kondo-ra.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-25T10:50:43.000Z"
-    },
-    {
-      "id": "37340f1d462730",
-      "title": "Six ways Marquez outgunned Aprilia to the 2026 MotoGP title",
-      "summary": "For a rider who could always win on raw speed, Marc Marquez had to become creative both on and off the track to compensate for his physical limitations in MotoGP this year. Winning the 2026 MotoGP title required the Ducati star to become more strategic than ever, both in how he attacked race weekends and how he conducted himself away from the track. This continuous pursuit of ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/six-ways-marc-marquez-outgunned-aprilia-to-the-2026-motogp-title/10877609/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXb4Vn2/s6/marc-marquez-ducati-team-jorge-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-25T09:43:46.000Z"
-    },
-    {
-      "id": "cc43873136a731",
-      "title": "Alonso: “We can't be competitive with the power unit we have”",
-      "summary": "Fernando Alonso says Honda is “a very long way behind” its Formula 1 rivals and Aston Martin therefore “can’t be competitive” with the Japanese engine, albeit expressing hope for the future. As F1 switched to power units featuring 47% electrical energy, Honda’s new powertrain has been lacking both power and reliability. The ADUO upgrade introduced by the manufacturer at the Dutch ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68VwBRQ2/s6/fernando-alonso-aston-martin-r-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-25T09:16:47.000Z"
-    },
-    {
-      "id": "d31ad59f617cc3",
-      "title": "What's next for Herta after F1 2027 snub?",
-      "summary": "Cadillac's decision to stick with veteran incumbent Valtteri Bottas to partner Sergio Perez is a choice for continuity and stability after a debut campaign plagued with issues for Formula 1's 11th team in 2026. It also raises key questions over what's next for Colton Herta. With Cadillac's majority owner TWG enamoured with the prospect of having an American driver in one of its cars before too ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/whats-next-for-herta-after-f1-2027-snub/10877533/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0arKWNy2/s6/colton-herta-hitech-gp-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-24T17:59:55.000Z"
     }
   ]
 }
