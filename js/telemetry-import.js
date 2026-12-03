@@ -1,3 +1,5 @@
+import { validateTelemetryRows } from "./telemetry-analysis-core.mjs";
+
 const FIELD_DEFS = [
   { key: "time", label: "Time (required)", aliases: ["time", "timestamp", "elapsed", "elapsed time", "session time", "time s", "time (s)"], required: true },
   { key: "speed", label: "Speed (required)", aliases: ["speed", "speed kmh", "speed km/h", "vehicle speed", "velocity", "speed (km/h)", "speed_kmh"], required: true },
@@ -191,8 +193,6 @@ function loadDataset() {
         if (value !== null) sample[target] = value;
       }
     }
-    if (sample.throttlePercent !== undefined) sample.throttlePercent = Math.max(0, Math.min(100, sample.throttlePercent));
-    if (sample.brakePercent !== undefined) sample.brakePercent = Math.max(0, Math.min(100, sample.brakePercent));
     if (sample.distanceM !== undefined && document.getElementById("telemetryDistanceUnit").value === "km") sample.distanceM *= 1000;
     normalized.push(sample);
   }
@@ -209,6 +209,11 @@ function loadDataset() {
   }
   if (deduplicated.length < 2 || deduplicated[deduplicated.length - 1].timeSeconds <= deduplicated[0].timeSeconds) {
     showMessage("Telemetry must contain at least two distinct, increasing timestamps.", true);
+    return;
+  }
+  const validation = validateTelemetryRows(deduplicated);
+  if (!validation.valid) {
+    showMessage("Dataset rejected: " + validation.errors.join(" "), true);
     return;
   }
   state.mappings = mapping;
