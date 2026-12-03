@@ -9,7 +9,7 @@ const DEFAULT_LIMITS = {
   steeringDeg: [-1080, 1080]
 };
 
-const finite = value => Number.isFinite(Number(value));
+const finite = value => value !== null && value !== undefined && String(value).trim() !== "" && Number.isFinite(Number(value));
 const numeric = value => finite(value) ? Number(value) : null;
 const mean = values => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
 const max = values => values.length ? Math.max(...values) : null;
