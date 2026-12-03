@@ -100,6 +100,43 @@ function appendSectorTable(panel, lap) {
   panel.append(wrap);
 }
 
+function appendBrakingEvents(panel, lap) {
+  const events = lap?.brakingEvents ?? [];
+  panel.append(node("h4", "", "Detected braking events"));
+  panel.append(node("p", "analysis-note", "Events are contiguous samples at or above 20% brake input. The threshold is a configurable analysis convention, not a universal definition of a braking zone."));
+  const wrap = node("div", "analysis-table-wrap");
+  const table = node("table");
+  const head = node("thead");
+  const header = node("tr");
+  ["Event", "Start time", "Duration", "Entry speed", "Minimum speed", "Exit speed", "Peak brake", "Peak |lat G|"].forEach(label => header.append(node("th", "", label)));
+  head.append(header);
+  const body = node("tbody");
+  for (const event of events) {
+    const row = node("tr");
+    [
+      "B" + event.index,
+      format(event.startTimeSeconds, 2, " s"),
+      format(event.durationSeconds, 2, " s"),
+      format(event.entrySpeedKmh, 1, " km/h"),
+      format(event.minimumSpeedKmh, 1, " km/h"),
+      format(event.exitSpeedKmh, 1, " km/h"),
+      format(event.peakBrakePercent, 1, "%"),
+      format(event.peakLateralG, 2, " g")
+    ].forEach(value => row.append(node("td", "", value)));
+    body.append(row);
+  }
+  if (!events.length) {
+    const row = node("tr");
+    const cell = node("td", "", "No braking events detected, or brake channel is unavailable.");
+    cell.colSpan = 8;
+    row.append(cell);
+    body.append(row);
+  }
+  table.append(head, body);
+  wrap.append(table);
+  panel.append(wrap);
+}
+
 function appendLapComparison(panel, laps) {
   const ranked = laps.filter(lap => Number.isFinite(lap.durationSeconds) && lap.durationSeconds > 0).sort((a, b) => a.durationSeconds - b.durationSeconds);
   if (ranked.length < 2) return;
@@ -191,7 +228,10 @@ function render(detail) {
   appendKpis(panel, analysis);
   appendWarnings(panel, analysis, detail.duplicateTimes || 0);
   const best = analysis.bestLap;
-  if (best) appendSectorTable(panel, best);
+  if (best) {
+    appendSectorTable(panel, best);
+    appendBrakingEvents(panel, best);
+  }
   appendLapComparison(panel, analysis.laps);
   appendRecommendations(panel, analysis);
   updateLapComparison(analysis);
