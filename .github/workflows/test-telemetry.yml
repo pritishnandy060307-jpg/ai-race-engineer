@@ -4,6 +4,9 @@ on:
   pull_request:
     paths:
       - "js/telemetry-analysis-core.mjs"
+      - "js/telemetry-import.js"
+      - "js/telemetry-analysis-ui.js"
+      - "index.html"
       - "tests/telemetry-analysis.test.mjs"
       - ".github/workflows/test-telemetry.yml"
   push:
