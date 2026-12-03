@@ -199,6 +199,10 @@ function loadDataset() {
   }
   if (normalized.length < 2) { showMessage("Fewer than two valid rows remain after parsing. Check your column mapping and units.", true); return; }
   if (mapping.time === mapping.speed) { showMessage("Time and Speed cannot use the same source column.", true); return; }
+  let outOfOrderRows = 0;
+  for (let i = 1; i < normalized.length; i++) {
+    if (normalized[i].timeSeconds < normalized[i - 1].timeSeconds) outOfOrderRows++;
+  }
   normalized.sort((a, b) => a.timeSeconds - b.timeSeconds);
   const deduplicated = [];
   let duplicateTimes = 0;
@@ -227,7 +231,7 @@ function loadDataset() {
   const summary = document.getElementById("telemetryImportSummary");
   summary.innerHTML = `<strong>Imported dataset: ${escapeHtml(state.fileName)}</strong><span>${deduplicated.length.toLocaleString()} unique samples · ${duration.toFixed(2)} s time span · peak speed ${Math.max(...speeds).toFixed(1)} km/h · ${invalid} invalid rows skipped · ${duplicateTimes} duplicate timestamps removed</span>`;
   summary.innerHTML += "<span>Lap comparison uses explicit lap numbers when available, otherwise cumulative-distance resets. Without either, the recording is treated as one run.</span>";
-  window.dispatchEvent(new CustomEvent("telemetry-dataset-loaded", { detail: { rows: deduplicated, duplicateTimes, fileName: state.fileName } }));
+  window.dispatchEvent(new CustomEvent("telemetry-dataset-loaded", { detail: { rows: deduplicated, duplicateTimes, outOfOrderRows, fileName: state.fileName } }));
   document.getElementById("telemetryImportStatus").textContent = "DATA LOADED";
   showMessage(advancedChartsLoaded
     ? "Dataset loaded locally. The advanced telemetry charts and imported-data charts now show your file; dashboard cards and session simulation remain separate."
