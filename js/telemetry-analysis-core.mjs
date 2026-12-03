@@ -129,7 +129,7 @@ function enrichLap(lap) {
   const lateral = samples.map(row => numeric(row.lateralG)).filter(value => value !== null);
   const longitudinal = samples.map(row => numeric(row.longitudinalG)).filter(value => value !== null);
   const overlap = samples.filter(row => numeric(row.brakePercent) >= 20 && numeric(row.throttlePercent) >= 20).length;
-  const coasting = samples.filter(row => numeric(row.brakePercent) < 5 && numeric(row.throttlePercent) < 5 && numeric(row.speedKmh) > 10).length;
+  const coasting = samples.filter(row => numeric(row.brakePercent) !== null && numeric(row.brakePercent) < 5 && numeric(row.throttlePercent) !== null && numeric(row.throttlePercent) < 5 && numeric(row.speedKmh) > 10).length;
   const startDistance = distances.length ? min(distances) : null;
   const endDistance = distances.length ? max(distances) : null;
   const sectors = [];
