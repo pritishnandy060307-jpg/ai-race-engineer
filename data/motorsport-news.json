@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T02:25:06.269Z",
+  "lastUpdated": "2026-12-03T07:15:59.169Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,86 @@
     }
   ],
   "items": [
+    {
+      "id": "d145768dee26aa",
+      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
+      "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September. Red Bull has won four ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-02T17:00:03.000Z"
+    },
+    {
+      "id": "cfc44085d872b5",
+      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
+      "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix. Verstappen indicated that he was exploring the possibility of adding the ... Keep reading",
+      "link": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-02T15:05:09.000Z"
+    },
+    {
+      "id": "de24f6eeb003a0",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix Preview",
+      "summary": "Sport news FIA Formula One World Championship Formula 1 SEASON 2026 Sport Circuit 1SportFIA Formula One World ChampionshipCircuitSEASON 2026Formula 100 Wednesday, December 2, 2026 - 2:30pm Wednesday, December 2, 2026 - 2:30pm",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-02T13:30:00.000Z"
+    },
+    {
+      "id": "5bb91b1c64fd0d",
+      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
+      "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3. The 2026 F1 champion also has some sportscar experience ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-02T13:02:01.000Z"
+    },
+    {
+      "id": "ab98de78378b92",
+      "title": "Dakar Rally legend Al-Attiyah joins Ford in expanded 2027 line-up",
+      "summary": "Reigning Dakar Rally champion Nasser Al-Attiyah has signed a high-profile deal with Ford for 2027 following Dacia’s exit from the World Rally-Raid Championship. Al-Attiyah had been searching for a new seat ever since Renault Group brand Dacia announced that it would pull the plug on its factory rally-raid programme after this year’s Dakar Rally in January. While his 2026 ... Keep reading",
+      "link": "https://www.autosport.com/dakar/news/dakar-legend-al-attiyah-joins-ford/10879848/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6x7La1RY/s6/2027-fordracing-nasseralattiya.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-02T12:04:07.000Z"
+    },
+    {
+      "id": "81816e37d7a135",
+      "title": "F1 - 2026 Abu Dhabi GP Schedule of Press Conferences",
+      "summary": "Sport news DATE TIME DRIVER / TEAM MEMBER Thursday, 03 December 1430hrs 1500hrs Lewis Hamilton (Ferrari) Lando Norris (McLaren) Arvid Lindblad (Racing Bulls) Kimi Antonelli (Mercedes) Max Verstappen (Red Bull) Alex Albon (Williams) Friday, 04 December 1530hrs Pedro De La Rosa (Aston Martin) Fred Vasseur (Ferrari) Toto Wolff (Mercedes) Saturday, 05 December Post-Qualifying Top three fastest drivers Sunday, 06 December",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-gp-schedule-press-conferences",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "id": "6c155fa5f7b556",
+      "title": "Milestone moment as Formula Regional Asian Championship Certified by FIA returns for 2027",
+      "summary": "Sport news The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, in partnership with FIA Member Club, Automobile General Association Macao-China (AAMC), is delighted to announce the return of the Formula Regional Asian Championship Certified by FIA for the 2027 season onwards. The announcement heralds a significant miles",
+      "link": "https://www.fia.com/news/milestone-moment-formula-regional-asian-championship-certified-fia-returns-2027",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-02T09:56:00.000Z"
+    },
+    {
+      "id": "7c3932ab412308",
+      "title": "The performance drop from MotoGP's 1000cc bikes to 850cc as shown in Valencia test",
+      "summary": "That MotoGP’s new breed of 850cc bikes will be slower than their predecessors had been known for years. Slashing speed and making racing safer had been one of the key goals for MotoGP when it began devising the 2027 technical regulations. However, with all previous tests having taken place behind closed doors, there was limited information about how 850cc bikes would perform on track. There ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/performance-drop-from-motogp-1000cc-bikes-to-850cc/10879811/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0R7B3gg2/s6/marco-bezzecchi-aprilia-racing-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-02T09:40:25.000Z"
+    },
     {
       "id": "54a095acb6b73a",
       "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
@@ -842,86 +922,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-11-26T09:04:37.000Z"
-    },
-    {
-      "id": "c945339d184ce0",
-      "title": "Williams breaches F1 2025 cost cap, Alpine guilty of procedural violation",
-      "summary": "Williams and Alpine have fallen foul of Formula 1's 2025 cost cap, reaching an Accepted Breach Agreement with the FIA, with Williams incurring a sporting penalty for overspending and Alpine handed a fine. The FIA announced on Wednesday that Williams overspent the 2025 cost cap by £627,000 or 0.48%. The overspend was found to be unintentional through the way the team interpreted the financial ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/williams-breaches-2025-f1-cost-cap-reveals-penalty/10877744/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lLL572/s6/pierre-gasly-alpine-carlos-sai-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-25T16:42:17.000Z"
-    },
-    {
-      "id": "42cf6a4f36beac",
-      "title": "FIA completes its review of compliance with the 2025 FIA Formula 1 Financial Regulations",
-      "summary": "Sport news The review of the Reporting Documentation was a very thorough and intensive process spanning almost eight months. FIA confirms that the review process is particularly time consuming considering both the complexities of the Financial Regulations and the necessity to assess technical aspects (and related cost treatment) of activities of development undertaken by F1 Teams and PU Manufacturers. The FIA confirm",
-      "link": "https://www.fia.com/news/fia-completes-its-review-compliance-2025-fia-formula-1-financial-regulations",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-25T16:00:00.000Z"
-    },
-    {
-      "id": "a763ddd46c7942",
-      "title": "Accepted Breach agreement between Alpine Racing Limited and the FIA for procedural breach of the FIA Formula 1 Financial Regulations for F1 Teams",
-      "summary": "Sport news Alpine Racing Limited (“ALPINE”) was found to have committed a Procedural Breach under the Financial Regulations notwithstanding the fact that its Relevant Costs during the 2025 Reporting Period were below the Cost Cap. The Cost Cap Administration offered ALPINE an Accepted Breach Agreement (“ABA”) to resolve this matter. That offer was accepted by ALPINE. The Cost Cap Administration recognised that ALPINE",
-      "link": "https://www.fia.com/news/accepted-breach-agreement-between-alpine-racing-limited-and-fia-procedural-breach-fia-formula-1",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-25T15:59:00.000Z"
-    },
-    {
-      "id": "4c8ea7b406f2f2",
-      "title": "Accepted breach agreement between Williams Grand Prix Engineering Limited and the FIA for breach of the FIA Formula 1 Financial Regulations for F1 Teams",
-      "summary": "Sport news Williams Grand Prix Engineering Limited (“WGPE”) was found to have unintentionally committed a Minor Overspend Breach and a Procedural Breach under the Financial Regulations, arising out of WGPE’s adoption of a good faith interpretation of the Financial Regulations which has now been resolved further to discussions between WGPE and the FIA. The Cost Cap Administration offered WGPE an Accepted Breach Agreem",
-      "link": "https://www.fia.com/news/accepted-breach-agreement-between-williams-grand-prix-engineering-limited-and-fia-breach-fia",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-25T15:58:00.000Z"
-    },
-    {
-      "id": "7dc98593017593",
-      "title": "FIA announces Moza Racing as official partner of the FIA Esports Global Rally Tour Finals in Shanghai",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced a partnership with MOZA Racing for the FIA Esports Global Rally Tour Finals, in Shanghai, China, during FIA General Assemblies week. The highlight will be a spectacular Grand Final on stage during the FIA Awards on December 12th evening. A",
-      "link": "https://www.fia.com/news/fia-announces-moza-racing-official-partner-fia-esports-global-rally-tour-finals-shanghai",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-25T15:56:00.000Z"
-    },
-    {
-      "id": "de83d7a4ee1c09",
-      "title": "Injured Bagnaia will miss last GP with Ducati, first MotoGP test with Aprilia",
-      "summary": "Francesco Bagnaia will not be able to say goodbye to Ducati as a rider as injury has ruled him out of both the Valencia Grand Prix and his debut MotoGP test for Aprilia. The Italian, who has taken two world titles and 31 wins with Ducati, suffered a heavy crash on Saturday at the Qatar GP, when Fermin Aldeguer attempted a manoeuvre that ended with Bagnaia hitting the ground violently and ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/embargo-injured-francesco-bagnaia-will-miss-last-gp-with-ducati-first-test-with-aprilia/10877705/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YWKARwVY/s6/francesco-bagnaia-ducati-team-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-25T15:50:12.000Z"
-    },
-    {
-      "id": "9a2adae251baf9",
-      "title": "What Peugeot had planned for its abandoned 2027 WEC Hypercar",
-      "summary": "The 2027-spec 9X8 LMH was set to offer Peugeot its best chance of becoming a consistent World Endurance Championship frontrunner against some stiff Hypercar competition. The French manufacturer had invested considerable resources into developing a revised version of the car that had fallen short of the expectations set by its predecessor, the 908 LMP1. This would have been the third major ... Keep reading",
-      "link": "https://www.autosport.com/wec/news/what-peugeot-had-planned-for-its-abandoned-2027-wec-hypercar-/10877678/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2wlKkxBY/s6/9x8-2027.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-11-25T15:11:04.000Z"
-    },
-    {
-      "id": "437c3d479a6297",
-      "title": "Top five roles on Motorsport Jobs this week",
-      "summary": "1. McLaren Endurance Racing - Brand Experience Coordinator - Woking McLaren Endurance Racing is recruiting a Brand Experience Coordinator. You will support the planning and delivery of Brand Experience activity across the WEC calendar, including races, tests, hospitality and networking events and coordinate guest logistics including ticketing, accreditation, accommodation, transport and ... Keep reading",
-      "link": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10877698/10877698/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-11-25T14:34:31.000Z"
     }
   ]
 }
