@@ -122,6 +122,7 @@ function showMessage(message, isError = false) {
 async function handleFile(event) {
   const file = event.target.files?.[0];
   if (!file) return;
+  clearDataset();
   if (file.size > 25 * 1024 * 1024) { showMessage("File exceeds 25 MB. Export a smaller session or split the file first.", true); return; }
   try {
     const raw = await file.text();
@@ -225,40 +226,12 @@ function loadDataset() {
   const duration = times[times.length - 1] - times[0];
   const summary = document.getElementById("telemetryImportSummary");
   summary.innerHTML = `<strong>Imported dataset: ${escapeHtml(state.fileName)}</strong><span>${deduplicated.length.toLocaleString()} unique samples · ${duration.toFixed(2)} s time span · peak speed ${Math.max(...speeds).toFixed(1)} km/h · ${invalid} invalid rows skipped · ${duplicateTimes} duplicate timestamps removed</span>`;
-  const laps = buildLapRecords(deduplicated);
-  if (laps.length && typeof window.loadImportedLapData === "function") {
-    window.loadImportedLapData(laps);
-    summary.innerHTML += `<span>${laps.length} lap records loaded into Lap Comparison from mapped lap-number and lap-time columns.</span>`;
-  } else if (laps.length) {
-    summary.innerHTML += `<span>${laps.length} laps inferred from distance resets and loaded into Lap Comparison.</span>`;
-  } else {
-    summary.innerHTML += "<span>No reliable lap boundaries were found. Analysis uses one recording and five equal-progress sectors; these are not physical corner labels.</span>";
-    if (typeof window.clearImportedLapData === "function") window.clearImportedLapData();
-  }
+  summary.innerHTML += "<span>Lap comparison uses explicit lap numbers when available, otherwise cumulative-distance resets. Without either, the recording is treated as one run.</span>";
   window.dispatchEvent(new CustomEvent("telemetry-dataset-loaded", { detail: { rows: deduplicated, duplicateTimes, fileName: state.fileName } }));
   document.getElementById("telemetryImportStatus").textContent = "DATA LOADED";
   showMessage(advancedChartsLoaded
     ? "Dataset loaded locally. The advanced telemetry charts and imported-data charts now show your file; dashboard cards and session simulation remain separate."
     : "Dataset loaded locally. The imported-data charts below show your file; advanced chart integration is not ready yet.");
-}
-function buildLapRecords(rows) {
-  if (state.mappings.lap === null || state.mappings.lapTime === null) return [];
-  const groups = new Map();
-  rows.forEach(row => {
-    if (!Number.isFinite(row.lapNumber) || !Number.isFinite(row.lapTimeSeconds) || row.lapTimeSeconds < 0) return;
-    const key = row.lapNumber;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(row);
-  });
-  return [...groups.entries()].map(([number, samples]) => {
-    samples.sort((a, b) => a.lapTimeSeconds - b.lapTimeSeconds);
-    const duration = Math.max(...samples.map(s => s.lapTimeSeconds));
-    const enriched = samples.map(sample => ({ ...sample, progressPercent: duration > 0 ? Math.max(0, Math.min(100, sample.lapTimeSeconds / duration * 100)) : 0, brakePercent: sample.brakePercent ?? 0, throttlePercent: sample.throttlePercent ?? 0, rpm: sample.rpm ?? 0, gear: sample.gear ?? 0, steeringDeg: sample.steeringDeg ?? 0, lateralG: sample.lateralG ?? 0, longitudinalG: sample.longitudinalG ?? 0 }));
-    const finite = values => values.filter(Number.isFinite);
-    const speedValues = finite(enriched.map(s => s.speedKmh));
-    const brakeValues = finite(enriched.map(s => s.brakePercent));
-    return { number, timeSeconds: duration, samples: enriched, topSpeedKmh: Math.max(...speedValues), averageSpeedKmh: speedValues.reduce((a, b) => a + b, 0) / speedValues.length, peakBrakePercent: Math.max(...brakeValues), sampleCount: enriched.length, source: "imported" };
-  }).filter(lap => lap.samples.length >= 3 && lap.timeSeconds > 0).sort((a, b) => a.number - b.number);
 }
 function renderImportedCharts(rows) {
   const host = document.getElementById("importedTelemetryCharts");
@@ -298,6 +271,7 @@ function clearDataset() {
   document.getElementById("telemetryPreviewWrap")?.replaceChildren();
   document.getElementById("telemetryCsvFile").value = "";
   document.getElementById("telemetryImportStatus").textContent = "NO DATASET";
+  document.getElementById("telemetryMappingWrap").hidden = true;
   showMessage("Imported dataset cleared. This does not erase live session data or captured laps.");
   window.dispatchEvent(new CustomEvent("telemetry-dataset-cleared"));
   if (typeof window.clearImportedLapData === "function") window.clearImportedLapData();
