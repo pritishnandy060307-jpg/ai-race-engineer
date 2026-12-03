@@ -52,3 +52,26 @@ test("compares lap duration and sector metrics", () => {
   assert.ok(comparison.lapTimeDeltaSeconds > 0);
   assert.equal(comparison.sectorDeltas.length, 5);
 });
+
+test("does not classify missing pedal channels as coasting", () => {
+  const rows = [sample(0, 30, { throttlePercent: undefined, brakePercent: undefined }), sample(1, 40, { throttlePercent: undefined, brakePercent: undefined }), sample(2, 50, { throttlePercent: undefined, brakePercent: undefined })];
+  const result = analyzeTelemetry(rows);
+  assert.equal(result.laps[0].coastingPercent, 0);
+  assert.ok(result.validation.warnings.some(message => message.includes("channels are missing")));
+});
+
+test("detects contiguous braking events and reports entry/minimum speed", () => {
+  const rows = [
+    sample(0, 120, { brakePercent: 0 }),
+    sample(0.5, 110, { brakePercent: 30 }),
+    sample(1, 80, { brakePercent: 75 }),
+    sample(1.5, 65, { brakePercent: 55 }),
+    sample(2, 70, { brakePercent: 0 }),
+    sample(2.5, 85, { brakePercent: 0 })
+  ];
+  const result = analyzeTelemetry(rows);
+  assert.equal(result.laps[0].brakingEvents.length, 1);
+  assert.equal(result.laps[0].brakingEvents[0].entrySpeedKmh, 110);
+  assert.equal(result.laps[0].brakingEvents[0].minimumSpeedKmh, 65);
+  assert.equal(result.laps[0].brakingEvents[0].peakBrakePercent, 75);
+});
