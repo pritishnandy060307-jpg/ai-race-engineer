@@ -54,9 +54,10 @@ function appendKpis(panel, analysis) {
   panel.append(grid);
 }
 
-function appendWarnings(panel, analysis, duplicateTimes) {
+function appendWarnings(panel, analysis, duplicateTimes, outOfOrderRows) {
   const warnings = [...analysis.validation.warnings];
   if (duplicateTimes) warnings.unshift(duplicateTimes + " duplicate timestamp(s) were removed; the latest row at each timestamp was retained.");
+  if (outOfOrderRows) warnings.unshift(outOfOrderRows + " out-of-order row(s) were sorted by elapsed time before analysis.");
   if (!warnings.length) {
     panel.append(node("p", "analysis-note", "No basic data-quality warnings were detected."));
     return;
@@ -226,7 +227,7 @@ function render(detail) {
     return;
   }
   appendKpis(panel, analysis);
-  appendWarnings(panel, analysis, detail.duplicateTimes || 0);
+  appendWarnings(panel, analysis, detail.duplicateTimes || 0, detail.outOfOrderRows || 0);
   const best = analysis.bestLap;
   if (best) {
     appendSectorTable(panel, best);
