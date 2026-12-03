@@ -1,5 +1,3 @@
-import { analyzeTelemetry } from "./telemetry-analysis-core.mjs";
-
 const FIELD_DEFS = [
   { key: "time", label: "Time (required)", aliases: ["time", "timestamp", "elapsed", "elapsed time", "session time", "time s", "time (s)"], required: true },
   { key: "speed", label: "Speed (required)", aliases: ["speed", "speed kmh", "speed km/h", "vehicle speed", "velocity", "speed (km/h)", "speed_kmh"], required: true },
@@ -217,14 +215,12 @@ function loadDataset() {
   state.loadedRows = deduplicated;
   renderImportedCharts(deduplicated);
   const advancedChartsLoaded = typeof window.loadTelemetryChartDataset === "function" && window.loadTelemetryChartDataset(deduplicated);
-  const analysis = analyzeTelemetry(deduplicated);
-  renderAnalysis(analysis, deduplicated, duplicateTimes);
   const times = deduplicated.map(row => row.timeSeconds);
   const speeds = deduplicated.map(row => row.speedKmh);
   const duration = times[times.length - 1] - times[0];
   const summary = document.getElementById("telemetryImportSummary");
   summary.innerHTML = `<strong>Imported dataset: ${escapeHtml(state.fileName)}</strong><span>${deduplicated.length.toLocaleString()} unique samples · ${duration.toFixed(2)} s time span · peak speed ${Math.max(...speeds).toFixed(1)} km/h · ${invalid} invalid rows skipped · ${duplicateTimes} duplicate timestamps removed</span>`;
-  const laps = buildLapRecords(deduplicated, analysis);
+  const laps = buildLapRecords(deduplicated);
   if (laps.length && typeof window.loadImportedLapData === "function") {
     window.loadImportedLapData(laps);
     summary.innerHTML += `<span>${laps.length} lap records loaded into Lap Comparison from mapped lap-number and lap-time columns.</span>`;
@@ -234,6 +230,7 @@ function loadDataset() {
     summary.innerHTML += "<span>No reliable lap boundaries were found. Analysis uses one recording and five equal-progress sectors; these are not physical corner labels.</span>";
     if (typeof window.clearImportedLapData === "function") window.clearImportedLapData();
   }
+  window.dispatchEvent(new CustomEvent("telemetry-dataset-loaded", { detail: { rows: deduplicated, duplicateTimes, fileName: state.fileName } }));
   document.getElementById("telemetryImportStatus").textContent = "DATA LOADED";
   showMessage(advancedChartsLoaded
     ? "Dataset loaded locally. The advanced telemetry charts and imported-data charts now show your file; dashboard cards and session simulation remain separate."
@@ -267,6 +264,8 @@ function renderImportedCharts(rows) {
     { title: "Speed (km/h)", keys: [["Speed", "speedKmh"]] },
     { title: "RPM", keys: [["RPM", "rpm"]] },
     { title: "Throttle & Brake (%)", keys: [["Throttle", "throttlePercent"], ["Brake", "brakePercent"]] },
+    { title: "Steering (deg)", keys: [["Steering", "steeringDeg"]] },
+    { title: "Gear", keys: [["Gear", "gear"]] },
     { title: "Lateral & Longitudinal G", keys: [["Lateral G", "lateralG"], ["Longitudinal G", "longitudinalG"]] }
   ].filter(item => item.keys.some(([, key]) => rows.some(row => Number.isFinite(row[key]))));
   for (const item of series) {
@@ -287,7 +286,7 @@ function renderImportedCharts(rows) {
   }
 }
 function clearDataset() {
-  state.loadedRows = []; state.fileName = ""; state.mappings = {};
+  state.loadedRows = []; state.rows = []; state.headers = []; state.fileName = ""; state.mappings = {};
   state.charts.forEach(chart => chart.destroy()); state.charts = [];
   document.getElementById("importedTelemetryCharts")?.replaceChildren();
   document.getElementById("telemetryImportSummary")?.replaceChildren();
@@ -295,7 +294,9 @@ function clearDataset() {
   document.getElementById("telemetryCsvFile").value = "";
   document.getElementById("telemetryImportStatus").textContent = "NO DATASET";
   showMessage("Imported dataset cleared. This does not erase live session data or captured laps.");
+  window.dispatchEvent(new CustomEvent("telemetry-dataset-cleared"));
   if (typeof window.clearImportedLapData === "function") window.clearImportedLapData();
+  if (typeof window.clearTelemetryCharts === "function") window.clearTelemetryCharts();
 }
 function init() { ensurePanel(); }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });
