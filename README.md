@@ -43,6 +43,18 @@ The importer maps common header aliases and lets the user override detected colu
 - Rule-based observations are prompts for engineering review, not automatic setup prescriptions.
 - Imported telemetry remains separate from generated demo-session telemetry.
 
+### Sample import
+
+A two-lap example dataset is included at `examples/telemetry-sample.csv`. It contains elapsed time, speed, RPM, throttle, brake, gear, steering, G-forces, lap number/time, distance and GPS columns. Use it to smoke-test the importer and lap comparison UI.
+
+Manual browser smoke test:
+1. Open the deployed site and choose **Import Data**.
+2. Select `examples/telemetry-sample.csv` from the repository download.
+3. Confirm Time, Speed, Lap, Lap time, Distance and the other available channels are mapped correctly.
+4. Keep time in seconds, speed in km/h and distance in metres; click **Load Dataset**.
+5. Confirm the imported charts, two-lap comparison, five-sector report and braking-event table appear.
+6. Click **Export cleaned telemetry CSV**, then **Clear Imported Data**. Confirm the live demo session remains separate and its charts can resume receiving demo samples.
+
 ### Automated tests
 
 Run the pure analysis tests with Node.js 22:
