@@ -1,3 +1,5 @@
+import { validateTelemetryRows } from "./telemetry-analysis-core.mjs";
+
 const FIELD_DEFS = [
   { key: "time", label: "Time (required)", aliases: ["time", "timestamp", "elapsed", "elapsed time", "session time", "time s", "time (s)"], required: true },
   { key: "speed", label: "Speed (required)", aliases: ["speed", "speed kmh", "speed km/h", "vehicle speed", "velocity", "speed (km/h)", "speed_kmh"], required: true },
@@ -9,7 +11,10 @@ const FIELD_DEFS = [
   { key: "lateralG", label: "Lateral G", aliases: ["lateral g", "lat g", "lateral_g", "lateral acceleration"] },
   { key: "longitudinalG", label: "Longitudinal G", aliases: ["longitudinal g", "long g", "longitudinal_g", "longitudinal acceleration"] },
   { key: "lap", label: "Lap number", aliases: ["lap", "lap number", "lap no", "lap #"] },
-  { key: "lapTime", label: "Lap time (seconds)", aliases: ["lap time", "lap time s", "lap_time_s", "laptime", "lap time (s)"] }
+  { key: "lapTime", label: "Lap time (seconds)", aliases: ["lap time", "lap time s", "lap_time_s", "laptime", "lap time (s)"] },
+  { key: "distance", label: "Distance (optional)", aliases: ["distance", "distance m", "distance (m)", "distance_m", "odometer"] },
+  { key: "latitude", label: "Latitude (optional)", aliases: ["latitude", "lat", "gps latitude"] },
+  { key: "longitude", label: "Longitude (optional)", aliases: ["longitude", "lon", "lng", "gps longitude"] }
 ];
 const state = { rows: [], headers: [], charts: [], fileName: "", mappings: {} };
 const PANEL_ID = "telemetryImportPanel";
@@ -62,9 +67,9 @@ function ensurePanel() {
     <div class="import-dropzone"><label for="telemetryCsvFile"><strong>Choose a telemetry CSV</strong><span>Comma-, semicolon- or tab-separated files supported</span></label><input id="telemetryCsvFile" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values"><p id="telemetryImportMessage" class="calculator-error" aria-live="polite">Choose a file to begin. Nothing is uploaded to a server; parsing happens in this browser.</p></div>
     <div id="telemetryMappingWrap" hidden><h3>Map your columns</h3><p class="calculator-description">Time and speed are required. Other channels are optional. Check units before loading.</p>
       <div class="import-mapping-grid" id="telemetryMappingGrid"></div>
-      <div class="import-actions"><label>Time column unit<select id="telemetryTimeUnit"><option value="seconds">Seconds</option><option value="milliseconds">Milliseconds</option></select></label><label>Speed unit<select id="telemetrySpeedUnit"><option value="kmh">km/h</option><option value="ms">m/s</option></select></label><button id="loadTelemetryDataset" type="button">Load Dataset</button><button id="clearTelemetryDataset" type="button" class="secondary-button">Clear Imported Data</button></div>
+      <div class="import-actions"><label>Time column unit<select id="telemetryTimeUnit"><option value="seconds">Seconds</option><option value="milliseconds">Milliseconds</option></select></label><label>Speed unit<select id="telemetrySpeedUnit"><option value="kmh">km/h</option><option value="ms">m/s</option></select></label><label>Distance unit<select id="telemetryDistanceUnit"><option value="m">metres</option><option value="km">kilometres</option></select></label><button id="loadTelemetryDataset" type="button">Load Dataset</button><button id="clearTelemetryDataset" type="button" class="secondary-button">Clear Imported Data</button></div>
       <div id="telemetryImportSummary" class="session-summary"></div><div id="telemetryPreviewWrap" class="import-preview-wrap"></div>
-      <div id="importedTelemetryCharts" class="imported-telemetry-charts"></div>
+      <div id="importedTelemetryCharts" class="imported-telemetry-charts"></div><section id="telemetryAnalysisPanel" class="telemetry-analysis-panel" aria-live="polite" hidden></section>
     </div>`;
   const style = document.createElement("style");
   style.id = "telemetry-import-styles";
@@ -117,6 +122,7 @@ function showMessage(message, isError = false) {
 async function handleFile(event) {
   const file = event.target.files?.[0];
   if (!file) return;
+  clearDataset();
   if (file.size > 25 * 1024 * 1024) { showMessage("File exceeds 25 MB. Export a smaller session or split the file first.", true); return; }
   try {
     const raw = await file.text();
@@ -180,7 +186,7 @@ function loadDataset() {
     const speed = toNumber(raw[mapping.speed]);
     if (time === null || speed === null || time < 0 || speed < 0) { invalid++; continue; }
     const sample = { timeSeconds: time * timeScale, speedKmh: speed * speedScale };
-    const fields = { rpm: "rpm", throttle: "throttlePercent", brake: "brakePercent", gear: "gear", steering: "steeringDeg", lateralG: "lateralG", longitudinalG: "longitudinalG", lap: "lapNumber", lapTime: "lapTimeSeconds" };
+    const fields = { rpm: "rpm", throttle: "throttlePercent", brake: "brakePercent", gear: "gear", steering: "steeringDeg", lateralG: "lateralG", longitudinalG: "longitudinalG", lap: "lapNumber", lapTime: "lapTimeSeconds", distance: "distanceM", latitude: "latitude", longitude: "longitude" };
     for (const [source, target] of Object.entries(fields)) {
       const index = mapping[source];
       if (index !== null && index !== undefined) {
@@ -188,53 +194,48 @@ function loadDataset() {
         if (value !== null) sample[target] = value;
       }
     }
-    if (sample.throttlePercent !== undefined) sample.throttlePercent = Math.max(0, Math.min(100, sample.throttlePercent));
-    if (sample.brakePercent !== undefined) sample.brakePercent = Math.max(0, Math.min(100, sample.brakePercent));
+    if (sample.distanceM !== undefined && document.getElementById("telemetryDistanceUnit").value === "km") sample.distanceM *= 1000;
     normalized.push(sample);
   }
   if (normalized.length < 2) { showMessage("Fewer than two valid rows remain after parsing. Check your column mapping and units.", true); return; }
+  if (mapping.time === mapping.speed) { showMessage("Time and Speed cannot use the same source column.", true); return; }
+  let outOfOrderRows = 0;
+  for (let i = 1; i < normalized.length; i++) {
+    if (normalized[i].timeSeconds < normalized[i - 1].timeSeconds) outOfOrderRows++;
+  }
   normalized.sort((a, b) => a.timeSeconds - b.timeSeconds);
+  const deduplicated = [];
+  let duplicateTimes = 0;
+  for (const row of normalized) {
+    if (deduplicated.length && row.timeSeconds === deduplicated[deduplicated.length - 1].timeSeconds) {
+      duplicateTimes++;
+      deduplicated[deduplicated.length - 1] = row;
+    } else deduplicated.push(row);
+  }
+  if (deduplicated.length < 2 || deduplicated[deduplicated.length - 1].timeSeconds <= deduplicated[0].timeSeconds) {
+    showMessage("Telemetry must contain at least two distinct, increasing timestamps.", true);
+    return;
+  }
+  const validation = validateTelemetryRows(deduplicated);
+  if (!validation.valid) {
+    showMessage("Dataset rejected: " + validation.errors.join(" "), true);
+    return;
+  }
   state.mappings = mapping;
-  state.loadedRows = normalized;
-  renderImportedCharts(normalized);
-  const advancedChartsLoaded = typeof window.loadTelemetryChartDataset === "function" && window.loadTelemetryChartDataset(normalized);
-  const times = normalized.map(row => row.timeSeconds);
-  const speeds = normalized.map(row => row.speedKmh);
+  state.loadedRows = deduplicated;
+  renderImportedCharts(deduplicated);
+  const advancedChartsLoaded = typeof window.loadTelemetryChartDataset === "function" && window.loadTelemetryChartDataset(deduplicated);
+  const times = deduplicated.map(row => row.timeSeconds);
+  const speeds = deduplicated.map(row => row.speedKmh);
   const duration = times[times.length - 1] - times[0];
   const summary = document.getElementById("telemetryImportSummary");
-  summary.innerHTML = `<strong>Imported dataset: ${escapeHtml(state.fileName)}</strong><span>${normalized.length.toLocaleString()} valid samples · ${duration.toFixed(2)} s time span · peak speed ${Math.max(...speeds).toFixed(1)} km/h · ${invalid} rows skipped</span>`;
-  const laps = buildLapRecords(normalized);
-  if (laps.length && typeof window.loadImportedLapData === "function") {
-    window.loadImportedLapData(laps);
-    summary.innerHTML += `<span>${laps.length} lap records loaded into Lap Comparison from mapped lap-number and lap-time columns.</span>`;
-  } else if (mapping.lap !== null && mapping.lapTime === null) {
-    summary.innerHTML += "<span>Lap number is mapped, but lap time is not. Lap comparison was not overwritten because lap durations cannot be inferred safely.</span>";
-  } else {
-    summary.innerHTML += "<span>For lap comparison, map both Lap number and Lap time (seconds). Imported traces are shown separately from live demo telemetry.</span>";
-  }
+  summary.innerHTML = `<strong>Imported dataset: ${escapeHtml(state.fileName)}</strong><span>${deduplicated.length.toLocaleString()} unique samples · ${duration.toFixed(2)} s time span · peak speed ${Math.max(...speeds).toFixed(1)} km/h · ${invalid} invalid rows skipped · ${duplicateTimes} duplicate timestamps removed</span>`;
+  summary.innerHTML += "<span>Lap comparison uses explicit lap numbers when available, otherwise cumulative-distance resets. Without either, the recording is treated as one run.</span>";
+  window.dispatchEvent(new CustomEvent("telemetry-dataset-loaded", { detail: { rows: deduplicated, duplicateTimes, outOfOrderRows, fileName: state.fileName } }));
   document.getElementById("telemetryImportStatus").textContent = "DATA LOADED";
   showMessage(advancedChartsLoaded
     ? "Dataset loaded locally. The advanced telemetry charts and imported-data charts now show your file; dashboard cards and session simulation remain separate."
     : "Dataset loaded locally. The imported-data charts below show your file; advanced chart integration is not ready yet.");
-}
-function buildLapRecords(rows) {
-  if (state.mappings.lap === null || state.mappings.lapTime === null) return [];
-  const groups = new Map();
-  rows.forEach(row => {
-    if (!Number.isFinite(row.lapNumber) || !Number.isFinite(row.lapTimeSeconds) || row.lapTimeSeconds < 0) return;
-    const key = row.lapNumber;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(row);
-  });
-  return [...groups.entries()].map(([number, samples]) => {
-    samples.sort((a, b) => a.lapTimeSeconds - b.lapTimeSeconds);
-    const duration = Math.max(...samples.map(s => s.lapTimeSeconds));
-    const enriched = samples.map(sample => ({ ...sample, progressPercent: duration > 0 ? Math.max(0, Math.min(100, sample.lapTimeSeconds / duration * 100)) : 0, brakePercent: sample.brakePercent ?? 0, throttlePercent: sample.throttlePercent ?? 0, rpm: sample.rpm ?? 0, gear: sample.gear ?? 0, steeringDeg: sample.steeringDeg ?? 0, lateralG: sample.lateralG ?? 0, longitudinalG: sample.longitudinalG ?? 0 }));
-    const finite = values => values.filter(Number.isFinite);
-    const speedValues = finite(enriched.map(s => s.speedKmh));
-    const brakeValues = finite(enriched.map(s => s.brakePercent));
-    return { number, timeSeconds: duration, samples: enriched, topSpeedKmh: Math.max(...speedValues), averageSpeedKmh: speedValues.reduce((a, b) => a + b, 0) / speedValues.length, peakBrakePercent: Math.max(...brakeValues), sampleCount: enriched.length, source: "imported" };
-  }).filter(lap => lap.samples.length >= 3 && lap.timeSeconds > 0).sort((a, b) => a.number - b.number);
 }
 function renderImportedCharts(rows) {
   const host = document.getElementById("importedTelemetryCharts");
@@ -245,6 +246,8 @@ function renderImportedCharts(rows) {
     { title: "Speed (km/h)", keys: [["Speed", "speedKmh"]] },
     { title: "RPM", keys: [["RPM", "rpm"]] },
     { title: "Throttle & Brake (%)", keys: [["Throttle", "throttlePercent"], ["Brake", "brakePercent"]] },
+    { title: "Steering (deg)", keys: [["Steering", "steeringDeg"]] },
+    { title: "Gear", keys: [["Gear", "gear"]] },
     { title: "Lateral & Longitudinal G", keys: [["Lateral G", "lateralG"], ["Longitudinal G", "longitudinalG"]] }
   ].filter(item => item.keys.some(([, key]) => rows.some(row => Number.isFinite(row[key]))));
   for (const item of series) {
@@ -265,15 +268,18 @@ function renderImportedCharts(rows) {
   }
 }
 function clearDataset() {
-  state.loadedRows = []; state.fileName = ""; state.mappings = {};
+  state.loadedRows = []; state.rows = []; state.headers = []; state.fileName = ""; state.mappings = {};
   state.charts.forEach(chart => chart.destroy()); state.charts = [];
   document.getElementById("importedTelemetryCharts")?.replaceChildren();
   document.getElementById("telemetryImportSummary")?.replaceChildren();
   document.getElementById("telemetryPreviewWrap")?.replaceChildren();
   document.getElementById("telemetryCsvFile").value = "";
   document.getElementById("telemetryImportStatus").textContent = "NO DATASET";
+  document.getElementById("telemetryMappingWrap").hidden = true;
   showMessage("Imported dataset cleared. This does not erase live session data or captured laps.");
+  window.dispatchEvent(new CustomEvent("telemetry-dataset-cleared"));
   if (typeof window.clearImportedLapData === "function") window.clearImportedLapData();
+  if (typeof window.clearTelemetryCharts === "function") window.clearTelemetryCharts();
 }
 function init() { ensurePanel(); }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });

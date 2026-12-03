@@ -1,0 +1,39 @@
+name: Telemetry analysis tests
+
+on:
+  pull_request:
+    paths:
+      - "js/telemetry-analysis-core.mjs"
+      - "js/telemetry-import.js"
+      - "js/telemetry-analysis-ui.js"
+      - "index.html"
+      - "tests/telemetry-analysis.test.mjs"
+      - ".github/workflows/test-telemetry.yml"
+  push:
+    branches:
+      - main
+      - feature/telemetry-intelligence
+    paths:
+      - "js/telemetry-analysis-core.mjs"
+      - "tests/telemetry-analysis.test.mjs"
+      - ".github/workflows/test-telemetry.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  telemetry-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check telemetry module syntax
+        run: |
+          node --input-type=module --check < js/telemetry-import.js
+          node --input-type=module --check < js/telemetry-analysis-ui.js
+          node --check js/telemetry-analysis-core.mjs
+      - name: Run telemetry analysis tests
+        run: node --test tests/telemetry-analysis.test.mjs
