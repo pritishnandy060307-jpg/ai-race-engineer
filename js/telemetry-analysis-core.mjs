@@ -115,6 +115,38 @@ export function segmentTelemetryLaps(rows) {
   }];
 }
 
+function detectBrakingEvents(samples) {
+  const events = [];
+  let active = [];
+  const finish = () => {
+    if (!active.length) return;
+    const speeds = active.map(row => numeric(row.speedKmh)).filter(value => value !== null);
+    const brake = active.map(row => numeric(row.brakePercent)).filter(value => value !== null);
+    const lateral = active.map(row => numeric(row.lateralG)).filter(value => value !== null).map(Math.abs);
+    const start = active[0];
+    const end = active[active.length - 1];
+    events.push({
+      index: events.length + 1,
+      startTimeSeconds: start.timeSeconds,
+      endTimeSeconds: end.timeSeconds,
+      durationSeconds: Math.max(0, end.timeSeconds - start.timeSeconds),
+      entrySpeedKmh: speeds[0] ?? null,
+      minimumSpeedKmh: min(speeds),
+      exitSpeedKmh: speeds[speeds.length - 1] ?? null,
+      peakBrakePercent: max(brake),
+      peakLateralG: max(lateral)
+    });
+    active = [];
+  };
+  for (const sample of samples) {
+    const brake = numeric(sample.brakePercent);
+    if (brake !== null && brake >= 20) active.push(sample);
+    else finish();
+  }
+  finish();
+  return events;
+}
+
 function enrichLap(lap) {
   const samples = [...lap.samples].sort((a, b) => a.timeSeconds - b.timeSeconds);
   const firstTime = samples[0]?.timeSeconds ?? 0;
@@ -130,6 +162,7 @@ function enrichLap(lap) {
   const longitudinal = samples.map(row => numeric(row.longitudinalG)).filter(value => value !== null);
   const overlap = samples.filter(row => numeric(row.brakePercent) >= 20 && numeric(row.throttlePercent) >= 20).length;
   const coasting = samples.filter(row => numeric(row.brakePercent) !== null && numeric(row.brakePercent) < 5 && numeric(row.throttlePercent) !== null && numeric(row.throttlePercent) < 5 && numeric(row.speedKmh) > 10).length;
+  const brakingEvents = detectBrakingEvents(samples);
   const startDistance = distances.length ? min(distances) : null;
   const endDistance = distances.length ? max(distances) : null;
   const sectors = [];
@@ -183,6 +216,7 @@ function enrichLap(lap) {
     peakLongitudinalG: max(longitudinal.map(Math.abs)),
     brakeThrottleOverlapPercent: samples.length ? overlap / samples.length * 100 : 0,
     coastingPercent: samples.length ? coasting / samples.length * 100 : 0,
+    brakingEvents,
     startDistanceM: startDistance,
     endDistanceM: endDistance,
     sectors,
