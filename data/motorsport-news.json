@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T07:55:15.776Z",
+  "lastUpdated": "2026-12-04T20:49:28.425Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,136 @@
     }
   ],
   "items": [
+    {
+      "id": "dd1305df44bc6b",
+      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
+      "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2. Piastri wanted to pass the extremely slow-moving Aston Martin on ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-04T16:46:36.000Z"
+    },
+    {
+      "id": "b8fccc007f2795",
+      "title": "Hyundai clarifies i20 N Rally2 kit testing speculation",
+      "summary": "Hyundai has clarified its new i20 N Rally2 Evo testing this week didn’t feature World Rally Championship Rally1 update kit components. The Korean marque officially unveiled a heavily-revised, customer-racing-focused Rally2 car this week, which is set to form a continuation of its representation in the WRC following the end of its factory Rally1 programme. The car features a revised ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/hyundai-clarifies-i20-n-rally2-kit-testing-speculation/10880503/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-04T16:22:41.000Z"
+    },
+    {
+      "id": "2220d6c33e2c64",
+      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
+      "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time. Both teams have made a strong start to the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-04T16:16:24.000Z"
+    },
+    {
+      "id": "3f70a845d53443",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
+      "summary": "Sport news TEAM REPRESENTATIVES - Toto WOLFF (Mercedes), Frédéric VASSEUR (Ferrari), Pedro DE LA ROSA (Aston Martin) Q: Pedro, why don't we start with you? It's fairly unusual for both race drivers to miss the same first practice session. How is it going to impact the rest of their weekend? Pedro DE LA ROSA: Well, I mean, I think that we have the luxury of having two very experienced drivers in Lance and Fernando, an",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-04T16:00:00.000Z"
+    },
+    {
+      "id": "efbc654f2ab7b1",
+      "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
+      "summary": "Sport news Lando Norris topped the timesheets in the second free practice session for the 2026 FIA Formula One Abu Dhabi Grand Prix, the McLaren driver edging out Max Verstappen as the two teams battling for third place in the Constructors’ Championship established themselves at the front of the order. Following an opening session in which Verstappen had set the pace, the drivers returned to the Yas Marina Circuit fo",
+      "link": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-04T15:11:00.000Z"
+    },
+    {
+      "id": "df12571dcea559",
+      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
+      "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way. After an opening session that had been anything but representative – something that also largely applies to the third practice ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-04T14:06:20.000Z"
+    },
+    {
+      "id": "0ddea6c9ca3e0e",
+      "title": "F1 – Verstappen tops opening practice in Abu Dhabi ahead of Ferrari duo",
+      "summary": "Sport news Max Verstappen topped the opening practice session for the 2026 FIA Formula 1 Abu Dhabi Grand Prix, the Red Bull driver finishing ahead of Ferrari’s Charles Leclerc and Lewis Hamilton at Yas Marina Circuit. Verstappen set a best time of 1:26.381 to finish 0.254 seconds clear of Leclerc, with Hamilton a further 0.038 seconds behind. Oscar Piastri was fourth for McLaren, 0.326 seconds off the pace, while Red",
+      "link": "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-04T11:04:00.000Z"
+    },
+    {
+      "id": "29baf132f032ac",
+      "title": "Martin undergoes surgery after 2026 MotoGP season",
+      "summary": "Jorge Martin underwent surgery on Thursday after the conclusion of the 2026 MotoGP season to address lingering injuries to his right shoulder and right hand. The end of the season is traditionally a time when MotoGP riders get surgeries to deal with injuries they have been carrying but have been unable to address during the campaign. Doing so mid-season would mean a lengthy recovery period ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/jorge-martin-undergoes-surgery-after-2026-motogp-season/10880365/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2QedxAO2/s6/jorge-martin-operado.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-04T11:02:53.000Z"
+    },
+    {
+      "id": "ab2611d8f49022",
+      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
+      "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit. The opening practice ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-04T10:38:24.000Z"
+    },
+    {
+      "id": "2ed10a14c192f4",
+      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+      "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-04T09:40:16.000Z"
+    },
+    {
+      "id": "0b3c71b85a5ee9",
+      "title": "FIA Rallycross World Cup Of Indonesia Preview",
+      "summary": "Sport news Marking the arrival of international rallycross in Indonesia, the landmark event brings together some of the biggest names in motor sport alongside the next generation of rallycross talent. With 28 drivers representing 12 nations across the RX1 and RX5 categories, a brand-new circuit and an innovative sporting format, the stage is set for a spectacular weekend of racing in the Indonesian capital. Headlinin",
+      "link": "https://www.fia.com/news/fia-rallycross-world-cup-indonesia-preview",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-12-04T09:13:00.000Z"
+    },
+    {
+      "id": "375cac3b45b8a4",
+      "title": "FIA WELCOMES BYD AS OFFICIAL PARTNER",
+      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide has named the manufacturer of new-energy vehicles, Build Your Dreams (BYD), as the FIA’s Official Vehicle Partner and Official Transportation Partner of the 2026 FIA General Assemblies (GA) and FIA Awards. The partnership brings together two global organisatio",
+      "link": "https://www.fia.com/news/fia-welcomes-byd-official-partner",
+      "image": "",
+      "source": "FIA",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-04T08:45:00.000Z"
+    },
+    {
+      "id": "a137c418d13bdc",
+      "title": "How Marquez shared MotoGP retirement announcement with Ducati",
+      "summary": "Marc Marquez's racing career is now part of history. Just days after winning his 10th world championship, and eighth in MotoGP, the Spaniard announced his decision to walk away at the top, taking everyone by surprise. Before the first practice session of the Valencia Grand Prix, Marquez announced his retirement in an emotional farewell inspired by the famous card scene from the film Love ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/how-marquez-shared-motogp-retirement-announcement-with-ducati/10880291/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0JXRDQRY/s6/marc-marquez-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-04T08:24:01.000Z"
+    },
     {
       "id": "5cc8752df2f322",
       "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
@@ -792,136 +922,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-11-27T12:42:58.000Z"
-    },
-    {
-      "id": "2233f8664ca482",
-      "title": "Sainz proposes intriguing DRS solution for F1 2030",
-      "summary": "With F1 close to signing off on the overarching tenets of its 2030 return to V8 power units, some of its leading drivers have fleshed out ideas of how to make those into a compelling product. F1 is set to move to all-new turbo V8 engines in 2030, with a smaller electric unit of up to 200kW and sustainable fuel. That should make engines simpler, cheaper and lighter, and therefore reduce the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YN7vBrV6/s6/carlos-sainz-williams-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T11:48:18.000Z"
-    },
-    {
-      "id": "06dca5df34f6cf",
-      "title": "Honda can't find an issue after Fernando Alonso's intriguing \"broken engine\" radio message",
-      "summary": "On his final lap of the Formula 1 Las Vegas Grand Prix, Fernando Alonso called it a day. The two-time world champion locked up at the end of the long straight before telling the team over the radio: “Box, box, broken engine.” In the media pen afterwards, the Spaniard reiterated that something was wrong with the power unit in his Aston Martin: “The engine was down from the beginning of the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878121/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YK15zBk0/s6/fernando-alonso-aston-martin-r.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T11:03:47.000Z"
-    },
-    {
-      "id": "ddfb6b0e804375",
-      "title": "MotoGP Valencia GP: Bezzecchi leads retiring Marquez in cold FP1",
-      "summary": "Marco Bezzecchi set the pace in the opening practice for the Valencia Grand Prix, leading the soon-to-be-retiring Marc Marquez. Just before the track action began on a cold but sunny Circuit Ricardo Tormo, Marquez announced his shock decision to retire from MotoGP at the end of the weekend, sending shockwaves down the paddock. Read Also: MotoGPMarquez to retire from MotoGP after ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marco-bezzecchi-leads-marc-marquez-in-cold-fp1/10878165/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YE9ErjPY/s6/marco-bezzecchi-aprilia-racing.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-27T10:44:41.000Z"
-    },
-    {
-      "id": "869de621b600aa",
-      "title": "F1 drivers go through quizzical exercise in stewarding debate",
-      "summary": "Few matters of day-to-day business in a Formula 1 weekend divide opinion as deeply as stewarding decisions, particularly their consistency. A vocal minority of drivers tend to dominate this debate while others pointedly avoid getting involved. The FIA leaned into this in its annual summit with the drivers, deploying the online quiz platform Kahoot! to solicit a broad spectrum of opinion. It's ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-drivers-go-through-quizzical-exercise-in-stewarding-debate/10878073/",
-      "image": "https://cdn-1.motorsport.com/images/amp/63QaD4b2/s6/gettyimages-2306409943.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-27T10:30:13.000Z"
-    },
-    {
-      "id": "2b06f097884c83",
-      "title": "Cammish commits to NAPA Ford for two more years",
-      "summary": "Leading British Touring Car Championship contender Dan Cammish is to remain with the Alliance Racing-run NAPA Ford squad for the next two seasons. Cammish was third in the championship this season for the second year in succession and fourth in total, and the news means that the 37-year-old Yorkshireman’s collaboration with five-time champion Ash Sutton will extend to at least seven ... Keep reading",
-      "link": "https://www.autosport.com/btcc/news/cammish-commits-to-napa-ford-for-two-more-years/10878141/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6lmAp5x0/s6/cammish-0rl23989.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-27T10:00:07.000Z"
-    },
-    {
-      "id": "2db6c8da5d2546",
-      "title": "Marquez to retire from MotoGP after Valencia GP",
-      "summary": "Newly-crowned 10-time world champion Marc Marquez has announced that he is retiring from MotoGP with immediate effect after this weekend's Valencia Grand Prix. The factory Ducati rider made the shock announcement just minutes before the start of the opening practice session of the weekend on Friday. Marquez had a valid two-year contract with Ducati covering the 2027-28 seasons, having agreed ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/marc-marquez-announces-immediate-retirement-from-motogp-in-bombshell-announcement/10878137/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6lmAKbK0/s6/marc-marquez-ducati-team-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-27T09:48:49.000Z"
-    },
-    {
-      "id": "037cce11792250",
-      "title": "How Rosberg beat Hamilton – and his demons – to clinch F1 world title",
-      "summary": "“My superpower was preparation.” This may not make for a fascinating storyline but perfectly encapsulates how Nico Rosberg surpassed Lewis Hamilton on his way the 2016 Formula 1 world title. You won’t often hear drivers downplay their natural ability, but 10 years on from his triumph with Mercedes, Rosberg was very open about it in the latest Beyond The Grid podcast. He couldn’t ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/how-nico-rosberg-beat-lewis-hamilton-and-his-demon-to-clinch-f1-world-title/10878126/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0mXyxz46/s6/nico-rosberg-mercedes.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-27T09:35:50.000Z"
-    },
-    {
-      "id": "1a5c30a1563563",
-      "title": "Supercars Adelaide: Kostecki boosts title hopes as rivals hit trouble in Race 1",
-      "summary": "Brodie Kostecki has given his Supercars title hopes a considerable boost, after he and Dick Johnson Racing delivered a much-needed and thrilling win in the first-ever Friday Supercars race at the Adelaide 500. The 2023 Supercars champion put his hand up for a second title after starting from fifth before taking the lead in the pit cycle and building a handy lead by mid-race. “They won that ... Keep reading",
-      "link": "https://www.autosport.com/supercars/news/supercars-adelaide-brodie-kostecki-boosts-title-hopes-as-rivals-hit-trouble-in-race-1/10878111/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2eZxjE9Y/s6/ev14-26-021622-mh6-2238.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-27T09:15:15.000Z"
-    },
-    {
-      "id": "014ce735b0f875",
-      "title": "Verstappen to work with new race engineer Tom Hart again at Qatar GP",
-      "summary": "Max Verstappen will be without his regular right-hand man Gianpiero Lambiase this weekend at the Lusail International Circuit. Red Bull had already opted for a rotation system for the latter part of this Formula 1 season, primarily to allow Tom Hart to settle into the role ahead of his expected permanent appointment while Lambiase is still with the team. The initial plan was for Lambiase to ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/verstappen-to-work-with-new-race-engineer-tom-hart-again-at-qatar-gp/10878044/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YP74Zm42/s6/max-verstappen-red-bull-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-26T20:02:57.000Z"
-    },
-    {
-      "id": "18aebbc9db6344",
-      "title": "Why Aprilia really wants the MotoGP constructors title, while Ducati could hardly care less",
-      "summary": "MotoGP's long and winding road around the globe finally runs out of puff at Valencia this weekend. With the riders championship already decided in favour of Marc Marquez, the closing round boils down to emotional farewells and competing for scraps. The farewells are layered and varied. At the top level, it's goodbye to Michelin and the 1000cc MotoGP monsters, which get their last hurrah in ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/why-aprilia-really-wants-the-motogp-constructors-title-while-ducati-could-hardly-care-less/10878018/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2QedXMO2/s6/marco-bezzecchi-aprilia-racing.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-26T18:36:10.000Z"
-    },
-    {
-      "id": "95e5281fa483f0",
-      "title": "Ford pays tribute to its legendary GT40 with WEC 2027 hypercar",
-      "summary": "Ford has officially named its upcoming 2027 World Endurance Championship LMDh contender the GT41 - unveiling the car on Thanksgiving Thursday. It was a fittingly American stage for the reveal of the naturally-aspirated V8-powered prototype, with which the Blue Oval aims to echo the historic Le Mans 24 Hours triumphs of its legendary GT40 predecessor. The car broke cover sporting a ... Keep reading",
-      "link": "https://www.autosport.com/wec/news/ford-pays-tribute-to-gt40-with-wec-2027-car/10877998/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2jEAOJk0/s6/ford-gt41-hypercar.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-11-26T18:00:20.000Z"
-    },
-    {
-      "id": "0e530a8fd32374",
-      "title": "Neuville, Fourmaux and Meeke in latest Rally2 test for Hyundai",
-      "summary": "Thierry Neuville, Kris Meeke and Adrien Fourmaux have been testing Hyundai's upgraded Rally2 machine this week as the service park awaits official confirmation of the brand’s 2027 World Rally Championship plans. The Korean marque’s future in the WRC has been a hot topic for several months but amid the uncertainty surrounding its involvement in top-level rallying, it has continued with the ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/neuville-in-latest-rally-2-test-for-hyundai/10878010/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2eZxO7jY/s6/thierry-neuville-martijn-wydae-2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-11-26T17:48:15.000Z"
-    },
-    {
-      "id": "1de0b8221a4b25",
-      "title": "Hamilton convinced Ferrari will \"figure it out\" following Leclerc skirmish",
-      "summary": "Ferrari driver Lewis Hamilton says he is confident that he and team-mate Charles Leclerc will \"figure it out\" following their latest on-track skirmish at last week's Las Vegas Grand Prix. A fortnight on from a costly on-track incident fighting for the lead in Mexico, which drew the ire of team boss Fred Vasseur, history repeated itself when Leclerc was found responsible for contact with ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/hamilton-convinced-ferrari-will-figure-it-out/10877979/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2wlKzmeY/s6/charles-leclerc-ferrari-lewis--2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-26T17:07:17.000Z"
     }
   ]
 }
