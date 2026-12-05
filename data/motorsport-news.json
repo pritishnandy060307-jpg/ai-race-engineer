@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T07:43:28.464Z",
+  "lastUpdated": "2026-12-05T20:28:16.546Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,116 @@
     }
   ],
   "items": [
+    {
+      "id": "95bd493b53ff41",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Qualifying Press Conference Transcript",
+      "summary": "Sport news DRIVERS 1 – Isack HADJAR (Red Bull Racing) 2 – Kimi ANTONELLI (Mercedes) 3 – George RUSSELL (Mercedes) PARC FERMÉ INTERVIEWS (Conducted by James Hinchcliffe) Q: George Russell, starting P3 tomorrow. It looked super, super tight out there. Do you think you got the absolute most out of your lap? George RUSSELL: Yeah, I mean, we went purple on that last lap into Turn 1, and then I just made a mistake. I locke",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-05T19:55:00.000Z"
+    },
+    {
+      "id": "f568c2786c15e5",
+      "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
+      "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship. Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-05T17:59:23.000Z"
+    },
+    {
+      "id": "dba7f0b3e22694",
+      "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
+      "summary": "Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\". Marko left the team last winter after a long spell of advising late Red Bull CEO Dietrich Mateschitz and taking charge of the team's ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-05T16:22:31.000Z"
+    },
+    {
+      "id": "2d43986cd989eb",
+      "title": "F1 – Hadjar takes maiden pole in Abu Dhabi ahead of Antonelli and Russell",
+      "summary": "Sport news Isack Hadjar will start the 2026 FIA Formula 1 Abu Dhabi Grand Prix from the front of the grid after delivering a superb performance in qualifying at Yas Marina, the Frenchman claiming the first pole position of his career ahead of Mercedes pair Kimi Antonelli and George Russell. Hadjar was the driver to beat throughout Saturday evening's session, setting the fastest time in each of the three qualifying se",
+      "link": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-05T16:20:00.000Z"
+    },
+    {
+      "id": "7bac59ce40f509",
+      "title": "F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli",
+      "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale. Hadjar led every segment of qualifying to hold off a late effort by Antonelli by one tenth in the final Q3 shootout, becoming Max Verstappen's first Red Bull team-mate to take pole since Sergio Perez at the 2023 Miami ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-05T15:15:00.000Z"
+    },
+    {
+      "id": "7629a5db9103b0",
+      "title": "Why Fernandez doesn't want to compare MotoGP's new 850cc bikes with 1000cc machines",
+      "summary": "Raul Fernandez has explained why he doesn't want to compare MotoGP's new breed of 850cc bikes with the 1000cc machines he is accustomed to, pointing to the broad range of changes being introduced in 2027. Fernandez was one of the main talking points of Tuesday's Valencia test, albeit not so much because of his performance on track. The Spaniard has emerged as a serious option to replace Marc ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/why-fernandez-doesnt-want-to-compare-motogps-new-850cc-bikes-with-1000cc-machines/10880619/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25dL1Jl0/s6/raul-fernandez-trackhouse-raci.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-05T12:45:04.000Z"
+    },
+    {
+      "id": "eed7477c9a7cdc",
+      "title": "Kristoffersson takes control in Jakarta as FIA Rallycross World Cup delivers dramatic opening day",
+      "summary": "Sport news The Swede topped both of Saturday’s qualifying sessions to establish a ten-point advantage over fellow Swede Kevin Hansen. From spectacular overtakes and bumper-to-bumper battles to punctures and ever-changing track conditions, the newly developed Ancol rallycross circuit delivered a relentless test for some of the world’s finest rallycross drivers, with the battle for World Cup honours gathering momentum ",
+      "link": "https://www.fia.com/news/kristoffersson-takes-control-jakarta-fia-rallycross-world-cup-delivers-dramatic-opening-day",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-12-05T12:43:00.000Z"
+    },
+    {
+      "id": "a1a16cf00940ee",
+      "title": "F1 - Norris tops final practice at Yas Marina ahead of Russell and Piastri",
+      "summary": "Sport news Lando Norris topped the timesheets in the final practice session of the 2026 FIA Formula 1 season, as the McLaren driver set the pace ahead of George Russell and team-mate Oscar Piastri at the Abu Dhabi Grand Prix. Norris posted a fastest lap of 1:24.902 at Yas Marina Circuit to finish 0.160s clear of Russell, with Piastri a further 0.042s back in third. Max Verstappen was fourth for Red Bull Racing, 0.253",
+      "link": "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-05T11:59:00.000Z"
+    },
+    {
+      "id": "530527adc51380",
+      "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
+      "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in fourth place. After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on their set-ups before parc ferme conditions ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-05T11:39:23.000Z"
+    },
+    {
+      "id": "e74daedf4e4f9c",
+      "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+      "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once again no escaping a barrage of questions on the matter during Friday's press conference in Abu Dhabi. Vasseur admitted ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-05T09:11:00.000Z"
+    },
+    {
+      "id": "e98b90f8412a47",
+      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+      "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound, expanding its range from the C1 to C6. That allows it to better mix and match compounds for individual circuits ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-05T08:13:28.000Z"
+    },
     {
       "id": "dd1305df44bc6b",
       "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
@@ -812,116 +922,6 @@
       "source": "FIA",
       "category": "Engineering",
       "publishedAt": "2026-11-27T18:52:00.000Z"
-    },
-    {
-      "id": "a154c2a150e3b7",
-      "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
-      "summary": "Kimi Antonelli has swept Friday's running at Formula 1's Qatar Grand Prix in Doha after topping a second practice session that was interrupted by two red flags. Second practice in the cooler evening conditions presented more relevant conditions ahead of Saturday's qualifying session around the same time, with the track temperatures around 10 degrees lower than the afternoon's sweltering FP1 ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-27T18:20:55.000Z"
-    },
-    {
-      "id": "c4e9ac497e351a",
-      "title": "Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why",
-      "summary": "More than two months after the Formula 1 race at Monza, the result of the Italian Grand Prix has finally been confirmed. Audi believed that Racing Bulls driver Yuki Tsunoda – who was given the opportunity to stand in following Isack Hadjar's wrist injury and Liam Lawson's subsequent promotion – deserved a penalty for a potential restart infringement. Following Charles Leclerc's heavy ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878359/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-27T17:58:05.000Z"
-    },
-    {
-      "id": "8c4100ced9f6f0",
-      "title": "FIA details F1 engine freeze and imposes testing restrictions ahead of V8 return",
-      "summary": "Formula 1 manufacturers will no longer be allowed to work on the current generation of power units from mid-2028, the FIA's single-seater director Nikolas Tombazis has revealed in an exclusive interview with Autosport. First revealed by Autosport over the Las Vegas Grand Prix weekend, the measure is intended to prevent manufacturers from having to work on two projects simultaneously and also ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXbRdK2/s6/arvid-lindblad-racing-bulls-la-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T17:14:37.000Z"
-    },
-    {
-      "id": "9b6d225909f0ee",
-      "title": "F1 - 2026 Qatar Grand Prix - Friday Press Conference Transcript",
-      "summary": "Sport news TEAM REPRESENTATIVES - Laurent MEKIES (Red Bull), Ayao KOMATSU (Haas), James VOWLES (Williams) Q: Why don’t we start with the man in the middle? Ayao, please. You’ve announced Ollie for 2027. Just how much of a relief is it to get that across the line, and what do you think he can achieve next year? Ayao KOMATSU: Yes, like I’ve been saying, it was always our intention. We always wanted to continue with Oll",
-      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-friday-press-conference-transcript",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T16:24:00.000Z"
-    },
-    {
-      "id": "e4b4d65b7541e6",
-      "title": "MotoGP Valencia GP: Marquez ends first day of final MotoGP weekend on top",
-      "summary": "Marc Marquez shook off the emotion of his retirement announcement to break the lap record on his way to the fastest time of Friday afternoon's Practice session. The factory Ducati rider set up a straightforward passage into Q2 by registering a 1m28.483s lap with under two minutes remaining. That time was almost half a second faster than the existing lap record, which Marco Bezzecchi had set ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marquez-ends-first-day-of-final-motogp-weekend-on-top/10878289/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNVAX2/s6/marc-marquez-ducati-team-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-27T15:31:21.000Z"
-    },
-    {
-      "id": "907f1c7c774f9a",
-      "title": "FIA World Cup winner Q&A: Kenzo Craigie",
-      "summary": "Sport news How great does it feel to be a winner in Macau? “It’s an amazing feeling, it’s incredible, I’m really happy and I can’t thank the team enough. On Thursday [after I crashed] I probably wouldn’t have expected this, probably my hopes were just a top three result. It all changed after yesterday with [the Qualification Race win and] everyone having a big moment in the first couple of laps and we were able to ca",
-      "link": "https://www.fia.com/news/fia-world-cup-winner-qa-kenzo-craigie",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T15:04:00.000Z"
-    },
-    {
-      "id": "862075fd6db220",
-      "title": "F1 – Antonelli leads Mercedes one-two in Qatar opening practice",
-      "summary": "Sport news Kimi Antonelli set the pace in Free Practice 1 for the 2026 FIA Formula 1 Qatar Grand Prix, beating Mercedes team-mate George Russell by half a second despite setting his best time on harder compound tyres then the Briton. The newly crowned World Champion posted a best time of 1:23.217 to finish 0.507 seconds clear of Russell, with Isack Hadjar putting Red Bull in third as the teams faced a markedly differ",
-      "link": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-qatar-opening-practice",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T15:03:00.000Z"
-    },
-    {
-      "id": "3692539fdc480a",
-      "title": "F1 Qatar GP: Antonelli leads Russell in opening practice",
-      "summary": "Newly crowned world champion Kimi Antonelli has comfortably topped first practice at Formula 1's Qatar Grand Prix, holding off Mercedes team-mate George Russell as drivers grappled with the tricky Lusail circuit. One week on from the high-speed drag race on the streets of Las Vegas, drivers and teams were facing a completely different challenge as they sampled the high downforce motorcycle ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp1-report-10878259/10878259/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T14:39:27.000Z"
-    },
-    {
-      "id": "05d27c26e17e46",
-      "title": "Who will replace Marquez at Ducati?",
-      "summary": "Now that Marc Marquez has announced his retirement from MotoGP, following the bombshell news this Friday in Valencia, Ducati will have to find a rider to take his place. The task facing the Italian manufacturer will not be easy at all, as it involves replacing a 10-time world champion at a time when the season is almost over and all the positions on the 2027 grid are completely filled. Read ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/who-will-replace-marc-marquez-at-ducati/10878225/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2eZxjOmY/s6/fermin-aldeguer-gresini-racing.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-27T13:28:50.000Z"
-    },
-    {
-      "id": "24e4e1c3ab969b",
-      "title": "A retirement in true Marc Marquez style",
-      "summary": "Marc Marquez's retirement announcement was entirely in keeping with a unique personality, one that is fundamental to understanding the achievements of one of the greatest sporting figures of all time, and whose departure leaves an irreplaceable void in MotoGP. In an age dominated by artificial intelligence and supercomputers, Marquez opted for a simple message written on five white cards to ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/a-retirement-in-true-marc-marquez-style/10878220/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0kZXbwv6/s6/marc-marquez-ducati-team-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-27T13:24:39.000Z"
-    },
-    {
-      "id": "7ef82ab1e9bc6f",
-      "title": "Marquez explains decision behind shock MotoGP retirement",
-      "summary": "Marc Marquez has opened up on his sudden decision to retire from MotoGP, admitting his compromised physical state left him at the “limit” in 2026. Having announced that he will hang up his helmet at the end of this weekend’s Valencia Grand Prix finale, Marquez held a special press conference at Circuit Ricardo Tormo to discuss the reasons behind his decision to call time on his ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/marquez-explains-decision-behind-shock-motogp-retirement/10878190/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0JXRDQRY/s6/marc-marquez-ducati-team.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-27T12:42:58.000Z"
     }
   ]
 }
