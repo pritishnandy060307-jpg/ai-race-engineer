@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T07:29:39.130Z",
+  "lastUpdated": "2026-12-06T20:29:28.584Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,146 @@
     }
   ],
   "items": [
+    {
+      "id": "ccc210fd7da7b3",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Race Press Conference Transcript",
+      "summary": "Sport news DRIVERS 1 – Max VERSTAPPEN (Red Bull Racing) 2 – Oscar PIASTRI (McLaren) 3 – Kimi ANTONELLI (Mercedes) TRACK INTERVIEWS (Conducted by David Coulthard) Q: Max, I see you exhaling there. We were all exhaling as we watched that Grand Prix. At one point, you looked like you were out of it, but as you've done here before, six times, you fought back and you come away with a victory. Max VERSTAPPEN: Yeah, crazy, ",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-06T19:45:00.000Z"
+    },
+    {
+      "id": "b92379076f8d29",
+      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+      "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/",
+      "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T17:51:59.000Z"
+    },
+    {
+      "id": "d214d1e12e0f83",
+      "title": "F1 – Verstappen takes dramatic Abu Dhabi victory after late pass on Piastri",
+      "summary": "Sport news Max Verstappen claimed a dramatic victory in the 2026 FIA Formula 1 Abu Dhabi Grand Prix, overtaking Oscar Piastri on the penultimate lap to secure the final win of the season at Yas Marina. The Red Bull driver recovered from a difficult middle stint to take the chequered flag 1.672 seconds ahead of the McLaren, with Mercedes’ Kimi Antonelli completing the podium. Starting fourth, Verstappen made an excell",
+      "link": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-06T17:35:00.000Z"
+    },
+    {
+      "id": "b01df0a3fec1d6",
+      "title": "Rovanpera victorious on rallying return, Pajari crashes after 'fans' throw snow on road",
+      "summary": "Kalle Rovanpera claimed victory on his return to rallying by winning Rallye National Hivernal du Devoluy in preparation for a World Rally Championship comeback in 2027. The two-time world champion was among a host of WRC stars tackling the French asphalt rally in what has become a valuable pre-season event ahead of the WRC curtain-raiser in Monte Carlo in January. Rovanpera and co-driver ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/kalle-rovanpera-victorious-on-rallying-return-sami-pajari-crashes-after-fans-throw-snow-on-road/10881071/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63QaRGJ2/s6/kalle-rovnapera.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-06T16:24:35.000Z"
+    },
+    {
+      "id": "3e379319649ab8",
+      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
+      "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the win. The emotions came pouring out afterwards in a way that is rarely seen from Verstappen. He was already ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T16:09:32.000Z"
+    },
+    {
+      "id": "8cc046d0bfd4cb",
+      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+      "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T15:07:39.000Z"
+    },
+    {
+      "id": "a01e6b31663c0d",
+      "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
+      "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship - subject to a post-race investigation. Verstappen swept past Piastri on the 57th tour of the 58-lap race, taking not only his fifth win of the season but also ending his partnership with departing race ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T14:46:02.000Z"
+    },
+    {
+      "id": "a0c84503d99d7b",
+      "title": "Kristoffersson crowned inaugural FIA Rallycross World Cup winner in Jakarta",
+      "summary": "Sport news The Swede capped off a dominant weekend ahead of Kevin Hansen and nine-time FIA World Rally Champion Sébastien Loeb. Having topped Saturday’s overnight qualifying standings, Kristoffersson carried his exceptional pace into Sunday’s running, winning both remaining qualifying sessions to complete a clean sweep and secure the maximum 200 points. Behind him, Hansen secured second overall with 174 points, while",
+      "link": "https://www.fia.com/news/kristoffersson-crowned-inaugural-fia-rallycross-world-cup-winner-jakarta",
+      "image": "",
+      "source": "FIA",
+      "category": "Rally",
+      "publishedAt": "2026-12-06T14:25:00.000Z"
+    },
+    {
+      "id": "12a07171550d86",
+      "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
+      "summary": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades. Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their success on track, and that this friendship will remain. When Lambiase’s move was announced, it was ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T10:53:20.000Z"
+    },
+    {
+      "id": "59a691c36af041",
+      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
+      "summary": "Formula 1 chiefs and promoters of the Abu Dhabi Grand Prix have agreed a 10-year contract extension that will see the Yas Marina Circuit host the series' season finale until 2040. Abu Dhabi first joined the calendar in 2009 as the series' second race in the Middle East, hosting the season finale every year since 2014 with a twilight race around Yas Island. With its last contract dating back ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T10:17:37.000Z"
+    },
+    {
+      "id": "1394371eaf66f5",
+      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+      "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign. But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T10:13:45.000Z"
+    },
+    {
+      "id": "64e95b0c1a3570",
+      "title": "Dunne wins F2 title after Tsolov taken out of decider",
+      "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite Tsolov scoring more points in the sprint, with the Rodin driver still enjoying a three-point lead over his Campos rival in the standings. Dunne was starting third on Sunday ... Keep reading",
+      "link": "https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2Qed11O2/s6/alexander-dunne-rodin-motorspo-2.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-06T10:01:05.000Z"
+    },
+    {
+      "id": "003ca494fdc5a6",
+      "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
+      "summary": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock. One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren colleague Zak Brown launched a broadside volley against the team's owners at the Abu Dhabi Grand Prix. Brown has been ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T08:58:08.000Z"
+    },
+    {
+      "id": "f4bfee9879ce74",
+      "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
+      "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win. Fighting through the field in Abu Dhabi, however, is no easy task. The last 11 editions of the race at Yas Marina Circuit ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T08:19:21.000Z"
+    },
     {
       "id": "95bd493b53ff41",
       "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Qualifying Press Conference Transcript",
@@ -782,146 +922,6 @@
       "source": "Autosport",
       "category": "Engineering",
       "publishedAt": "2026-11-28T19:15:17.000Z"
-    },
-    {
-      "id": "4a1572f206a504",
-      "title": "Why Marquez’s Valencia GP sprint penalty wasn’t the only thing to infuriate MotoGP riders",
-      "summary": "MotoGP riders are unhappy with race officials for their handling of the startline issues in the Valencia Grand Prix sprint race, with criticism aimed at the sluggish reaction to the broken red lights, the restart procedure and Marc Marquez's penalty. A technical problem with the start lights led to bikes overheating as they waited for the lights to go out. Marquez's Ducati caught fire and had ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/why-marquezs-valencia-gp-sprint-penalty-wasnt-the-only-thing-to-infuriate-motogp-riders/10878726/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQe1mY/s6/marc-marquez-ducati-team-3.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-28T18:27:53.000Z"
-    },
-    {
-      "id": "56d2c5941bc98a",
-      "title": "Why Marquez was penalised for leaving the Valencia GP sprint grid - although he did nothing wrong",
-      "summary": "Marc Marquez’s final MotoGP sprint race on Saturday was disrupted by a problem beyond his control and by a penalty that affected his result. It was a penalty many fans disagreed with, judging by its jeering reception from the crowd at the Valencia Grand Prix. The start of the final sprint race of the 2026 season was delayed by a problem rarely seen before: an issue with the lights. The red ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/why-marquez-was-penalised-for-leaving-the-valencia-gp-sprint-grid-although-he-did-nothing-wrong/10878676/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDaPL0/s6/marc-marquez-ducati-team-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-28T16:34:43.000Z"
-    },
-    {
-      "id": "9949b6970d98a6",
-      "title": "F1 – Antonelli tops final practice in Qatar as Mercedes continue to dominate",
-      "summary": "Sport news Kimi Antonelli completed a clean sweep of the Qatar Grand Prix practice sessions as Mercedes continued to set the pace at Lusail International Circuit, the World Champion leading team-mate George Russell and Max Verstappen in the final practice session ahead of qualifying. Antonelli posted a fastest lap of 1:22.400s to finish 0.249s clear of Russell, while Verstappen was half a second off the pace in third",
-      "link": "https://www.fia.com/news/f1-antonelli-tops-final-practice-qatar-mercedes-continue-dominate",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T15:53:00.000Z"
-    },
-    {
-      "id": "4ed2935295972b",
-      "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
-      "summary": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage. George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that lap time in ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T15:36:53.000Z"
-    },
-    {
-      "id": "44e99a90c6c2ef",
-      "title": "MotoGP Valencia GP: Bezzecchi dominates sprint, Marquez 13th after start drama",
-      "summary": "Marco Bezzecchi claimed a commanding MotoGP sprint victory at the Valencia Grand Prix after an aborted original start that saw Marc Marquez’s Ducati catch fire. As the riders lined up on the grid after the warm-up lap, the red lights remained on for extended period due to technical problems, forcing the race control to abort the start. The delay caused a fire on Marquez’s Ducati ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-bezzecchi-dominates-sprint-marquez-13th-after-start-drama/10878638/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVjgMvY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-28T15:02:17.000Z"
-    },
-    {
-      "id": "6dde7035565862",
-      "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
-      "summary": "Although the framework announced last week establishes the key elements of Formula 1’s next power unit regulations – a 2.1-litre turbocharged V8 with a significantly reduced electrical component – many details still need to be worked out over the coming months. One of the key remaining questions is how to facilitate overtaking. For 2026, the FIA introduced overtake mode, but that is ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T12:04:31.000Z"
-    },
-    {
-      "id": "6ad796428720d0",
-      "title": "Supercars Adelaide: Title fight goes down to Sunday after Feeney win in Race 2",
-      "summary": "Three Ford Mustang drivers from three different teams will fight for the 2026 Supercars title on the streets of Adelaide on Sunday, after Triple Eight’s Broc Feeney triumphed in the second race on the city streets on Saturday. Feeney, Dick Johnson Racing’s Brodie Kostecki and Grove’s Matt Payne took their three-way title fight to Qualifying, then to the head of the field and then the ... Keep reading",
-      "link": "https://www.autosport.com/supercars/news/supercars-adelaide-title-fight-goes-down-to-sunday-after-broc-feeney-win-in-race-2/10878579/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2dE7Q75Y/s6/broc-feeney-triple-eight-race-.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-28T11:56:26.000Z"
-    },
-    {
-      "id": "976fe08a90f8f6",
-      "title": "MotoGP Valencia GP: Bezzecchi takes stunning pole, Marquez second",
-      "summary": "Marco Bezzecchi put himself in a strong spot to snatch second place in the world championship by taking pole position for the Valencia Grand Prix on Saturday. The Aprilia rider was almost half a second clear of new champion Marc Marquez, who will embark on his final MotoGP race on Sunday. Bezzecchi's team-mate Jorge Martin, who is just two points clear of the Italian in second place in the ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-marco-bezzecchi-scorches-to-pole-position-marc-marquez-second/10878555/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0mXyx9a6/s6/marco-bezzecchi-aprilia-racing.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-28T11:05:42.000Z"
-    },
-    {
-      "id": "4a38522bc60563",
-      "title": "Why Williams breached the 2025 F1 cost cap",
-      "summary": "Williams' breach of Formula 1's cost cap regulations for the 2025 season was down to a difference in interpretation between its own finance team and the FIA adjudicators, relating to the company's restructure as the team moved assets into a new limited liability partnership. The Grove squad was found to have committed a \"minor overspend breach\" of £627,000 in the 2025 cost cap, although the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-28T10:41:51.000Z"
-    },
-    {
-      "id": "b1d2c3feeb4b11",
-      "title": "100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected",
-      "summary": "Every year, the Lusail International Circuit represents the biggest challenge on the Formula 1 calendar for its sole tyre supplier, Pirelli. It is precisely for that reason that a maximum stint length is once again in place this season, with the limit this time set at 27 laps per set of tyres. The latter was based on Pirelli's pre-event simulations, but in practice, the situation is proving ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T09:11:29.000Z"
-    },
-    {
-      "id": "bb3876983d2107",
-      "title": "MotoGP and Liberty bosses to hold summit with teams to explain series' future",
-      "summary": "Liberty Media president Derek Chang and the CEOs of Formula 1 and MotoGP, Stefano Domenicali and Carmelo Ezpeleta, will lead a summit next Monday at a hotel near Valencia, with the top representatives of all MotoGP teams invited. At the meeting, MotoGP Sports Entertainment Group executives will outline the championship's future direction and discuss how communication should be handled, both ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-and-liberty-bosses-to-hold-summit-with-teams-to-explain-series-future/10878515/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8j5Re2/s6/carmelo-ezpeleta-y-derek-chang.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-28T09:04:38.000Z"
-    },
-    {
-      "id": "65e677d507860d",
-      "title": "FIA World Cup winner Q&A: Kelvin van der Linde",
-      "summary": "Sport news Starting seventh on the grid for the FIA GT World Cup Main Race , could you have dreamed you’d end up i n P1? “Honestly, no. In Macau, from P7 , there ’ s not really much you can do to fight your way onto the podium unless something happens in front. That was my mindset going down to Lisboa. When I saw how aggressively everyone was driving, I said there was nothing to lose, only to gain. But I wanted to ta",
-      "link": "https://www.fia.com/news/fia-world-cup-winner-qa-kelvin-van-der-linde",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-11-28T08:52:00.000Z"
-    },
-    {
-      "id": "35bd8a792a7a51",
-      "title": "Hankook poised to enter race for F1 tyre supply contract",
-      "summary": "It's another vivid demonstration of Formula 1's ever-growing global reach and popularity that another serious contender has emerged to bid for its exclusive tyre-supply contract. Pirelli took over from Bridgestone as F1's sole tyre supplier in 2011 and for much of its first decade it faced little in the way of concerted challenge when renewal time rolled around. That has changed in recent ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T08:00:03.000Z"
-    },
-    {
-      "id": "3e9bc14a9e4406",
-      "title": "F1 – Antonelli leads Mercedes one-two in disrupted Qatar FP2",
-      "summary": "Sport news Kimi Antonelli continued Mercedes’ strong start to the Qatar Grand Prix weekend by topping the second free practice session at Lusail International Circuit, ahead of team-mate George Russell and McLaren’s Lando Norris, as two red flags disrupted the evening’s running. With FP2 taking place under the lights at 20:00 local time, the cooler conditions offered a more representative picture of the track ahead o",
-      "link": "https://www.fia.com/news/f1-antonelli-leads-mercedes-one-two-disrupted-qatar-fp2",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-27T18:52:00.000Z"
     }
   ]
 }
