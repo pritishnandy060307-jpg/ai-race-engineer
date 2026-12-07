@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:29:28.584Z",
+  "lastUpdated": "2026-12-07T08:06:23.766Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,26 @@
     }
   ],
   "items": [
+    {
+      "id": "a725fe6c0cc487",
+      "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
+      "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test and simulator duties for the past three seasons, winning the 2025 title with Team Mugen. While it was widely anticipated he would leave Mugen at the end of the year, his ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881158/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-07T04:14:57.000Z"
+    },
+    {
+      "id": "5420ef25a03e4c",
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-06T20:36:44.000Z"
+    },
     {
       "id": "ccc210fd7da7b3",
       "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Race Press Conference Transcript",
@@ -902,26 +922,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-11-28T19:59:06.000Z"
-    },
-    {
-      "id": "feb6c064ad8114",
-      "title": "F1 - 2026 Qatar Grand Prix Post-Qualifying Press Conference Transcript",
-      "summary": "Sport news DRIVERS 1 – George RUSSELL (Mercedes) 2 – Kimi ANTONELLI (Mercedes) 3 – Lando NORRIS (McLaren) PARC FERMÉ INTERVIEWS (Conducted by Anthony Davidson) Q: George Russell, what an amazing qualifying session that was. A brilliant lap by you, pole position. George RUSSELL: Yes, it's always incredible driving around this circuit because it's so fast, but the car's been absolutely brilliant this weekend. You know,",
-      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T19:47:00.000Z"
-    },
-    {
-      "id": "91076f94dc6e5a",
-      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
-      "summary": "George Russell has grabbed an emphatic pole for Formula 1's Qatar Grand Prix, defeating team-mate Kimi Antonelli as Mercedes blitzed the competition in Doha. On the demanding, high-downforce circuit of Lusail, Mercedes proved a step ahead of the competition in every session over the weekend, and the Silver Arrows capitalised on their cornering advantage by locking out the front ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T19:15:17.000Z"
     }
   ]
 }
