@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T01:58:21.848Z",
+  "lastUpdated": "2026-12-08T18:22:34.223Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,146 @@
     }
   ],
   "items": [
+    {
+      "id": "fb0942466dad66",
+      "title": "Aprilia tests different aero solutions on 2027 MotoGP bike",
+      "summary": "Francesco Bagnaia's reaction after completing his first run on the Aprilia in last week's Valencia test was telling, with the Italian appearing impressed by the initial work carried out by Fabiano Sterlacchini's technical team. Having secured its first constructors' title in the premier class, Aprilia is determined to maintain its technical momentum as MotoGP prepares to switch to the new 850cc ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/aprilia-tests-different-aero-solutions-on-2027-motogp-bike/10881604/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0JXR5QOY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-08T16:34:21.000Z"
+    },
+    {
+      "id": "f9961420525a56",
+      "title": "Fan Voting for second wave of new Autosport Awards opens",
+      "summary": "The nominees for the second wave of this year’s Autosport Awards have been announced – and you can have your say on the best motorsport performers of the season in The Fan Vote. The Awards celebrate the top drivers, moments and competition machines each year. The nominees in the second wave of categories open to public vote in 2026 have now been revealed. The first categories opened to ... Keep reading",
+      "link": "https://www.autosport.com/autosport-awards/news/fan-voting-for-second-wave-of-new-autosport-awards-opens/10881331/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7zVaa6/s6/fan-vote-editorial.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-08T15:01:12.000Z"
+    },
+    {
+      "id": "93a1efb96f1cbe",
+      "title": "Fans to vote on motorsport Moment of the Year presented by Bahrain International Circuit",
+      "summary": "Autosport’s Moment of the Year Award is open to fan voting for the third year running in 2026 and will be presented again by Bahrain International Circuit. The 3.4-mile Sakhir track was opened in 2004 and has hosted many major international events, including the Formula 1 Bahrain Grand Prix and World Endurance Championship Bahrain 8 Hours. It supports the Moment of the Year Award, which ... Keep reading",
+      "link": "https://www.autosport.com/autosport-awards/news/fans-to-vote-on-motorsport-moment-of-the-year-presented-by-bahrain-international-circuit-10881333/10881333/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QGjPzY/s6/moment-of-the-year-web.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-08T15:00:44.000Z"
+    },
+    {
+      "id": "fb2e44d9d56864",
+      "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
+      "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti. Ferrari’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26 ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T14:36:48.000Z"
+    },
+    {
+      "id": "7f7df352314b6d",
+      "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
+      "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T14:15:28.000Z"
+    },
+    {
+      "id": "6a4e622298defc",
+      "title": "F1 75 to be replicated with Milan season launch event for 2027",
+      "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025. After the success of the inaugural event, F1 had already been keen to revisit ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T13:05:22.000Z"
+    },
+    {
+      "id": "86ddc62fe0d9b3",
+      "title": "FIA Esports Global Rally Tour to crown its first champion in Shanghai",
+      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced the final stage of the inaugural FIA Esports Global Rally Tour, which will take place from 10-12 December in Shanghai, China, as part of FIA General Assemblies Week. Developed to make Esports more accessible and expand global participation",
+      "link": "https://www.fia.com/news/fia-esports-global-rally-tour-crown-its-first-champion-shanghai",
+      "image": "",
+      "source": "FIA",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-08T12:26:00.000Z"
+    },
+    {
+      "id": "b97e2b9e8fd072",
+      "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
+      "summary": "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track. Throughout the campaign, there was much talk about the power unit's deficit to the competition, but Vasseur expanded on the issue in Abu Dhabi, questioning the evaluations ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2jEAJXq0/s6/lewis-hamilton-ferrari-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-08T12:11:55.000Z"
+    },
+    {
+      "id": "18ce639b7d8ad5",
+      "title": "TWO WINNERS CROWNED: FIA REVEALS ITS 2026 GIRLS ON TRACK RISING STARS",
+      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, is proud to announce the 2026 winners of Girls on Track Rising Stars in the junior and senior categories: Atiqa Mir, 12, from India and Robin Bleekemolen, 16, from the Netherlands. Following a three-day evaluation, which included physical and mental tests, te",
+      "link": "https://www.fia.com/news/two-winners-crowned-fia-reveals-its-2026-girls-track-rising-stars",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "db34790765b260",
+      "title": "Racing Rivals Running Together in the 2027 Double TCS London Marathon",
+      "summary": "FIA news The Grand Prix Trust and The Brain &amp; Spine Foundation are delighted to announce an exciting initiative that will see a significant team of runners, representing all 11 Formula 1 teams on the grid, along with Formula 1 and the FIA, take on the iconic 2027 Double TCS London Marathon in April. Both charities have their roots in Formula 1, having been founded many decades ago by two of the sport’s most legen",
+      "link": "https://www.fia.com/news/racing-rivals-running-together-2027-double-tcs-london-marathon",
+      "image": "",
+      "source": "FIA",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T11:33:00.000Z"
+    },
+    {
+      "id": "6c4de534ba27e4",
+      "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
+      "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar Piastri forming a stable, long-term driver line-up in Formula 1, the team found that it was often training youngsters ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T11:26:51.000Z"
+    },
+    {
+      "id": "a93484a7c41809",
+      "title": "WEC announces entry list for 2027 as Ford and McLaren join Hypercar",
+      "summary": "The World Endurance Championship field will remain stable at 35 cars following the arrival of Ford and McLaren in the Hypercar ranks in 2027. Both manufacturers, already present in the LMGT3 division through customer teams, will enter the championship next year with their respective LMDh cars. Ford has named its first prototype car to grace the Le Mans 24 Hours since the 1980s as the GT41 ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/wec-announces-entry-list-for-2027/10881467/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QGqKzY/s6/race-start-2.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-08T10:30:44.000Z"
+    },
+    {
+      "id": "bc2b27eb6b22cc",
+      "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
+      "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Autosport revealed earlier this year that Tsuboi, who won the 2024 Super Formula title, was being lined up by Toyota for a switch to F2 alongside his increasing commitments for the Toyota-aligned Haas Formula 1 team. Now it has been confirmed the 31-year-old will ... Keep reading",
+      "link": "https://www.autosport.com/formula2/news/super-formula-champion-makes-formula-2-switch/10881432/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6D1ykgD0/s6/sho-tsuboi-vantelin-team-tom-s-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T09:15:12.000Z"
+    },
+    {
+      "id": "432129119bc824",
+      "title": "Rossi announces Bathurst 12 Hour return for 2027",
+      "summary": "Valentino Rossi has announced his participation in the 2027 Bathurst 12 Hour, which will kick off the 2027 Intercontinental GT Challenge season on 12-14 February. While the organisers of the Mount Panorama event are expecting a record-breaking field of GT3 cars for the upcoming edition, with the entry list set to be released shortly after the registration deadline in mid-December, Rossi has ... Keep reading",
+      "link": "https://www.autosport.com/intercontinental-gt-challenge/news/valentino-rossi-announces-bathurst-12-hour-return-for-2027/10881412/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NQg8m0/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-08T08:23:45.000Z"
+    },
     {
       "id": "8e1e84589234b9",
       "title": "Rossi takes dig at Agostini and Marquez over 10th title celebration",
@@ -782,146 +922,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-11-30T13:00:12.000Z"
-    },
-    {
-      "id": "8a6a8549714892",
-      "title": "Wales secures new multi-year deal to host European Rally Championship",
-      "summary": "Wales will continue to host a round of the European Rally Championship next year following the announcement of a seven-round 2027 calendar for the championship’s 75th season. Rali Ceredigion joined the ERC on an initial three-year deal from 2024. Its challenging asphalt stages around host town Aberystwyth have proved to be a hit with drivers and teams. This year, five-time World Rally ... Keep reading",
-      "link": "https://www.autosport.com/erc/news/wales-secures-new-multi-year-deal-to-host-european-rally-championship-/10879396/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qX5gE46/s6/hayden-paddon-john-kennard-hyu.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-11-30T11:26:47.000Z"
-    },
-    {
-      "id": "c0b31d71e338af",
-      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same pain that is understood to have bothered him since Friday. So it is a waiting game for Stroll with such a quick ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-30T10:36:11.000Z"
-    },
-    {
-      "id": "71c932057f7b5b",
-      "title": "FIA confirms seven-round calendar for 75th European Rally Championship season",
-      "summary": "Sport news The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today confirmed the calendar for the landmark 75th season of the FIA European Rally Championship (ERC), featuring seven rounds across Europe from April to October 2027. The 2027 calendar will see the championship visit Spain, Sweden, Poland, Czech Repub",
-      "link": "https://www.fia.com/news/fia-confirms-seven-round-calendar-75th-european-rally-championship-season",
-      "image": "",
-      "source": "FIA",
-      "category": "Rally",
-      "publishedAt": "2026-11-30T10:11:00.000Z"
-    },
-    {
-      "id": "3485b4493d2415",
-      "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-      "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/",
-      "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-29T22:12:58.000Z"
-    },
-    {
-      "id": "dda96b68529e8f",
-      "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-      "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-29T20:49:15.000Z"
-    },
-    {
-      "id": "5917fb70bd8683",
-      "title": "F1 – Antonelli wins in Qatar as damage hampers Russell",
-      "summary": "Sport news Kimi Antonelli claimed his 10th victory of the 2026 season in the Qatar Grand Prix, leading home Mercedes team-mate George Russell as Oscar Piastri completed the podium for McLaren. Antonelli overtook Russell during the second round of pit stops, capitalising on damage to the Briton’s car to build a commanding advantage and at the end of the 57 laps he crossed the line more than 31 seconds clear. The resul",
-      "link": "https://www.fia.com/news/f1-antonelli-wins-qatar-damage-hampers-russell",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-29T19:12:00.000Z"
-    },
-    {
-      "id": "82f593bd8259b3",
-      "title": "F1 - 2026 Qatar Grand Prix Post-Race Press Conference Transcript",
-      "summary": "Sport news DRIVERS 1 – Kimi ANTONELLI (Mercedes) 2 – George RUSSELL (Mercedes) 3 – Oscar Piastri (McLaren) TRACK INTERVIEWS (Conducted by Martin Brundle) Q: Oscar, second podium in a row. If you're not in a Mercedes tonight, third was the best you were going to be able to do, and that's exactly what you did. Oscar PIASTRI: Yeah, definitely. That was definitely the best we could have done. The last stint was pretty st",
-      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-race-press-conference-transcript",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-29T18:31:00.000Z"
-    },
-    {
-      "id": "2f848a5ba63d88",
-      "title": "Retiring Marquez could return for Valencia MotoGP test on Tuesday",
-      "summary": "Marc Marquez could take part in Tuesday's 850cc test at Valencia with Ducati despite announcing his retirement from MotoGP. Although a final decision has yet to be made, the 10-time world champion could make another outing with Ducati in the first official pre-season test for Tuesday, where all five manufacturers will be running their new 850cc prototypes on Pirelli tyres. Marquez's ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/retiring-marc-marquez-could-return-for-valencia-motogp-test-on-tuesday/10879141/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6lmAe3m0/s6/marc-marquez-ducati-team-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-29T17:53:37.000Z"
-    },
-    {
-      "id": "8569405cfaf3ee",
-      "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
-      "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russell during the final round of pitstops as Russell suffered early car damage, with McLaren's Oscar Piastri taking the final step on the podium. Polesitter ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-29T17:44:44.000Z"
-    },
-    {
-      "id": "7c9e0c5f51d075",
-      "title": "MotoGP Valencia GP: Fernandez wins finale with Marquez second on farewell",
-      "summary": "Raul Fernandez capped off the 2026 MotoGP season with victory in the Valencia Grand Prix, while Marc Marquez brought his illustrious career to an end with an emotional ride to second. Despite largely racing in the shadow of factory Aprilia counterpart Marco Bezzecchi so far this weekend, Trackhouse rider Fernandez appeared as the class of the field at Circuit Ricardo Tormo on Sunday. The ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-valencia-gp-fernandez-wins-finale-with-marquez-second-on-farewell/10879044/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-29T13:57:39.000Z"
-    },
-    {
-      "id": "6e5db1de32eee8",
-      "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-      "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when comparing his tally with those of Ferrari and McLaren. Ahead of the Qatar Grand Prix, Verstappen had already said that things ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-29T12:35:32.000Z"
-    },
-    {
-      "id": "c2ef9bf836cf69",
-      "title": "Gonzalez beats Guevara to 2026 Moto2 title in tense Valencia finale",
-      "summary": "Manuel Gonzalez was crowned the 2026 Moto2 champion in a nail-biting finale at the Valencia Grand Prix, beating Izan Guevara to the title by just 2.5 points. Gonzalez recovered from a poor qualifying having lined up in 10th to finish fifth at the Circuit Ricardo Tormo, which was just enough to clinch the championship after Guevara failed to pass Collin Veijer for third on the final lap. The ... Keep reading",
-      "link": "https://www.autosport.com/moto2/news/manu-gonzalez-beats-izan-guevara-to-2026-moto2-title-in-tense-valencia-finale/10879002/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O79G7W6/s6/manuel-gonzalez-liqui-moly-dyn.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-29T12:20:30.000Z"
-    },
-    {
-      "id": "76313d4c4c1e8b",
-      "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-      "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during Sunday’s race at Lusail International Circuit, which is two more per stint than 2025’s limit for the 57-lap contest. It is due to tyre wear ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-11-29T11:29:29.000Z"
-    },
-    {
-      "id": "3934cfebcc0a9c",
-      "title": "FIA World Cup winner Q&A: Kean Nakamura-Berta",
-      "summary": "Sport news Starting sixth on the grid, what were you realistically anticipating based on how difficult progress was in the Qualification Race? “We thought, to be honest, we needed a bit of a Macau miracle to happen today to have a fighting chance, even for a podium. I never thought a win was really possible going into the night yesterday. I got a good start and somehow ended up P2 at Lisboa and from then on, we manag",
-      "link": "https://www.fia.com/news/fia-world-cup-winner-qa-kean-nakamura-berta",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-29T10:46:00.000Z"
     }
   ]
 }
