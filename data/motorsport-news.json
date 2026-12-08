@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T08:06:23.766Z",
+  "lastUpdated": "2026-12-08T01:58:21.848Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,46 @@
     }
   ],
   "items": [
+    {
+      "id": "8e1e84589234b9",
+      "title": "Rossi takes dig at Agostini and Marquez over 10th title celebration",
+      "summary": "Valentino Rossi has taken swipe at the way Marc Marquez celebrated his 10th world title with Giacomo Agostini, as the rift between the two MotoGP stars refuses to die down. During Marquez's championship celebrations in Portimao last month, a staged sequence saw the Ducati rider climb a staircase accompanied by the shadow of a goat, symbolising his status as MotoGP's 'GOAT' (Greatest of All ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/rossi-takes-dig-at-agostini-and-marquez-over-10th-title-celebration/10881319/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9Erq5Y/s6/giacomo-agostini-marc-marquez--2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-07T15:28:25.000Z"
+    },
+    {
+      "id": "37543b7a4bb8d9",
+      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
+      "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in eighth place in the world constructors' standings with 29 points, with its factory power unit a clear weakness compared to its rivals. It was deemed over 4% down on benchmark ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-07T15:00:47.000Z"
+    },
+    {
+      "id": "4262ae939bf079",
+      "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+      "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer. In that capacity, he oversaw the progress of Lawrence Stroll’s team in 2023 – including eight podium finishes for Fernando ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-07T11:31:18.000Z"
+    },
+    {
+      "id": "4ddc97e477dc75",
+      "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
+      "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-07T09:26:12.000Z"
+    },
     {
       "id": "a725fe6c0cc487",
       "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
@@ -882,46 +922,6 @@
       "source": "FIA",
       "category": "Formula 1",
       "publishedAt": "2026-11-29T10:46:00.000Z"
-    },
-    {
-      "id": "a5f8a12170c9c2",
-      "title": "Supercars Adelaide: Feeney seals title with victory in finale",
-      "summary": "Broc Feeney has sealed the 2026 Supercars title with an emphatic victory on the streets of Adelaide in the season finale. On the final race on the current configuration before circuit changes are made for MotoGP next year, Feeney made it two poles in two days and then added the Sunday win to his Saturday victory, to close out a title 12 months in the making after the disappointment of losing ... Keep reading",
-      "link": "https://www.autosport.com/supercars/news/supercars-adelaide-broc-feeney-seals-title-with-victory-in-finale/10878898/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GdK9qKY/s6/broc-feeney-triple-eight-race--2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-29T07:39:22.000Z"
-    },
-    {
-      "id": "cf60f4d9a030c6",
-      "title": "Verstappen points out why Mercedes has dominated in Qatar",
-      "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-28T21:16:14.000Z"
-    },
-    {
-      "id": "2d908ad51982e0",
-      "title": "F1 – Russell claims pole in Qatar as Mercedes lock out front row",
-      "summary": "Sport news George Russell claimed pole position for the Qatar Grand Prix as Mercedes secured a front-row lockout, the Briton edging team-mate Kimi Antonelli by 0.128s in a closely contested Qualifying session at Lusail International Circuit. Russell set a benchmark time of 1:21.695 on his first run in Q3 and, despite failing to improve on his final attempt, held on to take pole. Antonelli finished second on 1:21.823,",
-      "link": "https://www.fia.com/news/f1-russell-claims-pole-qatar-mercedes-lock-out-front-row",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-11-28T20:08:00.000Z"
-    },
-    {
-      "id": "ac2b2f68801106",
-      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
-      "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third. Despite it being a strong performance from Mercedes ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-28T19:59:06.000Z"
     }
   ]
 }
