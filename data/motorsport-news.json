@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:22:34.223Z",
+  "lastUpdated": "2026-12-09T11:18:41.671Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,66 @@
     }
   ],
   "items": [
+    {
+      "id": "092aceb4bd60bd",
+      "title": "Formula E launches new initiative to help female karters",
+      "summary": "Formula E has launched a new initiative called the Women’s Driver Programme (WDP) that aims to boost the chances of female racers reaching the grid. The programme directly targets the structural and financial barriers which prevent many karters from progressing to the top level and will come into effect for the upcoming 2027 season. It coincides with the debut of the Gen4 car and aims to ... Keep reading",
+      "link": "https://www.autosport.com/formula-e/news/formula-e-launches-new-initiative-to-help-female-karters/10881739/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QG7vdY/s6/track-action.jpg",
+      "source": "Autosport",
+      "category": "Formula E",
+      "publishedAt": "2026-12-09T11:03:18.000Z"
+    },
+    {
+      "id": "1d6ceb3fb3b725",
+      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+      "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest. It started with Leclerc ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-09T10:06:58.000Z"
+    },
+    {
+      "id": "d2b71264825135",
+      "title": "Herta to drive fourth Team Penske entry in Indianapolis 500",
+      "summary": "Colton Herta will drive a fourth Team Penske entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organisations. The move reshapes the 26-year-old's post-full-time IndyCar path. After stepping away from full-time IndyCar competition following the 2025 season to race in Formula 2 alongside Cadillac, Herta secured his Formula 1 ... Keep reading",
+      "link": "https://www.autosport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881703/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-09T09:26:19.000Z"
+    },
+    {
+      "id": "dfa3511f05af3b",
+      "title": "Agostini responds to Rossi and his \"vulgar remarks\" about Marquez",
+      "summary": "Motorcycle racing legend Giacomo Agostini has expressed his disappointment at Valentino Rossi’s reaction to his proposal for a peace dinner with Marc Marquez, insisting he had only tried to bring the two rivals together. More than a decade after the events of Sepang 2015, the relationship between Rossi and Marquez remains strained, with any attempt to revisit the subject seemingly providing ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/agostini-responds-to-rossi-and-his-vulgar-statements-about-marquez/10881688/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y3NmGn6/s6/giacomo-agostini.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-09T08:28:22.000Z"
+    },
+    {
+      "id": "07a0628e6e2a38",
+      "title": "Rallycross star Kristoffersson to make top-class Dakar debut with Toyota",
+      "summary": "Eight-time World Rallycross champion Johan Kristoffersson will fight for outright honours in the Dakar Rally for the first time in 2027, driving a Toyota Hilux for SVR on a customer basis. Having made his Dakar debut this year at the wheel of a Polaris RZR in the T4 SSV category, finishing eighth in the class, Kristoffersson will step up to the big league next year as he graduates to the ... Keep reading",
+      "link": "https://www.autosport.com/dakar/news/rallycross-star-kristoffersson-to-make-top-class-dakar-debut-with-toyota/10881596/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lLBDX2/s6/420-loeb-fraymedia-motorsport--2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-09T08:00:02.000Z"
+    },
+    {
+      "id": "b7ada34a090de5",
+      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+      "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship. The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request. A statement read: \"McLaren Racing ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-08T20:18:25.000Z"
+    },
     {
       "id": "fb0942466dad66",
       "title": "Aprilia tests different aero solutions on 2027 MotoGP bike",
@@ -862,66 +922,6 @@
       "source": "Autosport",
       "category": "Rally",
       "publishedAt": "2026-12-01T10:22:53.000Z"
-    },
-    {
-      "id": "fe0fa3b5243dee",
-      "title": "What would you like to ask Juan Pablo Montoya?",
-      "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-a-half years in F1, during which he claimed 13 pole positions, seven grand prix victories, and made a mark as an uncompromising driver on track and ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-01T10:07:47.000Z"
-    },
-    {
-      "id": "125a3e15126c15",
-      "title": "Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’",
-      "summary": "Jorge Martin admitted he feels emotional about his departure from Aprilia, despite falling out with the team last year, saying he will miss the people he once “wanted to kill”. Martin is leaving Aprilia after just two seasons to start a new chapter with Yamaha, having joined the Noale factory in 2025 as the reigning MotoGP champion. Their relationship soured over the early part of last ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/jorge-martin-on-aprilia-exit-i-will-miss-the-people-i-wanted-to-kill-last-year/10879503/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0LdeX1a0/s6/jorge-martin-aprilia-racing-te.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-30T17:07:54.000Z"
-    },
-    {
-      "id": "8491dfbcd78695",
-      "title": "FIA to launch inaugural FIA Esports Cross Car Cup, with Finals set for Maastricht in January 2027",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced the launch of the inaugural FIA Esports Cross Car Cup, a new global Esports competition designed to bring the excitement and accessibility of grassroots motor sport to sim racing. The FIA Esports Cross Car Cup aims to capture the magic of ",
-      "link": "https://www.fia.com/news/fia-launch-inaugural-fia-esports-cross-car-cup-finals-set-maastricht-january-2027",
-      "image": "",
-      "source": "FIA",
-      "category": "Rally",
-      "publishedAt": "2026-11-30T15:30:00.000Z"
-    },
-    {
-      "id": "a9bd329169c193",
-      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-      "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others stakeholders were sceptical of the prospective team's ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/",
-      "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-11-30T14:56:30.000Z"
-    },
-    {
-      "id": "6f9309e704ccca",
-      "title": "Marquez and Bagnaia to take part in Valencia MotoGP test",
-      "summary": "Despite his retirement announcement on Friday, Marc Marquez will take part in Tuesday’s MotoGP test in Valencia riding Ducati’s new 850cc machine alongside new signing Pedro Acosta. Meanwhile, Francesco Bagnaia will make his debut with Aprilia, despite initially being declared unfit. The Valencia test, commonly considered as the first day of the 2027 campaign, will feature the public ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/marquez-and-bagnaia-set-to-take-part-in-valencia-motogp-test/10879453/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Gg2/s6/camiones-ducati-37-y-93-3.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-30T13:49:51.000Z"
-    },
-    {
-      "id": "1898164f285f45",
-      "title": "The seismic repercussions of Marquez’s MotoGP retirement",
-      "summary": "Four days after Marc Marquez caught the entire world off guard with the sudden announcement of his retirement, the MotoGP paddock is gradually emerging from its state of shock. So too are the fans, the journalists, the championship’s management and the Ducati executives, whose plans have been thrown into disarray by the reigning champion’s decision to walk away from the additional two years ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/the-seismic-repercussions-of-marquezs-motogp-retirement/10879430/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxGx2/s6/marc-marquez-ducati-team-3.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-11-30T13:00:12.000Z"
     }
   ]
 }
