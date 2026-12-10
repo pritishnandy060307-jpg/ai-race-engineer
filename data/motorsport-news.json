@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:59:26.172Z",
+  "lastUpdated": "2026-12-10T22:40:00.041Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,66 @@
     }
   ],
   "items": [
+    {
+      "id": "6cfc218529a7fc",
+      "title": "Aston Martin confirms Wheatley as new F1 team principal",
+      "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-10T16:31:49.000Z"
+    },
+    {
+      "id": "f09435eeca2272",
+      "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
+      "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season. But it will then be very much \"three and done\", as Perez revealed in a round-table interview with select ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-10T13:00:02.000Z"
+    },
+    {
+      "id": "95987013e547cd",
+      "title": "WRC introduces superlicence amid wider 2027 changes",
+      "summary": "The FIA has introduced a superlicence requirement for drivers competing in the Rally1 class of the World Rally Championship, while ratifying proposed changes to the class structure for 2027. Confirmation of the new super licence, agreed at the World Motor Sport Council, sees the WRC become only the second FIA world championship after Formula 1 to adopt such a licensing system. Drivers and ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/wrc-introduces-superlicence-for-2027/10881995/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arEXDX2/s6/sebastien-ogier-vincent-landai-2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-10T12:23:23.000Z"
+    },
+    {
+      "id": "e954bbc2a93985",
+      "title": "FIA WMSC approves F1's return to V8s in 2030",
+      "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month. While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-10T12:09:56.000Z"
+    },
+    {
+      "id": "91f1c1db60d16e",
+      "title": "Grosjean on IndyCar exit: \"Time to leave the seat to someone else\"",
+      "summary": "Romain Grosjean has called time on his IndyCar career, leaving his racing plans for 2027 unsettled as opportunities across open-wheel and endurance categories remain tight. The 40-year-old – who previously made 179 Formula 1 starts with 10 podiums – said he reached the decision after competing for Dale Coyne Racing in 2026, a season in which he led laps at the Indianapolis 500, ran near the ... Keep reading",
+      "link": "https://www.autosport.com/indycar/news/grosjean-reflects-on-indycar-exit/10881941/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NQj5E0/s6/romain-grosjean-dale-coyne-rac-2.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-10T10:00:59.000Z"
+    },
+    {
+      "id": "28f5cec35d06fa",
+      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+      "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026. This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars. But the process for 2027 has been ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-10T09:13:34.000Z"
+    },
     {
       "id": "8825531a1f1a2a",
       "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
@@ -862,66 +922,6 @@
       "source": "Autosport",
       "category": "Endurance",
       "publishedAt": "2026-12-02T13:02:01.000Z"
-    },
-    {
-      "id": "ab98de78378b92",
-      "title": "Dakar Rally legend Al-Attiyah joins Ford in expanded 2027 line-up",
-      "summary": "Reigning Dakar Rally champion Nasser Al-Attiyah has signed a high-profile deal with Ford for 2027 following Dacia’s exit from the World Rally-Raid Championship. Al-Attiyah had been searching for a new seat ever since Renault Group brand Dacia announced that it would pull the plug on its factory rally-raid programme after this year’s Dakar Rally in January. While his 2026 ... Keep reading",
-      "link": "https://www.autosport.com/dakar/news/dakar-legend-al-attiyah-joins-ford/10879848/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6x7La1RY/s6/2027-fordracing-nasseralattiya.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-02T12:04:07.000Z"
-    },
-    {
-      "id": "81816e37d7a135",
-      "title": "F1 - 2026 Abu Dhabi GP Schedule of Press Conferences",
-      "summary": "Sport news DATE TIME DRIVER / TEAM MEMBER Thursday, 03 December 1430hrs 1500hrs Lewis Hamilton (Ferrari) Lando Norris (McLaren) Arvid Lindblad (Racing Bulls) Kimi Antonelli (Mercedes) Max Verstappen (Red Bull) Alex Albon (Williams) Friday, 04 December 1530hrs Pedro De La Rosa (Aston Martin) Fred Vasseur (Ferrari) Toto Wolff (Mercedes) Saturday, 05 December Post-Qualifying Top three fastest drivers Sunday, 06 December",
-      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-gp-schedule-press-conferences",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-02T11:30:00.000Z"
-    },
-    {
-      "id": "6c155fa5f7b556",
-      "title": "Milestone moment as Formula Regional Asian Championship Certified by FIA returns for 2027",
-      "summary": "Sport news The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, in partnership with FIA Member Club, Automobile General Association Macao-China (AAMC), is delighted to announce the return of the Formula Regional Asian Championship Certified by FIA for the 2027 season onwards. The announcement heralds a significant miles",
-      "link": "https://www.fia.com/news/milestone-moment-formula-regional-asian-championship-certified-fia-returns-2027",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-02T09:56:00.000Z"
-    },
-    {
-      "id": "7c3932ab412308",
-      "title": "The performance drop from MotoGP's 1000cc bikes to 850cc as shown in Valencia test",
-      "summary": "That MotoGP’s new breed of 850cc bikes will be slower than their predecessors had been known for years. Slashing speed and making racing safer had been one of the key goals for MotoGP when it began devising the 2027 technical regulations. However, with all previous tests having taken place behind closed doors, there was limited information about how 850cc bikes would perform on track. There ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/performance-drop-from-motogp-1000cc-bikes-to-850cc/10879811/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0R7B3gg2/s6/marco-bezzecchi-aprilia-racing-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-02T09:40:25.000Z"
-    },
-    {
-      "id": "54a095acb6b73a",
-      "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
-      "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail. That was ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-01T17:00:38.000Z"
-    },
-    {
-      "id": "b542c29e6afc7b",
-      "title": "MotoGP Valencia test: Quartararo fastest on Honda debut as 850cc era begins",
-      "summary": "Fabio Quartararo started his new chapter at Honda by topping the first pre-season test of 2027 at Valencia, as retiring MotoGP champion Marc Marquez finished fifth for Ducati. MotoGP’s new-generation, Pirelli-shod 850cc bikes made their public debut at Circuit Ricardo Tormo on Tuesday, just two days after the 2026 season ended at the same venue. While Ducati led the timesheets for the ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-valencia-test-quartararo-fastest-on-honda-debut/10879728/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6n7beyM0/s6/fabio-quartararo-honda-hrc-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-01T16:32:56.000Z"
     }
   ]
 }
