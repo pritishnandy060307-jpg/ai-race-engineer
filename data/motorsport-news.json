@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T22:40:00.041Z",
+  "lastUpdated": "2026-12-11T15:04:02.233Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,76 @@
     }
   ],
   "items": [
+    {
+      "id": "ca71f531a7f5ac",
+      "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
+      "summary": "Ex-Formula 1 driver Jack Doohan says his second time testing a Super Formula car allowed him to rebuild the confidence he lost in a bruising first experience last year. Doohan took over Kenta Yamashita’s #36 TOM’S car for the rookies-only third and final day of the post-season Suzuka test on Friday, setting the sixth-fastest time in the afternoon session. The former Alpine racer and ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YK15kvk0/s6/jack-doohan-vantelin-team-tom-.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-11T13:01:41.000Z"
+    },
+    {
+      "id": "ccffdf171f1bcd",
+      "title": "FIA INNOVATION CHALLENGE GLOBAL WINNERS ANNOUNCED IN SHANGHAI",
+      "summary": "Mobility news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has announced the four Global winners of the 2026 FIA Innovation Challenge, celebrating the projects that have accelerated innovative mobility solutions for road users and businesses worldwide. Named as Global winners in their respective Regions during t",
+      "link": "https://www.fia.com/news/fia-innovation-challenge-global-winners-announced-shanghai",
+      "image": "",
+      "source": "FIA",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-11T12:33:00.000Z"
+    },
+    {
+      "id": "2e54958874ff6a",
+      "title": "New WRC team hires ERC champion as manager",
+      "summary": "New World Rally Championship constructor Project Rally One has added further experience to its squad by hiring former driver Simon Jean-Joseph as its new team manager. The acquisition of the two-time European rally champion and former WRC driver has been described as a “key milestone” in its development ahead of a maiden WRC season next year. The Belgian squad is one of two new tuner ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/new-wrc-team-hires-erc-champion-as-manager/10882189/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arE4xP2/s6/simon-jean-joseph.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-11T10:58:21.000Z"
+    },
+    {
+      "id": "70e87fd162a9af",
+      "title": "MotoGP confirms new race start times for 2027 to avoid F1 clashes",
+      "summary": "MotoGP confirmed on Friday the new race start times for next season, in a move designed to avoid clashes with Formula 1 and ease the intensity of a grand prix weekend. The change will be implemented alongside the revised weekend format, which will feature a standalone qualifying session for the sprint and the removal of the warm-up session ahead of Sunday's grand prix. With the revised ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/motogp-confirms-new-race-start-times-for-2027-to-avoid-f1-clashes/10882164/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YpbA35Z0/s6/race-start-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-11T10:02:12.000Z"
+    },
+    {
+      "id": "67ffd206ae0aee",
+      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+      "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regulations, which confirm a return to V8 engines one year ahead of schedule. F1 will implement 2.1 litre turbocharged ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-11T09:31:08.000Z"
+    },
+    {
+      "id": "f302934349460b",
+      "title": "Fukuzumi tops Suzuka test as rookies sample Super Formula machinery",
+      "summary": "Nirei Fukuzumi concluded post-season Super Formula testing at Suzuka with the fastest time overall as Honda junior Taito Kato set the best time of the rookie drivers present. Rookie Racing Toyota driver Fukuzumi posted the best time of 1m36.899s on the opening day of the three-day test on Wednesday during the only qualifying simulation group that took place in dry conditions and without the ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/fukuzumi-tops-suzuka-test-as-rookies-sample-super-formula-machinery/10882127/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YpbA4AX0/s6/nirei-fukuzumi-ntt-docomo-busi.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-11T07:12:58.000Z"
+    },
+    {
+      "id": "9f9dc743d93e77",
+      "title": "2026 FIA PRESIDENT’S AWARDS WINNERS CELEBRATED IN SHANGHAI",
+      "summary": "Members news The Fédération Internationale de l'Automobile (FIA), the global governing body for motorsport and the federation for mobility organisations worldwide has announced the winners of the 2026 FIA President’s Awards during the FIA General Assemblies week in Shanghai, People’s Republic of China. Launched by President of the FIA H.E. Mohammed Ben Sulayem in 2022, the FIA President’s Awards recognise and celebra",
+      "link": "https://www.fia.com/news/2026-fia-presidents-awards-winners-celebrated-shanghai",
+      "image": "",
+      "source": "FIA",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-11T02:23:00.000Z"
+    },
     {
       "id": "6cfc218529a7fc",
       "title": "Aston Martin confirms Wheatley as new F1 team principal",
@@ -852,76 +922,6 @@
       "source": "Autosport",
       "category": "Engineering",
       "publishedAt": "2026-12-03T10:06:58.000Z"
-    },
-    {
-      "id": "07640d2006e105",
-      "title": "The features that made Honda’s 2027 MotoGP bike so complex",
-      "summary": "Honda is breaking with its recent past. The Japanese manufacturer has made a clear break from the disappointing end of the 1000cc era, dropping factory riders Luca Marini and Joan Mir while signing Fabio Quartararo to the factory team and David Alonso to LCR to strengthen its line-up. It has also appointed experienced manager Davide Brivio in a strategic role as it looks to return to winning ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/the-features-that-made-hondas-2027-motogp-bike-so-complex/10880014/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2y7Qa9p6/s6/david-alonso-team-lcr-honda.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-03T09:05:55.000Z"
-    },
-    {
-      "id": "65e3177f9c6a19",
-      "title": "Fourmaux set for WRC co-driver change in 2027",
-      "summary": "World Rally Championship star Adrien Fourmaux will work alongside a different co-driver in 2027 after confirming plans to end his partnership with Alexandre Coria. In a statement released on social media, Fourmaux announced that after five seasons working with his fellow Frenchman, the pair will separate moving into next season. The duo first teamed up at Rally Finland in 2021 in what was ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/fourmaux-set-for-wrc-co-driver-change-in-2027/10880004/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQXzbY/s6/adrien-fourmaux-alexandre-cori-2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-03T08:15:22.000Z"
-    },
-    {
-      "id": "da927f767f9b5a",
-      "title": "Top five roles on Motorsport Jobs this week",
-      "summary": "1. Cadillac F1 Team - Team Kit Manager - Silverstone The Cadillac F1 Team is recruiting a Team Kit Manager. You will coordinate samples, team approvals, sponsor-logo changes, special-livery requirements and productions deadlines, build and maintain the roster, sizing database, allocation standards and quantity forecast and more. Candidates will have previous experience in apparel ... Keep reading",
-      "link": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10880020/10880020/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-02T18:05:00.000Z"
-    },
-    {
-      "id": "d145768dee26aa",
-      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
-      "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September. Red Bull has won four ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-02T17:00:03.000Z"
-    },
-    {
-      "id": "cfc44085d872b5",
-      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
-      "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix. Verstappen indicated that he was exploring the possibility of adding the ... Keep reading",
-      "link": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-02T15:05:09.000Z"
-    },
-    {
-      "id": "de24f6eeb003a0",
-      "title": "F1 - 2026 Abu Dhabi Grand Prix Preview",
-      "summary": "Sport news FIA Formula One World Championship Formula 1 SEASON 2026 Sport Circuit 1SportFIA Formula One World ChampionshipCircuitSEASON 2026Formula 100 Wednesday, December 2, 2026 - 2:30pm Wednesday, December 2, 2026 - 2:30pm",
-      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-02T13:30:00.000Z"
-    },
-    {
-      "id": "5bb91b1c64fd0d",
-      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
-      "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3. The 2026 F1 champion also has some sportscar experience ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-02T13:02:01.000Z"
     }
   ]
 }
