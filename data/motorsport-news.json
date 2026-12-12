@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T15:04:02.233Z",
+  "lastUpdated": "2026-12-12T09:33:04.418Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,46 @@
     }
   ],
   "items": [
+    {
+      "id": "eefafac1d6b362",
+      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+      "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted footage from Norris's 360-degree onboard camera as new evidence, but the stewards ruled that, while new and relevant, it was neither significant nor unavailable at the time of ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-12T09:03:53.000Z"
+    },
+    {
+      "id": "b5b26e67f315a6",
+      "title": "FIA GENERAL ASSEMBLIES: DECEMBER 2026",
+      "summary": "FIA news The Fédération Internationale de l’Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, held its General Assemblies in Shanghai, People’s Republic of China today. H.E. Mohammed Ben Sulayem, President of the FIA, said: “This year has marked a period of transformation for the FIA. We delivered historic sporting agreements, increased accessibility ",
+      "link": "https://www.fia.com/news/fia-general-assemblies-december-2026",
+      "image": "",
+      "source": "FIA",
+      "category": "Endurance",
+      "publishedAt": "2026-12-12T04:23:00.000Z"
+    },
+    {
+      "id": "86a45b5f85635d",
+      "title": "FIA to Slash Karting Costs by Over 50% with Launch of New Affordable Kart",
+      "summary": "Sport news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, today launches Global Kart, a new racing kart designed to lower the financial barrier to competition for young drivers. Launched by Mohammed Ben Sulayem, President of the FIA, during the FIA General Assemblies Week currently underway in Shanghai, the comple",
+      "link": "https://www.fia.com/news/fia-slash-karting-costs-over-50-launch-new-affordable-kart",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-12T00:52:00.000Z"
+    },
+    {
+      "id": "f94b027917dd77",
+      "title": "Applications Open for the Fifth Edition of the FIA Engineering Scholarship",
+      "summary": "FIA news The FIA Motorsport Engineering Scholarship brochure is available here . The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced that applications have opened for the fifth edition of the FIA Engineering Scholarship, offering one student a fully funded MSc in Advanced Motorsport Engineering or A",
+      "link": "https://www.fia.com/news/applications-open-fifth-edition-fia-engineering-scholarship",
+      "image": "",
+      "source": "FIA",
+      "category": "Engineering",
+      "publishedAt": "2026-12-11T15:01:00.000Z"
+    },
     {
       "id": "ca71f531a7f5ac",
       "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
@@ -52,6 +92,16 @@
       "source": "Autosport",
       "category": "Rally",
       "publishedAt": "2026-12-11T10:58:21.000Z"
+    },
+    {
+      "id": "2d17eb79ae71ce",
+      "title": "ORECA replaces Mecachrome as F2 and F3 engine supplier",
+      "summary": "Formula 1's official feeder series - Formula 2 and Formula 3 - will part ways with engine builder Mecachrome, moving to fellow French engineering firm ORECA instead. Mecachrome engines have powered both championships since the GP2 and GP3 days, with the firm's F2 power plants often coming under criticism for reliability issues and performance inconsistencies in what is supposed to be a spec ... Keep reading",
+      "link": "https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YpbAjZN0/s6/ritomo-miyata-hitech-tgr.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
     },
     {
       "id": "70e87fd162a9af",
@@ -872,56 +922,6 @@
       "source": "Autosport",
       "category": "Rally",
       "publishedAt": "2026-12-03T13:23:04.000Z"
-    },
-    {
-      "id": "a98d169363b054",
-      "title": "Herta will not be Cadillac reserve driver in F1 2027",
-      "summary": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1. Although he has earned the superlicence, helped by ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-03T13:03:37.000Z"
-    },
-    {
-      "id": "631485e434c08b",
-      "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
-      "summary": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio. Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-03T12:31:49.000Z"
-    },
-    {
-      "id": "3ee1e19d327a99",
-      "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
-      "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The Ferrari duo have made headlines since the August summer break for their repeated on-track clashes amid a lack of team orders, as both drivers are given equal treatment. Zandvoort, Monza, Mexico and Las Vegas are all ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-03T12:16:06.000Z"
-    },
-    {
-      "id": "3b8cf692141ad7",
-      "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
-      "summary": "Cadillac Formula 1 team boss Marcin Budkowski says Mercedes chief Toto Wolff's criticism of his squad's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be considering a sale of at least part of its stake in the squad, amid a legal probe in the US into owner Mark Walter's business dealings. Cadillac only joined F1 as an 11th team this year ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-03T11:58:40.000Z"
-    },
-    {
-      "id": "a11b6104efdfca",
-      "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
-      "summary": "With both Formula 1 world titles already wrapped up, Mercedes can afford to dedicate part of its Abu Dhabi weekend to preparations for 2027. Kimi Antonelli and George Russell will run different aerodynamic configurations at Yas Marina, as the Brackley squad seeks a clearer understanding of the upgrade package introduced at the Malaysian Grand Prix. Russell will run the same car ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-03T10:06:58.000Z"
     }
   ]
 }
