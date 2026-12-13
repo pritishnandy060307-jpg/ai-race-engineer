@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T04:24:42.090Z",
+  "lastUpdated": "2026-12-13T21:32:11.726Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,56 @@
     }
   ],
   "items": [
+    {
+      "id": "a8b15b6af67432",
+      "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+      "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 run by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi. The deal ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-13T19:33:21.000Z"
+    },
+    {
+      "id": "8071cd8b60b703",
+      "title": "The story behind F1's world championship trophy",
+      "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions. Engraved on its surface are the names of the drivers who have shaped the championship, creating a connection between past, present and ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-13T16:00:03.000Z"
+    },
+    {
+      "id": "d7fa787333672c",
+      "title": "The key details of the Aston Martin Valkyrie evo update for 2027",
+      "summary": "Aston Martin is set to introduce the first major upgrade to its Valkyrie Le Mans Hypercar in 2027, incorporating a host of developments ahead of its third season in both the World Endurance Championship and the IMSA SportsCar Championship. While the V12-powered challenger showed strong potential throughout 2026, it fell short of scoring a podium in either series, managing a best result of ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/the-key-details-of-the-aston-martin-valkyrie-evo-update-for-2027/10882563/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zpq32/s6/aston-martin-valkyrie-silverst.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-13T12:30:03.000Z"
+    },
+    {
+      "id": "65ac7edb7353c7",
+      "title": "Reviewing all MotoGP supersubs in 2026",
+      "summary": "Stand-in riders were in high demand in MotoGP this year, with nine of the 22 full-season entrants sidelined from races due to injury or illness at some point. Four other riders withdrew mid-weekend on at least one occasion, but were not replaced, in a season featuring an unusually high number of absences. The situation became so acute that there were discussions about MotoGP making it mandatory ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/reviewing-all-motogp-supersubs-in-2026/10882558/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YWKw8exY/s6/cal-crutchlow-lcr-honda-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-13T10:00:04.000Z"
+    },
+    {
+      "id": "32cb1f0db8db71",
+      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+      "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers. The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-13T09:15:24.000Z"
+    },
     {
       "id": "b3b75317d6db1e",
       "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
@@ -872,56 +922,6 @@
       "source": "FIA",
       "category": "Engineering",
       "publishedAt": "2026-12-04T15:11:00.000Z"
-    },
-    {
-      "id": "df12571dcea559",
-      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
-      "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way. After an opening session that had been anything but representative – something that also largely applies to the third practice ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-04T14:06:20.000Z"
-    },
-    {
-      "id": "0ddea6c9ca3e0e",
-      "title": "F1 – Verstappen tops opening practice in Abu Dhabi ahead of Ferrari duo",
-      "summary": "Sport news Max Verstappen topped the opening practice session for the 2026 FIA Formula 1 Abu Dhabi Grand Prix, the Red Bull driver finishing ahead of Ferrari’s Charles Leclerc and Lewis Hamilton at Yas Marina Circuit. Verstappen set a best time of 1:26.381 to finish 0.254 seconds clear of Leclerc, with Hamilton a further 0.038 seconds behind. Oscar Piastri was fourth for McLaren, 0.326 seconds off the pace, while Red",
-      "link": "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-04T11:04:00.000Z"
-    },
-    {
-      "id": "29baf132f032ac",
-      "title": "Martin undergoes surgery after 2026 MotoGP season",
-      "summary": "Jorge Martin underwent surgery on Thursday after the conclusion of the 2026 MotoGP season to address lingering injuries to his right shoulder and right hand. The end of the season is traditionally a time when MotoGP riders get surgeries to deal with injuries they have been carrying but have been unable to address during the campaign. Doing so mid-season would mean a lengthy recovery period ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/jorge-martin-undergoes-surgery-after-2026-motogp-season/10880365/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2QedxAO2/s6/jorge-martin-operado.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-04T11:02:53.000Z"
-    },
-    {
-      "id": "ab2611d8f49022",
-      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
-      "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit. The opening practice ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-04T10:38:24.000Z"
-    },
-    {
-      "id": "2ed10a14c192f4",
-      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
-      "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-04T09:40:16.000Z"
     }
   ]
 }
