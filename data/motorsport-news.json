@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:32:11.726Z",
+  "lastUpdated": "2026-12-14T14:00:34.661Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,36 @@
     }
   ],
   "items": [
+    {
+      "id": "137b0d77668230",
+      "title": "Vasseur resigns as Ferrari F1 team principal",
+      "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto Vigna will assume his duties on an interim basis, as it assesses candidates ahead of the 2027 season. Vasseur joined ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-14T09:26:22.000Z"
+    },
+    {
+      "id": "3a2db3d7409337",
+      "title": "MotoGP to introduce exclusive paddock from 2027",
+      "summary": "MotoGP’s promoter has officially informed teams in the junior categories of its decision to separate the premier class paddock from next season, in a transition that will be implemented gradually. The measure is not new to the championship, having already been introduced a decade ago, although it proved short-lived at the time. While the change had been in the pipeline for several months and ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/motogp-to-introduce-exclusive-paddock-from-2027/10882688/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-14T09:00:50.000Z"
+    },
+    {
+      "id": "bc24c1b8ddf130",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-14T08:11:25.000Z"
+    },
     {
       "id": "a8b15b6af67432",
       "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
@@ -892,36 +922,6 @@
       "source": "Autosport",
       "category": "Rally",
       "publishedAt": "2026-12-04T16:22:41.000Z"
-    },
-    {
-      "id": "2220d6c33e2c64",
-      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
-      "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time. Both teams have made a strong start to the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-04T16:16:24.000Z"
-    },
-    {
-      "id": "3f70a845d53443",
-      "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
-      "summary": "Sport news TEAM REPRESENTATIVES - Toto WOLFF (Mercedes), Frédéric VASSEUR (Ferrari), Pedro DE LA ROSA (Aston Martin) Q: Pedro, why don't we start with you? It's fairly unusual for both race drivers to miss the same first practice session. How is it going to impact the rest of their weekend? Pedro DE LA ROSA: Well, I mean, I think that we have the luxury of having two very experienced drivers in Lance and Fernando, an",
-      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-04T16:00:00.000Z"
-    },
-    {
-      "id": "efbc654f2ab7b1",
-      "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
-      "summary": "Sport news Lando Norris topped the timesheets in the second free practice session for the 2026 FIA Formula One Abu Dhabi Grand Prix, the McLaren driver edging out Max Verstappen as the two teams battling for third place in the Constructors’ Championship established themselves at the front of the order. Following an opening session in which Verstappen had set the pace, the drivers returned to the Yas Marina Circuit fo",
-      "link": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-04T15:11:00.000Z"
     }
   ]
 }
