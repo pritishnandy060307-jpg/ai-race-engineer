@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T14:00:34.661Z",
+  "lastUpdated": "2026-12-15T13:55:23.233Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,66 @@
     }
   ],
   "items": [
+    {
+      "id": "56a8897096d57c",
+      "title": "Lancia to end 34-year hiatus from WRC's top class in 2027",
+      "summary": "Lancia will graduate to the World Rally Championship’s top tier next year following confirmation of a plan to field two Rally1 Kit cars in 2027. The famous Italian brand, that has won a record 10 manufacturers' crowns, has opted to upgrade its Ypsilon Rally2 HF Integrale to 2027 Rally1 specification through the development of an FIA Rally1 update kit. As the WRC ushers in new technical ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/lancia-steps-up-to-wrc-top-class-in-2027/10882963/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6l9JQzk0/s6/miki-biasion-tiziano-siviero-l-2.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-15T13:04:45.000Z"
+    },
+    {
+      "id": "16d181e72fe37b",
+      "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
+      "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-15T12:01:34.000Z"
+    },
+    {
+      "id": "9e63d20b7d5f71",
+      "title": "Reynolds makes shock switch to Dick Johnson Racing for Supercars 2027",
+      "summary": "Dick Johnson Racing has stunned the Supercars pitlane by announcing on Tuesday that it has signed David Reynolds for the 2027 season. Less than two weeks after an emotional Reynolds apparently bid farewell to the series in the final race of the season in Adelaide, the 41-year-old has been confirmed to drive the #38 DJR Ford Mustang in all 14 rounds next season. Reynolds will race ... Keep reading",
+      "link": "https://www.autosport.com/supercars/news/reynolds-makes-shock-switch-to-dick-johnson-for-supercars-2027/10882933/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7QzVp6/s6/david-reynolds-dick-johnson-ra.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-15T11:34:07.000Z"
+    },
+    {
+      "id": "8f9c3a77b994ac",
+      "title": "Lorenzo: Rossi 'damaging his reputation' by fixating over MotoGP 2015 title battle",
+      "summary": "Jorge Lorenzo says it is clear beyond doubt that he won the 2015 MotoGP title on merit, criticising Valentino Rossi for 'belittling' his achievements. Last week, an interview with Rossi on a popular Italian podcast went viral after he was asked about Marc Marquez's 10th world title celebrations and the involvement of Giacomo Agostini. Once again, the Italian revisited the events of 2015, when ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/lorenzo-rossi-damaging-his-reputation-by-fixating-over-2015-motogp-title-battle/10882899/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/jarvis-erinnert-sich-an-rossi--3.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-15T09:26:48.000Z"
+    },
+    {
+      "id": "966392fead65e0",
+      "title": "Honda reveals expanded Super Formula roster for 2027",
+      "summary": "Honda has revealed its driver line-ups for the 2027 Super Formula season, confirming that Kakunoshin Ohta will defend his title as well as an expansion to 11 cars. Ohta will continue for a fifth successive season at the Dandelion Racing squad alongside Tadasuke Makino as he aims for back-to-back crowns in Japan's top single-seater championship. The IndyCar hopeful, who is aiming for a ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/honda-reveals-expanded-super-formula-roster-for-2027/10882890/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0R7BBwM2/s6/kakunoshin-ohta-docomo-team-da-2.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-15T08:31:16.000Z"
+    },
+    {
+      "id": "ab44e3347f8cad",
+      "title": "Ducati selects Fernandez to replace retired Marquez",
+      "summary": "Raul Fernandez will join Ducati to replace the retired Marc Marquez after the Italian manufacturer and Trackhouse reached an agreement to release the Spaniard from his MotoGP contract. Fernandez had committed to the American outfit until the end of 2028 in an agreement announced on 5 August, but will now join Ducati on a two-year deal. According to several sources consulted by Autosport, the ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757/",
+      "image": "https://cdn-1.motorsport.com/images/amp/24QeLoNY/s6/marc-marquez-ducati-team-raul-.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-14T15:00:02.000Z"
+    },
     {
       "id": "137b0d77668230",
       "title": "Vasseur resigns as Ferrari F1 team principal",
@@ -862,66 +922,6 @@
       "source": "FIA",
       "category": "Rally",
       "publishedAt": "2026-12-05T12:43:00.000Z"
-    },
-    {
-      "id": "a1a16cf00940ee",
-      "title": "F1 - Norris tops final practice at Yas Marina ahead of Russell and Piastri",
-      "summary": "Sport news Lando Norris topped the timesheets in the final practice session of the 2026 FIA Formula 1 season, as the McLaren driver set the pace ahead of George Russell and team-mate Oscar Piastri at the Abu Dhabi Grand Prix. Norris posted a fastest lap of 1:24.902 at Yas Marina Circuit to finish 0.160s clear of Russell, with Piastri a further 0.042s back in third. Max Verstappen was fourth for Red Bull Racing, 0.253",
-      "link": "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-05T11:59:00.000Z"
-    },
-    {
-      "id": "530527adc51380",
-      "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
-      "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in fourth place. After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on their set-ups before parc ferme conditions ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-05T11:39:23.000Z"
-    },
-    {
-      "id": "e74daedf4e4f9c",
-      "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
-      "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once again no escaping a barrage of questions on the matter during Friday's press conference in Abu Dhabi. Vasseur admitted ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-05T09:11:00.000Z"
-    },
-    {
-      "id": "e98b90f8412a47",
-      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
-      "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound, expanding its range from the C1 to C6. That allows it to better mix and match compounds for individual circuits ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/",
-      "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-05T08:13:28.000Z"
-    },
-    {
-      "id": "dd1305df44bc6b",
-      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
-      "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2. Piastri wanted to pass the extremely slow-moving Aston Martin on ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-04T16:46:36.000Z"
-    },
-    {
-      "id": "b8fccc007f2795",
-      "title": "Hyundai clarifies i20 N Rally2 kit testing speculation",
-      "summary": "Hyundai has clarified its new i20 N Rally2 Evo testing this week didn’t feature World Rally Championship Rally1 update kit components. The Korean marque officially unveiled a heavily-revised, customer-racing-focused Rally2 car this week, which is set to form a continuation of its representation in the WRC following the end of its factory Rally1 programme. The car features a revised ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/hyundai-clarifies-i20-n-rally2-kit-testing-speculation/10880503/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2QedxrP2/s6/hyundai-rally2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-04T16:22:41.000Z"
     }
   ]
 }
