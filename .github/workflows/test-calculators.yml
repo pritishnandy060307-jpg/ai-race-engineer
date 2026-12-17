@@ -4,12 +4,14 @@ on:
   pull_request:
     paths:
       - "js/calculators.js"
+      - "js/thermal-lab.js"
       - "tests/**"
       - ".github/workflows/test-calculators.yml"
   push:
     branches:
       - main
       - improve/engineering-calculators
+      - feature/vehicle-thermal-lab
     paths:
       - "js/calculators.js"
       - "tests/**"
