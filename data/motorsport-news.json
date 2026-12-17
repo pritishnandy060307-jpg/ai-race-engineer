@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T05:50:06.189Z",
+  "lastUpdated": "2026-12-17T13:00:27.938Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,486 @@
     }
   ],
   "items": [
+    {
+      "id": "79eaf1bc91e375",
+      "title": "WRC champion Evans scoops BBC award",
+      "summary": "Newly crowned World Rally champion Elfyn Evans has picked up the BBC Cymru Wales Sports Personality of the Year award for 2026. After finishing runner-up in five of the last six WRC seasons, Evans and co-driver Scott Martin finally lifted rallying’s ultimate prize this year. In doing so, Evans became the first Welsh driver to lift the title and Britain's third champion following in the ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/wrc-champion-evans-scoops-bbc-award/10883474/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0kZX54A6/s6/elfyn-evans-toyota-gazoo-racin.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-17T12:46:15.000Z"
+    },
+    {
+      "id": "8bb3f16b0da769",
+      "title": "Autosport magazine: F1 season review and Top 50 drivers of 2026",
+      "summary": "Our bumper Formula 1 season review and traditional Top 50 Drivers of the Year feature in the latest issue of Autosport magazine, out today (17 December). Much has been written about the 2026 F1 regulations. There’s been a lot of criticism – some justified, some not – and changes are coming, but we also had some great races and a refreshing, popular, new world champion. Kimi ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-magazine-f1-season-review-and-top-50-drivers-of-2026/10883416/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2Qedkka2/s6/autosport-magazine-jan27-lands.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-17T09:53:11.000Z"
+    },
+    {
+      "id": "bf4f0614538d37",
+      "title": "How we decide Autosport’s Top 50 drivers of the year",
+      "summary": "At the end of each campaign, Autosport sticks its neck out and attempts to rank the top 50 drivers of the year. It’s a challenging task that creates controversy and debate, sometimes sparking far more fury than a fun project ever should. PLUS: Who is the greatest of all time? The first thing to remember is that it is not who we think the 50 best drivers are on the planet. It’s the 50 we ... Keep reading",
+      "link": "https://www.autosport.com/general/news/how-we-decide-autosports-top-50-drivers-of-the-year/10558698/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YvKB44n6/s6/top-50-2026-dotcom-pack-3.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T09:05:31.000Z"
+    },
+    {
+      "id": "eff9f28adbf5dd",
+      "title": "Autosport Top 50 of 2026: #50 Thomas Preining",
+      "summary": "The Austrian reinforced his status as one of the world’s top GT3 drivers with success in both short and long formats. He proved he knows how to win titles with a second DTM crown driving for Manthey that owed much to six podiums in a row. The record run (for GT3-era DTM) thrust him into the points lead ahead of the championship finale. Over in the endurance world, the Porsche factory driver ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-50-thomas-preining/10882828/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NoVyK0/s6/top-50-2026-dotcom50-test.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:30:49.000Z"
+    },
+    {
+      "id": "20c31eff27cb67",
+      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+      "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliability and slow starts to races. Once Audi began to dial out those issues, he finally began to claim his just rewards for his usual brand of canny ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-17T08:30:27.000Z"
+    },
+    {
+      "id": "06077b80fa7ae9",
+      "title": "Autosport Top 50 of 2026: #48 Maro Engel",
+      "summary": "This is only Engel’s second Top 50 appearance, strange for one of the standout GT3 performers for the past dozen years. The results of what was one of his best seasons suggest the German is getting better with age. The Mercedes driver triumphed at the Bathurst 12 Hour for the first time and the Nurburgring 24 for a second, and took the GT World Challenge Endurance Cup and overall titles, as ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-48-maro-engel/10882837/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEo4jDY/s6/top-50-2026-dotcom48.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:30:12.000Z"
+    },
+    {
+      "id": "85bdbfd6c394cd",
+      "title": "Autosport Top 50 of 2026: #47 Sebastien Ogier",
+      "summary": "The nine-time world champion had one eye on a historic 10th title but the WRC part-timer was unable to replicate his stunning 2025 campaign and repeat his crown. The Toyota star was still able to show his very best on several occasions. Despite sitting out two rallies, he racked up 51 stage wins to sit second on the charts. He also claimed two wins, in the Canary Islands and Greece, and ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-47-sebastien-ogier/10882838/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2wlK4rqY/s6/top-50-2026-dotcom47.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-17T08:29:51.000Z"
+    },
+    {
+      "id": "d3f13201dfdcb5",
+      "title": "Autosport Top 50 of 2026: #46 Jonny Edgar",
+      "summary": "It would be an overstatement to say that Edgar came of age as a sportscar driver in 2026, but what he did do was make himself a shoo-in for a place on Chevrolet’s factory roster. In his second WEC season with the TF Sport Corvette squad, the Brit was superlative, nowhere more so than on the way to the victory at Le Mans that was central to his run to the LMGT3 title. Faster than factory ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-46-jonny-edgar/10882839/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgK4ppY/s6/top-50-2026-dotcom46.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:29:34.000Z"
+    },
+    {
+      "id": "efcb0e4774cc75",
+      "title": "Autosport Top 50 of 2026: #45 Laurin Heinrich",
+      "summary": "Had he won the IMSA title, would he have been higher up this list? Almost certainly. Putting himself in contention driving the JDC-Miller privateer Porsche in most of the sprints was one of the sportscar stories of the season and he stacked up well with the factory Penske team at the long races, claiming wins at Daytona and Sebring. He also starred in LMP2 on his first Le Mans start and on ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-45-laurin-heinrich/10883157/",
+      "image": "https://cdn-1.motorsport.com/images/amp/27NoV8o0/s6/top-50-2026-dotcom45.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:29:12.000Z"
+    },
+    {
+      "id": "300679db855b2c",
+      "title": "Autosport Top 50 of 2026: #44 Brodie Kostecki",
+      "summary": "Two years after Dick Johnson Racing transformed itself to recruit Kostecki from Erebus Motorsport, the 29-year-old completely justified the decision. His driving was at its most relentless when faced with adversity, even without the team-mate support his title rivals enjoyed (DJR’s other driver, rookie Rylan Gray, finished 19th in the points). Kostecki, a 10-time winner in 2026, overcame ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-44-brodie-kostecki/10883159/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyakA6/s6/top-50-2026-dotcom44.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:28:54.000Z"
+    },
+    {
+      "id": "893419c3d32e1b",
+      "title": "Autosport Top 50 of 2026: #43 Freddie Slater",
+      "summary": "Audi’s new junior successfully graduated to F3 after back-to-back F4 and Formula Regional titles. Despite limited success in reversed-grid sprints, Slater was a Sunday heavyweight. Consistent podiums in feature races meant he went into the summer break as the championship leader. The Trident driver took his third pole of 2026 at Monza, but a technical issue took him out of that feature race. He ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-43-freddie-slater/10883165/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQ4kVY/s6/top-50-2026-dotcom43.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:28:37.000Z"
+    },
+    {
+      "id": "fe7dbf00b6be5b",
+      "title": "Autosport Top 50 of 2026: #42 Adrien Fourmaux",
+      "summary": "While a maiden win proved elusive, Fourmaux found himself in the fight for victories in Hyundai machinery that often fell short of benchmark Toyota. Fourmaux’s best opportunities to break his victory duck were hampered by punctures, but the Frenchman led Hyundai’s charge in 2026, regularly eclipsing the performances of his world champion team-mate Thierry Neuville. Fourmaux was not only fast ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-42-adrien-fourmaux/10883167/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoDrBa0/s6/top-50-2026-dotcom42.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:28:18.000Z"
+    },
+    {
+      "id": "896ce54a2b0530",
+      "title": "Autosport Top 50 of 2026: #41 Nikola Tsolov",
+      "summary": "Came close to an F1 graduation for 2027 before losing out to Liam Lawson – and that may be down to his own qualifying performance. The Campos driver was three tenths down in one-lap pace over the first part of the season, up to half a second adrift in the latter period. He made up for it with his racecraft – hence six wins including a record three in a row – but this still hindered him, on ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-41-nikola-tsolov/10883168/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVP4kJ0/s6/top-50-2026-dotcom41.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-17T08:27:54.000Z"
+    },
+    {
+      "id": "bc95aa0f1af0a3",
+      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+      "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two consecutive eighth-place finishes at Silverstone and Spa demonstrated his abilities at two real ‘driver’ circuits, having won out in a race-long battle with Arvid Lindblad in the ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:27:32.000Z"
+    },
+    {
+      "id": "ecc1bf549b2e75",
+      "title": "Autosport Top 50 of 2026: #39 Kamui Kobayashi",
+      "summary": "That record pole lap at Le Mans in 2017 may be what Kobayashi comes to be remembered for given that it is likely to stand for time immemorial. But his drive on the way to a second victory at the French endurance classic this year was just as impressive. The #7 Toyota was brought back into contention by a second and final safety car with six hours to go, and thereafter with the scent of victory ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-39-kamui-kobayashi/10883172/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVjNXWY/s6/top-50-2026-dotcom39.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:27:03.000Z"
+    },
+    {
+      "id": "9a4c38f5b17c39",
+      "title": "Autosport Top 50 of 2026: #38 Ryan Blaney",
+      "summary": "Blaney ended the season on top, winning the season finale for the second consecutive year, this time at Homestead instead of Phoenix, and becoming the first driver to do so in two decades. The 32-year-old also ended 2026 as the top Ford Mustang driver in the championship standings, placing fourth with four victories. His wins spanned most of the season: March to July, August, and finally November ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-38-ryan-blaney/10883173/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9EkbGY/s6/top-50-2026-dotcom38.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:26:41.000Z"
+    },
+    {
+      "id": "99cd47513d3363",
+      "title": "Autosport Top 50 of 2026: #37 Ugo Ugochukwu",
+      "summary": "Bounced back from losing McLaren’s support following a lacklustre maiden F3 season by winning the title the second time around – after claiming the Formula Regional Oceania crown in the winter. In both cases, the American saw off Freddie Slater. Don’t mind his pole-less F3 record: in four rounds out of nine, the Campos driver was less than 0.04s adrift of the qualifying pacesetter ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-37-ugo-ugochukwu/10883174/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YXyKWMR6/s6/top-50-2026-dotcom37.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:26:15.000Z"
+    },
+    {
+      "id": "75f260a5a06663",
+      "title": "Autosport Top 50 of 2026: #36 Alex Dunne",
+      "summary": "Going into his second F2 season with Rodin, Dunne toned down his aggression on track and became a more consistent frontrunner. Still, unnecessary crashes meant the Irishman was just 10th after five races, but he went on to finish a solid second in the next three feature races. His qualifying form was stellar, which allowed him to remain a consistent points-scorer through the summer. Most ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-36-alex-dunne/10883176/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7zv5w6/s6/top-50-2026-dotcom36.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:25:36.000Z"
+    },
+    {
+      "id": "937a56559ccf1e",
+      "title": "Autosport Top 50 of 2026: #35 Ryo Hirakawa",
+      "summary": "Not the highest-ranked driver from the #8 Toyota line-up in the Top 50, Hirakawa was nevertheless instrumental in the run to the title by pulling a couple of phenomenal qualifying laps out of the hat. He somehow managed to snare a front-row slot at both Imola and Barcelona, each time providing the foundation of the wins that followed. Throw in the rearguard action he fought to secure the #8 ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-35-ryo-hirakawa/10883179/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YpbA47j0/s6/top-50-2026-dotcom35.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:25:09.000Z"
+    },
+    {
+      "id": "dd46e23f30a29a",
+      "title": "Autosport Top 50 of 2026: #34 Matt Payne",
+      "summary": "For the second straight year the Supercars Finals system cost the series’ best driver the crown on the final day of the season. Payne was on pole a series-high nine times, banked 20 podium finishes and six wins, and would have won the title easily under the old system. What appeared to decide the 24-year-old New Zealander’s fate was that the bad fortune came at critical moments. The Grove ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-34-matt-payne/10883180/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6x7L4eJY/s6/top-50-2026-dotcom34.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:24:38.000Z"
+    },
+    {
+      "id": "37fef137de73aa",
+      "title": "Autosport Top 50 of 2026: #33 Oliver Rowland",
+      "summary": "Underlined his Formula E world champion credentials in the 2025-26 campaign, where the reigning title holder was Nissan’s sole runner at the front. Scored 137 points to team-mate Norman Nato’s 20, with his textbook win in the second Monte Carlo race Rowland’s obvious highlight of the season. It meant he was one of four title protagonists at the London finale, but a lack of pace at ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-33-oliver-rowland/10883188/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0JXRkDQY/s6/top-50-2026-dotcom33.jpg",
+      "source": "Autosport",
+      "category": "Formula E",
+      "publishedAt": "2026-12-17T08:23:59.000Z"
+    },
+    {
+      "id": "501cc26529f98e",
+      "title": "Autosport Top 50 of 2026: #32 Ash Sutton",
+      "summary": "The stats are one thing: such was his dominance that Sutton became the first driver since Alain Menu in 1997 to clinch the British Touring Car title before the final weekend. But they only tell part of the story. Moments such as Croft, where he won despite being on hard tyres against the majority on softs, helped cement his status as an all-time great of the series; some reckon the ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-32-ash-sutton/10883189/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6grQ4VPY/s6/top-50-2026-dotcom32.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-17T08:23:41.000Z"
+    },
+    {
+      "id": "004f4403c185b4",
+      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
+      "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in wheel-to-wheel combat were costly in the Montreal, Monaco and Madring feature races, but he was otherwise a consistent frontrunner; his Spa win was a standout performance with ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:23:16.000Z"
+    },
+    {
+      "id": "c2fc1ab30ba052",
+      "title": "Autosport Top 50 of 2026: #30 Ayumu Iwasa",
+      "summary": "Couldn’t repeat his 2025 title, but Team Mugen man Iwasa did show towards the end of the Super Formula season that he is still capable of a blistering turn of speed. He was the season’s ace qualifier with four poles (versus one for new champion Kakunoshin Ohta), but converting that potential into race pace proved trickier, especially amid unusually bad weather early in the year. Despite ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-30-ayumu-iwasa/10883194/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVP4ey0/s6/top-50-2026-dotcom30.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:22:45.000Z"
+    },
+    {
+      "id": "c0b7998a8c94f3",
+      "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
+      "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race. His cause wasn’t aided by the McLaren’s tetchy handling. The MCL40’s slow start to the season was partially a result of the team having to redirect resource to car ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:22:21.000Z"
+    },
+    {
+      "id": "2c76f60b4a8b3d",
+      "title": "Autosport Top 50 of 2026: #28 Kyle Kirkwood",
+      "summary": "Elevated his consistency to new heights in 2026, delivering a career-best runner-up finish in the IndyCar standings for Andretti Global. He amassed 545 points, finishing 86 behind dominant champion Alex Palou, while leading all series regulars with 15 top-10 finishes across 18 starts. Kirkwood managed 10 top-fives, six podiums, and 220 laps led (the fourth-highest of the campaign), highlighted by ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-28-kyle-kirkwood/10883215/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7Qzae6/s6/top-50-2026-dotcom28.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:21:57.000Z"
+    },
+    {
+      "id": "641d6046aa8af5",
+      "title": "Autosport Top 50 of 2026: #27 Sebastien Buemi",
+      "summary": "Buemi is back in the Top 50 after only the second omission since his first entry on winning a maiden WEC title in 2014. On the way to a remarkable fifth crown, he put together another superlative season. It perhaps lacked the highs of the past, but he was ultra-strong and mistake-free throughout, save for a startline infringement at Barcelona that probably called for a VAR-style review. His ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-27-sebastien-buemi/10883217/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OL2/s6/top-50-2026-dotcom27.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:21:40.000Z"
+    },
+    {
+      "id": "10c0d70dc249c3",
+      "title": "Autosport Top 50 of 2026: #26 Christian Lundgaard",
+      "summary": "Delivered a career-best third-place championship finish, leading Arrow McLaren with 535 points, ahead of team-mate Pato O’Ward. The Dane snapped a winless drought stretching almost three years in style, claiming road-course victories at Indianapolis and a last-to-first charge – after an opening-lap incident – at Road America. Lundgaard added a Mid-Ohio pole, seven podiums and eight ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-26-christian-lundgaard/10883218/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0R7BkOB2/s6/top-50-2026-dotcom26.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:21:24.000Z"
+    },
+    {
+      "id": "7273e287451422",
+      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
+      "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a scintillating fifth in Shanghai, where the Briton beat Pierre Gasly in a straight fight. As the season progressed, Haas took a couple of wrong turns with development and battled ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-17T08:20:12.000Z"
+    },
+    {
+      "id": "1b4a4db146299d",
+      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
+      "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the 2026 rules eventually normalised. On qualifying pace, he was an immediate match for Liam Lawson and was a consistent points scorer across the middle part of the season, yet ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-17T08:20:02.000Z"
+    },
+    {
+      "id": "abbae0b492fdd5",
+      "title": "Autosport Top 50 of 2026: #23 Victor Martins",
+      "summary": "There were no wins for Martins in his rookie sportscar season, but that shouldn’t detract from a WEC campaign in which he quickly emerged as the star of the Signatech Alpine squad: no driver in Hypercar stood so far above his team-mates. The Frenchman’s year included an impressive debut at Le Mans – only his third race in a prototype – where he outperformed all of his more experienced ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-23-victor-martins/10883235/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68VwX1V2/s6/top-50-2026-dotcom23.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:19:24.000Z"
+    },
+    {
+      "id": "c917c1e46b5a1c",
+      "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
+      "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a driver’s fluency. To watch Gasly go through the Esses there is to watch an artist at work. There’s a quick and astute ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:19:11.000Z"
+    },
+    {
+      "id": "3eff76d49b4a7e",
+      "title": "Autosport Top 50 of 2026: #21 Tyler Reddick",
+      "summary": "Reddick was one of just three drivers to lead the championship during the 2026 season, holding the top spot through the first 17 races with his 23XI Toyota. He also made history as the first driver to win the opening three races of the year, including a dramatic victory in the blue-riband Daytona 500. He went on to win at Atlanta the following week despite missing a right-front fender, and then ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-21-tyler-reddick/10883240/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8kN56/s6/top-50-2026-dotcom21.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:18:54.000Z"
+    },
+    {
+      "id": "d074dfc3b5fe43",
+      "title": "Autosport Top 50 of 2026: #20 Oliver Solberg",
+      "summary": "There is no doubt that Solberg was the fastest driver in this year’s World Rally Championship. He claimed three wins and came within two corners of taking the title, before running off the road in the final stage of the year. That moment epitomised his season. He scored 65 stage wins, more than twice that of eventual champion Elfyn Evans, but lacked consistency. Solberg could have run away ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-20-oliver-solberg/10883249/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2y7QzEm6/s6/top-50-2026-dotcom20.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-17T08:18:25.000Z"
+    },
+    {
+      "id": "17da084ea7b40d",
+      "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
+      "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red Bull despite missing three races due to injury. A podium in Monaco – albeit one taken away and then re-awarded ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:18:08.000Z"
+    },
+    {
+      "id": "4382539f3ccde5",
+      "title": "Autosport Top 50 of 2026: #18 Jake Dennis",
+      "summary": "Dennis was fuming that he didn’t finish Formula E’s Gen3 era how he started it: with a world title. The Andretti driver was the provisional champion until Pascal Wehrlein hit the rear of his car in the closing laps of the London finale to snatch the crown. But it was still a year when the 2023 champion punched above his weight, staging a title challenge aboard a customer Porsche against ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-18-jake-dennis/10883251/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0R7BkOM2/s6/top-50-2026-dotcom18.jpg",
+      "source": "Autosport",
+      "category": "Formula E",
+      "publishedAt": "2026-12-17T08:17:48.000Z"
+    },
+    {
+      "id": "7e3b6e4e391127",
+      "title": "Autosport Top 50 of 2026: #17 Sami Pajari",
+      "summary": "Speed is nothing without consistency and Pajari had both in abundance this year. The Finn was the surprise of the season, emerging as a title contender thanks to his impressive pace and ability to avoid drama. After a rocky start in Monte Carlo, he was the WRC’s most consistent driver, finishing 11 of the remaining 12 events in the top four, that run including three wins among nine ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-17-sami-pajari/10883257/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2jEAgJp0/s6/top-50-2026-dotcom17.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-17T08:17:29.000Z"
+    },
+    {
+      "id": "919c7c12f11f63",
+      "title": "Autosport Top 50 of 2026: #16 Sheldon van der Linde",
+      "summary": "An often overlooked member of BMW’s prototype squad, van der Linde was its star driver in 2026. Doubling up again with a joint campaign across WEC and IMSA, the South African scored a victory apiece in each over the course of an impressive season. He starred at Le Mans, hauling the #20 WRT entry into the lead on Sunday morning, was on point when the car won at Spa, and made the decisive move to ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-16-sheldon-van-der-linde/10883258/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25dLj5Q0/s6/top-50-2026-dotcom16.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:17:14.000Z"
+    },
+    {
+      "id": "752020fdaae981",
+      "title": "Autosport Top 50 of 2026: #15 Kakunoshin Ohta",
+      "summary": "Four wins and four other podiums from 12 Super Formula races, and both of those figures could have been higher with more luck. Nobody – not consistently, anyway – could lay a glove on a new, improved Ohta, who delivered Honda-aligned Dandelion Racing its first drivers’ title since 2020. His return to Super GT with the works-branded HRC ARTA squad was not the success he hoped, but he was ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-15-kakunoshin-ohta/10883266/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6VyKk3wY/s6/top-50-2026-dotcom15.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:17:00.000Z"
+    },
+    {
+      "id": "316da2a8136eb0",
+      "title": "Autosport Top 50 of 2026: #14 Mitch Evans",
+      "summary": "Evans almost enjoyed a fairytale finish to his 10-season stint with Jaguar by finally claiming the maiden title that has eluded Formula E’s race wins record holder. But an untimely virtual safety car in the London finale’s opening contest left him off the podium and with too much ground to make up in race two ahead of his Opel move for Gen4. But it was still a great campaign from the Kiwi ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-14-mitch-evans/10883278/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7zvVX6/s6/top-50-2026-dotcom14.jpg",
+      "source": "Autosport",
+      "category": "Formula E",
+      "publishedAt": "2026-12-17T08:16:47.000Z"
+    },
+    {
+      "id": "b231b4960f43f2",
+      "title": "Autosport Top 50 of 2026: #13 George Russell",
+      "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With a ruleset that appeared not to suit his style, Russell was sometimes able to pull something out of the bag on ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:16:35.000Z"
+    },
+    {
+      "id": "42c9ba5a5e77e6",
+      "title": "Autosport Top 50 of 2026: #12 Jack Aitken",
+      "summary": "An amazing 2026 for Aitken could have been even better but for the failure of a five-quid part. The Cadillac driver claimed the IMSA GTP title with Action Express Racing and might have won Le Mans, too, had not the power steering on his Jota Caddy failed. Probably his best race came with a majestic performance on the streets to Detroit, the first of his two IMSA wins: his run to the title owed as ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-12-jack-aitken/10883282/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6x7L4BrY/s6/top-50-2026-dotcom12.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-17T08:16:18.000Z"
+    },
+    {
+      "id": "091d18cf67dc83",
+      "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
+      "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrunners and the midfield, Lawson was consistently excellent through the season – to the point where he successfully forced Racing Bulls to reconsider putting Nikola ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:15:52.000Z"
+    },
+    {
+      "id": "b3fbb82900e71d",
+      "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
+      "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but returned to form after adopting Carbone Industrie components. He remains a spectacular driver who gives it his all during qualifying and races. Some aspects of his ability to play ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2wlK48WY/s6/top-50-2026-dotcom10.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:15:33.000Z"
+    },
+    {
+      "id": "1fcec1e7b52804",
+      "title": "Autosport Top 50 of 2026: #9 Pascal Wehrlein",
+      "summary": "Wehrlein clinched the Formula E title in controversial circumstances by clattering into Jake Dennis in the London finale late on, after winning the previous day’s race with help from Porsche team-mate Nico Muller. But during the season he still showed why he is Formula E’s best, having taken the most victories (three) and poles (four) to claim the crown despite six non-scores. Some of those ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-9-pascal-wehrlein/10883290/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2eZx4J3Y/s6/top-50-2026-dotcom9.jpg",
+      "source": "Autosport",
+      "category": "Formula E",
+      "publishedAt": "2026-12-17T08:15:18.000Z"
+    },
+    {
+      "id": "272f0099e63023",
+      "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
+      "summary": "Hamlin was the regular season champion, and scored more points than any other driver during this season. Unfortunately, misfortune once again found him during the 10-race Chase for the championship, but he still ended the year third in the final standings with four wins. Three of those came in rapid succession in June, eclipsing Kyle Busch for ninth on the all-time wins list. Hamlin also ended ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0kZX4JD6/s6/top-50-2026-dotcom8.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:15:00.000Z"
+    },
+    {
+      "id": "cd1084920cec86",
+      "title": "Autosport Top 50 of 2026: #7 Elfyn Evans",
+      "summary": "After finishing runner-up on five occasions, the stars aligned for Evans in 2026 as his impressive speed, meticulous preparation and metronomic consistency were rewarded with a maiden World Rally Championship title. The Toyota driver, co-driven by Scott Martin, managed to overcome the disadvantage of starting first on the road for the majority of the year to deny team-mate Oliver Solberg in ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-7-elfyn-evans/10883293/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GdKkEQY/s6/top-50-2026-dotcom7.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-17T08:14:44.000Z"
+    },
+    {
+      "id": "1ce0d5c960c7c5",
+      "title": "Autosport Top 50 of 2026: #6 Kyle Larson",
+      "summary": "Larson became a three-time champion after a remarkable turnaround for the Hendrick Motorsports team. He entered the Chase as the number seven seed, and faced a winless streak that eclipsed 50 races before it finally ended. During those final 10 races, Larson won three times, including a remarkable 11th-to-first drive on the final lap of the Talladega contest. He was able to clinch the title by ... Keep reading",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-6-kyle-larson/10883296/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YK15k9B0/s6/top-50-2026-dotcom6.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-17T08:14:29.000Z"
+    },
     {
       "id": "782895d64db8cd",
       "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
@@ -442,486 +922,6 @@
       "source": "Autosport",
       "category": "Rally",
       "publishedAt": "2026-12-11T10:58:21.000Z"
-    },
-    {
-      "id": "2d17eb79ae71ce",
-      "title": "ORECA replaces Mecachrome as F2 and F3 engine supplier",
-      "summary": "Formula 1's official feeder series - Formula 2 and Formula 3 - will part ways with engine builder Mecachrome, moving to fellow French engineering firm ORECA instead. Mecachrome engines have powered both championships since the GP2 and GP3 days, with the firm's F2 power plants often coming under criticism for reliability issues and performance inconsistencies in what is supposed to be a spec ... Keep reading",
-      "link": "https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YpbAjZN0/s6/ritomo-miyata-hitech-tgr.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-11T10:55:00.000Z"
-    },
-    {
-      "id": "70e87fd162a9af",
-      "title": "MotoGP confirms new race start times for 2027 to avoid F1 clashes",
-      "summary": "MotoGP confirmed on Friday the new race start times for next season, in a move designed to avoid clashes with Formula 1 and ease the intensity of a grand prix weekend. The change will be implemented alongside the revised weekend format, which will feature a standalone qualifying session for the sprint and the removal of the warm-up session ahead of Sunday's grand prix. With the revised ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-confirms-new-race-start-times-for-2027-to-avoid-f1-clashes/10882164/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YpbA35Z0/s6/race-start-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-11T10:02:12.000Z"
-    },
-    {
-      "id": "67ffd206ae0aee",
-      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-      "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regulations, which confirm a return to V8 engines one year ahead of schedule. F1 will implement 2.1 litre turbocharged ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-11T09:31:08.000Z"
-    },
-    {
-      "id": "f302934349460b",
-      "title": "Fukuzumi tops Suzuka test as rookies sample Super Formula machinery",
-      "summary": "Nirei Fukuzumi concluded post-season Super Formula testing at Suzuka with the fastest time overall as Honda junior Taito Kato set the best time of the rookie drivers present. Rookie Racing Toyota driver Fukuzumi posted the best time of 1m36.899s on the opening day of the three-day test on Wednesday during the only qualifying simulation group that took place in dry conditions and without the ... Keep reading",
-      "link": "https://www.autosport.com/super-formula/news/fukuzumi-tops-suzuka-test-as-rookies-sample-super-formula-machinery/10882127/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YpbA4AX0/s6/nirei-fukuzumi-ntt-docomo-busi.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-11T07:12:58.000Z"
-    },
-    {
-      "id": "9f9dc743d93e77",
-      "title": "2026 FIA PRESIDENT’S AWARDS WINNERS CELEBRATED IN SHANGHAI",
-      "summary": "Members news The Fédération Internationale de l'Automobile (FIA), the global governing body for motorsport and the federation for mobility organisations worldwide has announced the winners of the 2026 FIA President’s Awards during the FIA General Assemblies week in Shanghai, People’s Republic of China. Launched by President of the FIA H.E. Mohammed Ben Sulayem in 2022, the FIA President’s Awards recognise and celebra",
-      "link": "https://www.fia.com/news/2026-fia-presidents-awards-winners-celebrated-shanghai",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-11T02:23:00.000Z"
-    },
-    {
-      "id": "6cfc218529a7fc",
-      "title": "Aston Martin confirms Wheatley as new F1 team principal",
-      "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-10T16:31:49.000Z"
-    },
-    {
-      "id": "f09435eeca2272",
-      "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
-      "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season. But it will then be very much \"three and done\", as Perez revealed in a round-table interview with select ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-10T13:00:02.000Z"
-    },
-    {
-      "id": "95987013e547cd",
-      "title": "WRC introduces superlicence amid wider 2027 changes",
-      "summary": "The FIA has introduced a superlicence requirement for drivers competing in the Rally1 class of the World Rally Championship, while ratifying proposed changes to the class structure for 2027. Confirmation of the new super licence, agreed at the World Motor Sport Council, sees the WRC become only the second FIA world championship after Formula 1 to adopt such a licensing system. Drivers and ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/wrc-introduces-superlicence-for-2027/10881995/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0arEXDX2/s6/sebastien-ogier-vincent-landai-2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-10T12:23:23.000Z"
-    },
-    {
-      "id": "e954bbc2a93985",
-      "title": "FIA WMSC approves F1's return to V8s in 2030",
-      "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month. While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-10T12:09:56.000Z"
-    },
-    {
-      "id": "91f1c1db60d16e",
-      "title": "Grosjean on IndyCar exit: \"Time to leave the seat to someone else\"",
-      "summary": "Romain Grosjean has called time on his IndyCar career, leaving his racing plans for 2027 unsettled as opportunities across open-wheel and endurance categories remain tight. The 40-year-old – who previously made 179 Formula 1 starts with 10 podiums – said he reached the decision after competing for Dale Coyne Racing in 2026, a season in which he led laps at the Indianapolis 500, ran near the ... Keep reading",
-      "link": "https://www.autosport.com/indycar/news/grosjean-reflects-on-indycar-exit/10881941/",
-      "image": "https://cdn-1.motorsport.com/images/amp/27NQj5E0/s6/romain-grosjean-dale-coyne-rac-2.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-10T10:00:59.000Z"
-    },
-    {
-      "id": "28f5cec35d06fa",
-      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
-      "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026. This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars. But the process for 2027 has been ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-10T09:13:34.000Z"
-    },
-    {
-      "id": "8825531a1f1a2a",
-      "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-      "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the track in his battle with Mercedes driver George Russell. As a result, Russell jumped above him in the final result ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-09T17:25:41.000Z"
-    },
-    {
-      "id": "0c95a84a2aab4f",
-      "title": "Victory for a Carbon-Neutral Future | CO2-Neutrale Zukunft Receives the 2026 FIA Founding Members’ Club Heritage Cup",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has announced the CO2-Neutrale Zukunft (Carbon-Neutral Future) project as the recipient of the 2026 FIA Founding Members’ Club (FMC) Heritage Cup. The FIA FMC Heritage Cup has been awarded annually since 2010, and celebrates personalities, institutions, event",
-      "link": "https://www.fia.com/news/victory-carbon-neutral-future-co2-neutrale-zukunft-receives-2026-fia-founding-members-club",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-09T16:40:00.000Z"
-    },
-    {
-      "id": "12e9043bf85fc2",
-      "title": "Bringing Motor Sport History to Life | Historic Minardi Day Awarded 2026 FIA Founding Members’ Club Promotion Cup",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has announced Historic Minardi Day as the winner of the 2026 FIA Founding Members’ Club (FMC) Promotion Cup at the FIA General Assemblies week in Shanghai. Now in its third year, the FMC Promotion Cup was created by the FIA FMC in 2024 to recognise a person o",
-      "link": "https://www.fia.com/news/bringing-motor-sport-history-life-historic-minardi-day-awarded-2026-fia-founding-members-club",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-09T16:32:00.000Z"
-    },
-    {
-      "id": "f48cb9cd6e72e1",
-      "title": "Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull",
-      "summary": "The MotoGP Tech3 outfit has yet to find a new title sponsor to replace the departing Red Bull in 2027, according to team boss Guenther Steiner. The French squad has been carrying prominent Red Bull branding on its bikes since 2024, when it raced under the banner of KTM’s GasGas subsidiary. Last year, Tech3 adopted the same livery as the factory KTM squad, with all four RC16s painted in ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/steiner-reveals-tech3-still-needs-a-new-title-sponsor-to-replace-red-bull/10881705/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVj7oMY/s6/pol-espargaro-red-bull-ktm-tec.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-09T15:45:02.000Z"
-    },
-    {
-      "id": "b9ffd6023e359e",
-      "title": "Top five roles on Motorsport Jobs this week",
-      "summary": "1. Arrow McLaren IndyCar Team - Register Your Interest – Engineering Internships - Indianapolis The Arrow McLaren IndyCar Team has the opportunity to register your interest for future Engineering Internships. You will get to contribute to engineering projects that support vehicle performance, reliability, development or race-team operations whilst working alongside experienced ... Keep reading",
-      "link": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10881762/10881762/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-09T12:17:52.000Z"
-    },
-    {
-      "id": "092aceb4bd60bd",
-      "title": "Formula E launches new initiative to help female karters",
-      "summary": "Formula E has launched a new initiative called the Women’s Driver Programme (WDP) that aims to boost the chances of female racers reaching the grid. The programme directly targets the structural and financial barriers which prevent many karters from progressing to the top level and will come into effect for the upcoming 2027 season. It coincides with the debut of the Gen4 car and aims to ... Keep reading",
-      "link": "https://www.autosport.com/formula-e/news/formula-e-launches-new-initiative-to-help-female-karters/10881739/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QG7vdY/s6/track-action.jpg",
-      "source": "Autosport",
-      "category": "Formula E",
-      "publishedAt": "2026-12-09T11:03:18.000Z"
-    },
-    {
-      "id": "1d6ceb3fb3b725",
-      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
-      "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest. It started with Leclerc ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-09T10:06:58.000Z"
-    },
-    {
-      "id": "d2b71264825135",
-      "title": "Herta to drive fourth Team Penske entry in Indianapolis 500",
-      "summary": "Colton Herta will drive a fourth Team Penske entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organisations. The move reshapes the 26-year-old's post-full-time IndyCar path. After stepping away from full-time IndyCar competition following the 2025 season to race in Formula 2 alongside Cadillac, Herta secured his Formula 1 ... Keep reading",
-      "link": "https://www.autosport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881703/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-09T09:26:19.000Z"
-    },
-    {
-      "id": "dfa3511f05af3b",
-      "title": "Agostini responds to Rossi and his \"vulgar remarks\" about Marquez",
-      "summary": "Motorcycle racing legend Giacomo Agostini has expressed his disappointment at Valentino Rossi’s reaction to his proposal for a peace dinner with Marc Marquez, insisting he had only tried to bring the two rivals together. More than a decade after the events of Sepang 2015, the relationship between Rossi and Marquez remains strained, with any attempt to revisit the subject seemingly providing ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/agostini-responds-to-rossi-and-his-vulgar-statements-about-marquez/10881688/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2y3NmGn6/s6/giacomo-agostini.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-09T08:28:22.000Z"
-    },
-    {
-      "id": "07a0628e6e2a38",
-      "title": "Rallycross star Kristoffersson to make top-class Dakar debut with Toyota",
-      "summary": "Eight-time World Rallycross champion Johan Kristoffersson will fight for outright honours in the Dakar Rally for the first time in 2027, driving a Toyota Hilux for SVR on a customer basis. Having made his Dakar debut this year at the wheel of a Polaris RZR in the T4 SSV category, finishing eighth in the class, Kristoffersson will step up to the big league next year as he graduates to the ... Keep reading",
-      "link": "https://www.autosport.com/dakar/news/rallycross-star-kristoffersson-to-make-top-class-dakar-debut-with-toyota/10881596/",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lLBDX2/s6/420-loeb-fraymedia-motorsport--2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-09T08:00:02.000Z"
-    },
-    {
-      "id": "b7ada34a090de5",
-      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
-      "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship. The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request. A statement read: \"McLaren Racing ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T20:18:25.000Z"
-    },
-    {
-      "id": "fb0942466dad66",
-      "title": "Aprilia tests different aero solutions on 2027 MotoGP bike",
-      "summary": "Francesco Bagnaia's reaction after completing his first run on the Aprilia in last week's Valencia test was telling, with the Italian appearing impressed by the initial work carried out by Fabiano Sterlacchini's technical team. Having secured its first constructors' title in the premier class, Aprilia is determined to maintain its technical momentum as MotoGP prepares to switch to the new 850cc ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/aprilia-tests-different-aero-solutions-on-2027-motogp-bike/10881604/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0JXR5QOY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-08T16:34:21.000Z"
-    },
-    {
-      "id": "f9961420525a56",
-      "title": "Fan Voting for second wave of new Autosport Awards opens",
-      "summary": "The nominees for the second wave of this year’s Autosport Awards have been announced – and you can have your say on the best motorsport performers of the season in The Fan Vote. The Awards celebrate the top drivers, moments and competition machines each year. The nominees in the second wave of categories open to public vote in 2026 have now been revealed. The first categories opened to ... Keep reading",
-      "link": "https://www.autosport.com/autosport-awards/news/fan-voting-for-second-wave-of-new-autosport-awards-opens/10881331/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7zVaa6/s6/fan-vote-editorial.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-08T15:01:12.000Z"
-    },
-    {
-      "id": "93a1efb96f1cbe",
-      "title": "Fans to vote on motorsport Moment of the Year presented by Bahrain International Circuit",
-      "summary": "Autosport’s Moment of the Year Award is open to fan voting for the third year running in 2026 and will be presented again by Bahrain International Circuit. The 3.4-mile Sakhir track was opened in 2004 and has hosted many major international events, including the Formula 1 Bahrain Grand Prix and World Endurance Championship Bahrain 8 Hours. It supports the Moment of the Year Award, which ... Keep reading",
-      "link": "https://www.autosport.com/autosport-awards/news/fans-to-vote-on-motorsport-moment-of-the-year-presented-by-bahrain-international-circuit-10881333/10881333/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QGjPzY/s6/moment-of-the-year-web.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-08T15:00:44.000Z"
-    },
-    {
-      "id": "fb2e44d9d56864",
-      "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
-      "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti. Ferrari’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26 ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T14:36:48.000Z"
-    },
-    {
-      "id": "7f7df352314b6d",
-      "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
-      "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T14:15:28.000Z"
-    },
-    {
-      "id": "6a4e622298defc",
-      "title": "F1 75 to be replicated with Milan season launch event for 2027",
-      "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025. After the success of the inaugural event, F1 had already been keen to revisit ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T13:05:22.000Z"
-    },
-    {
-      "id": "86ddc62fe0d9b3",
-      "title": "FIA Esports Global Rally Tour to crown its first champion in Shanghai",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has today announced the final stage of the inaugural FIA Esports Global Rally Tour, which will take place from 10-12 December in Shanghai, China, as part of FIA General Assemblies Week. Developed to make Esports more accessible and expand global participation",
-      "link": "https://www.fia.com/news/fia-esports-global-rally-tour-crown-its-first-champion-shanghai",
-      "image": "",
-      "source": "FIA",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-08T12:26:00.000Z"
-    },
-    {
-      "id": "b97e2b9e8fd072",
-      "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
-      "summary": "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track. Throughout the campaign, there was much talk about the power unit's deficit to the competition, but Vasseur expanded on the issue in Abu Dhabi, questioning the evaluations ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2jEAJXq0/s6/lewis-hamilton-ferrari-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-08T12:11:55.000Z"
-    },
-    {
-      "id": "18ce639b7d8ad5",
-      "title": "TWO WINNERS CROWNED: FIA REVEALS ITS 2026 GIRLS ON TRACK RISING STARS",
-      "summary": "FIA news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, is proud to announce the 2026 winners of Girls on Track Rising Stars in the junior and senior categories: Atiqa Mir, 12, from India and Robin Bleekemolen, 16, from the Netherlands. Following a three-day evaluation, which included physical and mental tests, te",
-      "link": "https://www.fia.com/news/two-winners-crowned-fia-reveals-its-2026-girls-track-rising-stars",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T12:00:00.000Z"
-    },
-    {
-      "id": "db34790765b260",
-      "title": "Racing Rivals Running Together in the 2027 Double TCS London Marathon",
-      "summary": "FIA news The Grand Prix Trust and The Brain &amp; Spine Foundation are delighted to announce an exciting initiative that will see a significant team of runners, representing all 11 Formula 1 teams on the grid, along with Formula 1 and the FIA, take on the iconic 2027 Double TCS London Marathon in April. Both charities have their roots in Formula 1, having been founded many decades ago by two of the sport’s most legen",
-      "link": "https://www.fia.com/news/racing-rivals-running-together-2027-double-tcs-london-marathon",
-      "image": "",
-      "source": "FIA",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T11:33:00.000Z"
-    },
-    {
-      "id": "6c4de534ba27e4",
-      "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
-      "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar Piastri forming a stable, long-term driver line-up in Formula 1, the team found that it was often training youngsters ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T11:26:51.000Z"
-    },
-    {
-      "id": "a93484a7c41809",
-      "title": "WEC announces entry list for 2027 as Ford and McLaren join Hypercar",
-      "summary": "The World Endurance Championship field will remain stable at 35 cars following the arrival of Ford and McLaren in the Hypercar ranks in 2027. Both manufacturers, already present in the LMGT3 division through customer teams, will enter the championship next year with their respective LMDh cars. Ford has named its first prototype car to grace the Le Mans 24 Hours since the 1980s as the GT41 ... Keep reading",
-      "link": "https://www.autosport.com/wec/news/wec-announces-entry-list-for-2027/10881467/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QGqKzY/s6/race-start-2.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-08T10:30:44.000Z"
-    },
-    {
-      "id": "bc2b27eb6b22cc",
-      "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
-      "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Autosport revealed earlier this year that Tsuboi, who won the 2024 Super Formula title, was being lined up by Toyota for a switch to F2 alongside his increasing commitments for the Toyota-aligned Haas Formula 1 team. Now it has been confirmed the 31-year-old will ... Keep reading",
-      "link": "https://www.autosport.com/formula2/news/super-formula-champion-makes-formula-2-switch/10881432/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6D1ykgD0/s6/sho-tsuboi-vantelin-team-tom-s-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-08T09:15:12.000Z"
-    },
-    {
-      "id": "432129119bc824",
-      "title": "Rossi announces Bathurst 12 Hour return for 2027",
-      "summary": "Valentino Rossi has announced his participation in the 2027 Bathurst 12 Hour, which will kick off the 2027 Intercontinental GT Challenge season on 12-14 February. While the organisers of the Mount Panorama event are expecting a record-breaking field of GT3 cars for the upcoming edition, with the entry list set to be released shortly after the registration deadline in mid-December, Rossi has ... Keep reading",
-      "link": "https://www.autosport.com/intercontinental-gt-challenge/news/valentino-rossi-announces-bathurst-12-hour-return-for-2027/10881412/",
-      "image": "https://cdn-1.motorsport.com/images/amp/27NQg8m0/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-08T08:23:45.000Z"
-    },
-    {
-      "id": "8e1e84589234b9",
-      "title": "Rossi takes dig at Agostini and Marquez over 10th title celebration",
-      "summary": "Valentino Rossi has taken swipe at the way Marc Marquez celebrated his 10th world title with Giacomo Agostini, as the rift between the two MotoGP stars refuses to die down. During Marquez's championship celebrations in Portimao last month, a staged sequence saw the Ducati rider climb a staircase accompanied by the shadow of a goat, symbolising his status as MotoGP's 'GOAT' (Greatest of All ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/rossi-takes-dig-at-agostini-and-marquez-over-10th-title-celebration/10881319/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YE9Erq5Y/s6/giacomo-agostini-marc-marquez--2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-07T15:28:25.000Z"
-    },
-    {
-      "id": "37543b7a4bb8d9",
-      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-      "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in eighth place in the world constructors' standings with 29 points, with its factory power unit a clear weakness compared to its rivals. It was deemed over 4% down on benchmark ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-07T15:00:47.000Z"
-    },
-    {
-      "id": "4262ae939bf079",
-      "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-      "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer. In that capacity, he oversaw the progress of Lawrence Stroll’s team in 2023 – including eight podium finishes for Fernando ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-07T11:31:18.000Z"
-    },
-    {
-      "id": "4ddc97e477dc75",
-      "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
-      "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/",
-      "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-07T09:26:12.000Z"
-    },
-    {
-      "id": "a725fe6c0cc487",
-      "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
-      "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test and simulator duties for the past three seasons, winning the 2025 title with Team Mugen. While it was widely anticipated he would leave Mugen at the end of the year, his ... Keep reading",
-      "link": "https://www.autosport.com/super-formula/news/iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881158/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8OMb6/s6/ayumu-iwasa-team-mugen-autobac.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-07T04:14:57.000Z"
-    },
-    {
-      "id": "5420ef25a03e4c",
-      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-      "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-06T20:36:44.000Z"
-    },
-    {
-      "id": "ccc210fd7da7b3",
-      "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Race Press Conference Transcript",
-      "summary": "Sport news DRIVERS 1 – Max VERSTAPPEN (Red Bull Racing) 2 – Oscar PIASTRI (McLaren) 3 – Kimi ANTONELLI (Mercedes) TRACK INTERVIEWS (Conducted by David Coulthard) Q: Max, I see you exhaling there. We were all exhaling as we watched that Grand Prix. At one point, you looked like you were out of it, but as you've done here before, six times, you fought back and you come away with a victory. Max VERSTAPPEN: Yeah, crazy, ",
-      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-06T19:45:00.000Z"
-    },
-    {
-      "id": "b92379076f8d29",
-      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
-      "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/",
-      "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-06T17:51:59.000Z"
-    },
-    {
-      "id": "d214d1e12e0f83",
-      "title": "F1 – Verstappen takes dramatic Abu Dhabi victory after late pass on Piastri",
-      "summary": "Sport news Max Verstappen claimed a dramatic victory in the 2026 FIA Formula 1 Abu Dhabi Grand Prix, overtaking Oscar Piastri on the penultimate lap to secure the final win of the season at Yas Marina. The Red Bull driver recovered from a difficult middle stint to take the chequered flag 1.672 seconds ahead of the McLaren, with Mercedes’ Kimi Antonelli completing the podium. Starting fourth, Verstappen made an excell",
-      "link": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri",
-      "image": "",
-      "source": "FIA",
-      "category": "Engineering",
-      "publishedAt": "2026-12-06T17:35:00.000Z"
-    },
-    {
-      "id": "b01df0a3fec1d6",
-      "title": "Rovanpera victorious on rallying return, Pajari crashes after 'fans' throw snow on road",
-      "summary": "Kalle Rovanpera claimed victory on his return to rallying by winning Rallye National Hivernal du Devoluy in preparation for a World Rally Championship comeback in 2027. The two-time world champion was among a host of WRC stars tackling the French asphalt rally in what has become a valuable pre-season event ahead of the WRC curtain-raiser in Monte Carlo in January. Rovanpera and co-driver ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/kalle-rovanpera-victorious-on-rallying-return-sami-pajari-crashes-after-fans-throw-snow-on-road/10881071/",
-      "image": "https://cdn-1.motorsport.com/images/amp/63QaRGJ2/s6/kalle-rovnapera.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-06T16:24:35.000Z"
-    },
-    {
-      "id": "3e379319649ab8",
-      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
-      "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the win. The emotions came pouring out afterwards in a way that is rarely seen from Verstappen. He was already ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/",
-      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-06T16:09:32.000Z"
-    },
-    {
-      "id": "8cc046d0bfd4cb",
-      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
-      "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-06T15:07:39.000Z"
     }
   ]
 }
