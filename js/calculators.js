@@ -78,8 +78,12 @@ export function calculateHumidity({ temperatureC, pressurePa, relativeHumidity }
     const vapourPressure = relativeHumidity * saturationPressure;
     if (vapourPressure >= pressurePa) return null;
     const specificHumidity = (18.01528 / 28.96546) * vapourPressure / (pressurePa - vapourPressure);
-    const absoluteHumidity = specificHumidity / (1 + specificHumidity);
-    return { saturationPressure, vapourPressure, specificHumidity, absoluteHumidity };
+    const massFraction = specificHumidity / (1 + specificHumidity);
+    const temperatureK = temperatureC + 273.15;
+    if (temperatureK <= 0) return null;
+    // Ideal-gas water-vapour density: rho_v = p_v / (R_v * T).
+    const absoluteHumidityKgM3 = vapourPressure / (461.5 * temperatureK);
+    return { saturationPressure, vapourPressure, specificHumidity, massFraction, absoluteHumidityKgM3 };
 }
 
 export function calculateBrakeBias({ mass, cgHeight, wheelbase, staticFrontPercent, decelerationG }) {
@@ -152,10 +156,12 @@ export function calculateTyreLoadTransfer({ mass, cgHeight, trackWidth, lateralA
     const rearTransfer = totalAxleTransfer - frontTransfer;
     const frontAxleLoad = weight * staticFrontPercent / 100;
     const rearAxleLoad = weight - frontAxleLoad;
-    const frontInside = frontAxleLoad / 2 - frontTransfer;
-    const frontOutside = frontAxleLoad / 2 + frontTransfer;
-    const rearInside = rearAxleLoad / 2 - rearTransfer;
-    const rearOutside = rearAxleLoad / 2 + rearTransfer;
+    // Axle transfer is the outside-minus-inside wheel-load difference.
+    // Each wheel therefore moves by half the axle transfer from its static load.
+    const frontInside = frontAxleLoad / 2 - frontTransfer / 2;
+    const frontOutside = frontAxleLoad / 2 + frontTransfer / 2;
+    const rearInside = rearAxleLoad / 2 - rearTransfer / 2;
+    const rearOutside = rearAxleLoad / 2 + rearTransfer / 2;
     if ([frontInside, rearInside].some(load => load < 0)) return null;
     return { totalAxleTransfer, frontTransfer, rearTransfer, frontInside, frontOutside, rearInside, rearOutside };
 }
