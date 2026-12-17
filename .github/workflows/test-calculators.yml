@@ -14,6 +14,7 @@ on:
       - feature/vehicle-thermal-lab
     paths:
       - "js/calculators.js"
+      - "js/thermal-lab.js"
       - "tests/**"
       - ".github/workflows/test-calculators.yml"
 
