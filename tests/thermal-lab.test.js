@@ -32,7 +32,7 @@ test("zero heat input keeps every component at ambient temperature", () => {
   const result = simulateThermalCycle({
     ...base, thMotorLoss: 0, thBatteryLoss: 0, thTyreHeat: 0,
     thBrakeDuration: 0.5, thBrakeInterval: 35, thSpeed: 5,
-    thDecel: 0.1
+    thDecel: 0
   });
   for (const key of ["frontRotor", "rearRotor", "motor", "battery", "coolant", "tyre"]) {
     assert.ok(Math.abs(result.peaks[key].temperature - base.thAmbient) < 1e-8);
