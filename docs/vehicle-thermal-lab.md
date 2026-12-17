@@ -4,7 +4,7 @@
 
 The Thermal Lab is a browser-side transient, lumped-parameter thermal network. It predicts bulk temperatures for:
 - One representative front brake rotor and one rear brake rotor (per wheel).
-- Motor winding / motor thermal mass.
+- Motor bulk thermal mass (not a winding hot-spot model).
 - Battery pack.
 - Coolant loop and radiator.
 - One representative tyre (the four tyres are treated identically).
