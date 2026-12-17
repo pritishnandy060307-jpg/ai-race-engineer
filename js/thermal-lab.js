@@ -57,7 +57,7 @@ const radiation = (temperatureC, ambientC, area, emissivity = 0.8) => {
     (Math.pow(celsiusToKelvin(temperatureC), 4) - Math.pow(celsiusToKelvin(ambientC), 4));
 };
 
-function simulateThermalCycle(p) {
+export function simulateThermalCycle(p) {
   const dt = 0.25;
   const duration = p.thDuration * 60;
   const steps = Math.ceil(duration / dt);
@@ -130,7 +130,11 @@ function simulateThermalCycle(p) {
       coolant: (motorToCoolant + batteryToCoolant - radiatorLoss) / coolantCapacity
     };
 
-    if (i === steps) break;
+    if (i === steps) {
+      samples.time.push(Number((time / 60).toFixed(3)));
+      for (const key of Object.keys(state)) samples[key].push(Number(state[key].toFixed(2)));
+      break;
+    }
     for (const key of Object.keys(state)) {
       state[key] += rates[key] * dt;
       if (!Number.isFinite(state[key])) throw new Error("The model became numerically unstable. Check the input values.");
