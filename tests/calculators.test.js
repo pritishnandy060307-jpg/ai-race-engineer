@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 // calculators.js also wires a small browser navigation listener at module load.
-globalThis.document = { addEventListener() {} };
+globalThis.document = { addEventListener() {}, querySelector(selector) { return selector === "#tyreLoadTransferSection" ? {} : null; } };
 const {
   calculateHumidity,
   calculateTyreLoadTransfer,
