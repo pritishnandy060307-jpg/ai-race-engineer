@@ -27,7 +27,7 @@ const INPUTS = [
 const COMPONENTS = [
   { key: "frontRotor", label: "Front brake rotor", limit: "thFrontLimit" },
   { key: "rearRotor", label: "Rear brake rotor", limit: "thRearLimit" },
-  { key: "motor", label: "Motor winding", limit: "thMotorLimit" },
+  { key: "motor", label: "Motor bulk temperature", limit: "thMotorLimit" },
   { key: "battery", label: "Battery pack", limit: "thBatteryLimit" },
   { key: "coolant", label: "Coolant", limit: "thCoolantLimit" },
   { key: "tyre", label: "Tyre", limit: "thTyreLimit" }
@@ -211,7 +211,7 @@ function renderResults(result, p) {
       labels: result.samples.time,
       datasets: [
         ["Front rotor", "frontRotor"], ["Rear rotor", "rearRotor"],
-        ["Motor winding", "motor"], ["Battery pack", "battery"],
+        ["Motor bulk", "motor"], ["Battery pack", "battery"],
         ["Coolant", "coolant"], ["Tyre", "tyre"]
       ].map(([label, key]) => ({
         label, data: result.samples[key], borderWidth: 2,
