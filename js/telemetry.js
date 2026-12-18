@@ -1,7 +1,7 @@
 import { raceState } from "./state.js";
 import "./lap-timing.js";
 import "./session-stats.js";
-const HISTORY_LIMIT=240;
+const HISTORY_LIMIT=50000;
 function pushSample(h,k,v){h[k].push(v);if(h[k].length>HISTORY_LIMIT)h[k].shift();}
 export function generateTelemetry(sessionSeconds=raceState.session.elapsedSeconds){
  const t=sessionSeconds%24,phase=(Math.sin(t*.55)+1)/2; let speed,throttle,brake;
