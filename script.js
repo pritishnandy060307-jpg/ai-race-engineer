@@ -73,7 +73,8 @@ function setupNavigation() {
 
 function categoryForSection(section) {
     const label = (section.getAttribute("aria-label") || "").toLowerCase();
-    if (label.includes("gear ratio") || label.includes("fuel consumption")) return "powertrain";\n    if (label.includes("spring rate") || label.includes("wheel rate") || label.includes("ride frequency") || label.includes("suspension") || label.includes("roll stiffness") || label.includes("cg height") || label.includes("weight distribution")) return "suspension";
+    if (label.includes("gear ratio") || label.includes("fuel consumption")) return "powertrain";
+    if (label.includes("spring rate") || label.includes("wheel rate") || label.includes("ride frequency") || label.includes("suspension") || label.includes("roll stiffness") || label.includes("cg height") || label.includes("weight distribution")) return "suspension";
     if (label.includes("brake bias") || label.includes("tyre temperature") || label.includes("tyre load transfer")) return "brakes";
     if (label.includes("stopping distance") || label.includes("cornering speed") || label.includes("lateral g") || label.includes("weight transfer") || label.includes("power-to-weight") || label.includes("acceleration") || label.includes("lap time") || label.includes("lap delta")) return "vehicle";
     if (label.includes("downforce") || label.includes("inflation layer") || label.includes("inlet turbulence")) return "aero";

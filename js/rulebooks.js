@@ -178,7 +178,17 @@ function setMainView(view) {
     if (rulebook) rulebook.hidden = false;
   }
 
-  if (view === "import") {\n    const panel = document.getElementById("telemetryImportPanel");\n    if (panel) { panel.hidden = false; panel.scrollIntoView({behavior:"smooth",block:"start"}); }\n  }\n\n  if (view === "aero") {\n    const section = document.getElementById("aeroLabSection");\n    if (section) { section.hidden = false; section.scrollIntoView({behavior:"smooth",block:"start"}); }\n  }\n\n  if (view === "paddock") {
+  if (view === "import") {
+    const panel = document.getElementById("telemetryImportPanel");
+    if (panel) { panel.hidden = false; panel.scrollIntoView({behavior:"smooth",block:"start"}); }
+  }
+
+  if (view === "aero") {
+    const section = document.getElementById("aeroLabSection");
+    if (section) { section.hidden = false; section.scrollIntoView({behavior:"smooth",block:"start"}); }
+  }
+
+  if (view === "paddock") {
     if (paddock) paddock.hidden = false;
     window.initPaddockNews?.();
   }
@@ -203,7 +213,9 @@ function showEngineeringTool(target) {
   section.scrollIntoView({behavior:"smooth", block:"start"});
 }
 
-window.setMainView = setMainView;\n\ndocument.addEventListener("DOMContentLoaded", () => {
+window.setMainView = setMainView;
+
+document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("rulebookSection")?.setAttribute("hidden", "");
   document.querySelectorAll(".main-tab").forEach(tab => tab.addEventListener("click", () => setMainView(tab.dataset.view)));
   renderRulebooks();

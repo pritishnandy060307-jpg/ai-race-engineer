@@ -9,7 +9,8 @@ const FEEDS = [
   { name: "Formula 1", url: "https://www.formula1.com/en/latest/all.xml" },
   { name: "FIA", url: "https://www.fia.com/rss/news" },
   { name: "Autosport", url: "https://www.autosport.com/rss/feed/site" },
-  { name: "Autosport F1", url: "https://www.autosport.com/rss/feed/f1" },\n  { name: "Autosport Formula E", url: "https://www.autosport.com/rss/feed/fe" }
+  { name: "Autosport F1", url: "https://www.autosport.com/rss/feed/f1" },
+  { name: "Autosport Formula E", url: "https://www.autosport.com/rss/feed/fe" }
 ];
 
 function decodeEntities(value = "") {
