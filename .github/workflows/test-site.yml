@@ -1,0 +1,50 @@
+name: Website and engineering regression tests
+
+on:
+  pull_request:
+    paths:
+      - "index.html"
+      - "style.css"
+      - "script.js"
+      - "js/**"
+      - "tests/**"
+      - "docs/**"
+      - ".github/workflows/test-site.yml"
+  push:
+    branches:
+      - main
+      - fix/website-reliability-audit
+    paths:
+      - "index.html"
+      - "style.css"
+      - "script.js"
+      - "js/**"
+      - "tests/**"
+      - "docs/**"
+      - ".github/workflows/test-site.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Parse every JavaScript module
+        run: |
+          find . -type f -name "*.js" -not -path "./.git/*" -print0 | xargs -0 -n1 node --experimental-default-type=module --check
+          find . -type f -name "*.mjs" -not -path "./.git/*" -print0 | xargs -0 -n1 node --check
+      - name: Run engineering and website regression tests
+        run: node --experimental-default-type=module --test tests/*.test.js
+      - name: Install Chromium browser test runtime
+        run: |
+          npm init --yes
+          npm install --no-save --no-package-lock playwright@1.66.0
+          npx playwright install --with-deps chromium
+      - name: Run browser smoke tests
+        run: node tests/browser-smoke.mjs

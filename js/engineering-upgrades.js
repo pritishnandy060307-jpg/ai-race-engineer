@@ -1,4 +1,5 @@
 import { raceState } from "./state.js";
+import { parseCsv } from "./telemetry-utils.js";
 import { updateTelemetryUI } from "./ui.js";
 
 const STORAGE_KEY = "aiRaceEngineer.setupSnapshots.v1";
@@ -50,7 +51,7 @@ function createUpgrades(){
  <section class="upgrade-panel" id="integratedModelPanel">
   <h2>Integrated Vehicle Model</h2><p>Links aero and vehicle dynamics so downforce does not have to be manually copied into another calculator. This is still a simplified engineering model, not a tyre/suspension multibody solver.</p>
   <div class="upgrade-grid">
-   <label>Mass (kg)<input id="imMass" type="number" value="250"></label><label>Corner radius (m)<input id="imRadius" type="number" value="20"></label><label>Tyre μ<input id="imMu" type="number" value="1.5" step="0.01"></label><label>C<sub>L</sub><input id="imCl" type="number" value="2.0" step="0.01"></label><label>Reference area (m²)<input id="imArea" type="number" value="1.2" step="0.01"></label><label>Air density (kg/m³)<input id="imRho" type="number" value="1.225" step="0.001"></label><label>Current speed (km/h)<input id="imSpeed" type="number" value="100"></label><label>Front aero share (%)<input id="imFrontAero" type="number" value="45"></label><label>Brake decel (g)<input id="imBrakeG" type="number" value="1.5" step="0.01"></label><label>CG height (m)<input id="imCg" type="number" value="0.30" step="0.01"></label><label>Wheelbase (m)<input id="imWheelbase" type="number" value="1.60" step="0.01"></label><label>Static front weight (%)<input id="imStaticFront" type="number" value="45"></label>
+   <label>Mass (kg)<input id="imMass" type="number" value="250"></label><label>Corner radius (m)<input id="imRadius" type="number" value="20"></label><label>Tyre μ<input id="imMu" type="number" value="1.5" step="0.01"></label><label>Downforce Coefficient C<sub>DF</sub><input id="imCdf" type="number" value="2.0" step="0.01"></label><label>Reference area (m²)<input id="imArea" type="number" value="1.2" step="0.01"></label><label>Air density (kg/m³)<input id="imRho" type="number" value="1.225" step="0.001"></label><label>Current speed (km/h)<input id="imSpeed" type="number" value="100"></label><label>Front aero share (%)<input id="imFrontAero" type="number" value="45"></label><label>Brake decel (g)<input id="imBrakeG" type="number" value="1.5" step="0.01"></label><label>CG height (m)<input id="imCg" type="number" value="0.30" step="0.01"></label><label>Wheelbase (m)<input id="imWheelbase" type="number" value="1.60" step="0.01"></label><label>Static front weight (%)<input id="imStaticFront" type="number" value="45"></label>
   </div>
   <div class="upgrade-actions"><button class="primary" id="calculateIntegrated">Run Vehicle Model</button></div>
   <div class="model-results"><div class="model-result"><span>Current downforce</span><strong id="imDownforce">—</strong></div><div class="model-result"><span>Aero-adjusted corner speed</span><strong id="imCornerSpeed">—</strong></div><div class="model-result"><span>Cornering lateral G</span><strong id="imCornerG">—</strong></div><div class="model-result"><span>Predicted front brake bias</span><strong id="imBrakeBias">—</strong></div></div>
@@ -63,16 +64,52 @@ function createUpgrades(){
  document.querySelector(".cards")?.after(root);
 }
 
-function applyTelemetry(t, source="LIVE"){
- if(!t)return;
- const telemetry={...t,speedKmh:Number(t.speedKmh??t.speed??0),rpm:Number(t.rpm??0),gear:Number(t.gear??1),throttlePercent:Number(t.throttlePercent??t.throttle??0),brakePercent:Number(t.brakePercent??t.brake??0),steeringDeg:Number(t.steeringDeg??t.steering??0),lateralG:Number(t.lateralG??0),longitudinalG:Number(t.longitudinalG??0)};
- raceState.vehicle.speedKmh=telemetry.speedKmh;raceState.vehicle.rpm=telemetry.rpm;raceState.vehicle.gear=telemetry.gear;raceState.vehicle.throttlePercent=telemetry.throttlePercent;raceState.vehicle.brakePercent=telemetry.brakePercent;
- window.raceTelemetry=telemetry; updateTelemetryUI(telemetry);
- document.getElementById("telemetrySourceBadge").textContent=source;
- document.getElementById("trackSource").textContent=source;
- const lat=telemetry.lat??telemetry.latitude,lon=telemetry.lon??telemetry.longitude;
- document.getElementById("trackPosition").textContent=Number.isFinite(Number(lat))&&Number.isFinite(Number(lon))?\`${Number(lat).toFixed(5)}, ${Number(lon).toFixed(5)}\`:"No GPS";
- document.getElementById("spatialStatus").textContent=Number.isFinite(Number(lat))&&Number.isFinite(Number(lon))?"GPS LIVE":"SIMULATED";
+function applyTelemetry(t, source = "LIVE") {
+ if (!t || typeof t !== "object") return;
+ const read = (...keys) => {
+  for (const key of keys) {
+   const raw = t[key];
+   if (raw !== undefined && raw !== null && String(raw).trim() !== "") {
+    const n = Number(raw); if (Number.isFinite(n)) return n;
+   }
+  }
+  return null;
+ };
+ const time = read("timeSeconds", "elapsedSeconds");
+ const sampleTime = time !== null && time >= 0 ? time : Math.max(0, Number(raceState.session.elapsedSeconds) || 0);
+ const telemetry = {
+  ...t, timeSeconds: sampleTime,
+  speedKmh: read("speedKmh", "speed_kmh", "speed") ?? 0,
+  rpm: read("rpm", "engineRpm") ?? 0,
+  gear: read("gear", "currentGear") ?? 1,
+  throttlePercent: read("throttlePercent", "throttle_percent", "throttle") ?? 0,
+  brakePercent: read("brakePercent", "brake_percent", "brake") ?? 0,
+  steeringDeg: read("steeringDeg", "steering_deg", "steering") ?? 0,
+  lateralG: read("lateralG", "lateral_g") ?? 0,
+  longitudinalG: read("longitudinalG", "longitudinal_g") ?? 0
+ };
+ raceState.vehicle.speedKmh = telemetry.speedKmh;
+ raceState.vehicle.rpm = telemetry.rpm;
+ raceState.vehicle.gear = telemetry.gear;
+ raceState.vehicle.throttlePercent = telemetry.throttlePercent;
+ raceState.vehicle.brakePercent = telemetry.brakePercent;
+ raceState.telemetry.current = telemetry;
+ const history = raceState.telemetry.history;
+ const values = { speed: telemetry.speedKmh, rpm: telemetry.rpm, throttle: telemetry.throttlePercent, brake: telemetry.brakePercent, gear: telemetry.gear, steering: telemetry.steeringDeg, lateralG: telemetry.lateralG, longitudinalG: telemetry.longitudinalG, engineTemp: read("engineTempC", "engineTemp"), coolantTemp: read("coolantTempC", "coolantTemp"), oilTemp: read("oilTempC", "oilTemp"), batteryVoltage: read("batteryVoltageV", "batteryVoltage"), batteryCurrent: read("batteryCurrentA", "batteryCurrent"), timestamps: sampleTime };
+ for (const [key, value] of Object.entries(values)) {
+  if (!Array.isArray(history[key])) history[key] = [];
+  history[key].push(value);
+  if (history[key].length > 50000) history[key].shift();
+ }
+ window.raceTelemetry = telemetry;
+ updateTelemetryUI(telemetry);
+ window.updateTelemetryCharts?.(telemetry, sampleTime);
+ show("telemetrySourceBadge", source);
+ show("trackSource", source);
+ const lat = telemetry.lat ?? telemetry.latitude, lon = telemetry.lon ?? telemetry.longitude;
+ const hasGps = lat !== null && lat !== undefined && lon !== null && lon !== undefined && Number.isFinite(Number(lat)) && Number.isFinite(Number(lon));
+ show("trackPosition", hasGps ? `${Number(lat).toFixed(5)}, ${Number(lon).toFixed(5)}` : "No GPS");
+ show("spatialStatus", hasGps ? "GPS LIVE" : "SIMULATED");
  updateTrack(telemetry);
 }
 
@@ -81,29 +118,102 @@ function updateTrack(t){
  const pts=[{x:170,y:360},{x:105,y:210},{x:230,y:95},{x:380,y:120},{x:500,y:125},{x:650,y:95},{x:760,y:250},{x:650,y:355},{x:470,y:355},{x:300,y:410}];
  const f=progress*(pts.length-1),i=Math.floor(f),r=f-i,a=pts[i]||pts[0],b=pts[Math.min(i+1,pts.length-1)];
  const x=a.x+(b.x-a.x)*r,y=a.y+(b.y-a.y)*r;
- document.getElementById("trackCar")?.setAttribute("transform",\`translate(${x-170},${y-360})\`);
- show("trackDistance",`${(progress*3).toFixed(2)} km\`);
+ document.getElementById("trackCar")?.setAttribute("transform",`translate(${x-170},${y-360})`);
+ show("trackDistance",`${(progress*3).toFixed(2)} km`);
  show("trackSector",progress<1/3?"S1":progress<2/3?"S2":"S3");
 }
 
-function connectWebSocket(){
- window.externalTelemetryActive=true;
- disconnectTelemetry(); const url=document.getElementById("telemetryWsUrl").value.trim();
- try{socket=new WebSocket(url);socket.onopen=()=>{show("telemetrySourceBadge","WEBSOCKET LIVE");show("spatialStatus","WAITING DATA")};socket.onmessage=e=>{try{applyTelemetry(JSON.parse(e.data),"WEBSOCKET LIVE")}catch{}};socket.onclose=()=>show("telemetrySourceBadge","WEBSOCKET OFFLINE");socket.onerror=()=>show("telemetrySourceBadge","WEBSOCKET ERROR")}catch{show("telemetrySourceBadge","INVALID URL")}
+function connectWebSocket() {
+ disconnectTelemetry();
+ const rawUrl = document.getElementById("telemetryWsUrl").value.trim();
+ let url;
+ try { url = new URL(rawUrl); } catch { show("telemetrySourceBadge", "INVALID URL"); return; }
+ if (!["ws:", "wss:"].includes(url.protocol)) { show("telemetrySourceBadge", "USE WS OR WSS"); return; }
+ window.externalTelemetryActive = true;
+ try {
+  socket = new WebSocket(url.href);
+  const activeSocket = socket;
+  activeSocket.onopen = () => show("telemetrySourceBadge", "WEBSOCKET LIVE");
+  activeSocket.onmessage = event => {
+   try { const payload = JSON.parse(event.data); if (payload && typeof payload === "object") applyTelemetry(payload, "WEBSOCKET LIVE"); }
+   catch { show("telemetrySourceBadge", "INVALID LIVE MESSAGE"); }
+  };
+  activeSocket.onclose = () => {
+   if (socket === activeSocket) show("telemetrySourceBadge", "WEBSOCKET OFFLINE");
+   // Keep demo generation disabled; never silently overwrite a failed live source with synthetic data.
+  };
+  activeSocket.onerror = () => show("telemetrySourceBadge", "WEBSOCKET ERROR");
+ } catch {
+  window.externalTelemetryActive = false; socket = null;
+  show("telemetrySourceBadge", "WEBSOCKET CONNECTION FAILED");
+ }
 }
+
 function disconnectTelemetry(){if(socket){socket.close();socket=null}if(playbackTimer){clearInterval(playbackTimer);playbackTimer=null}window.externalTelemetryActive=false}
-function parseCsv(text){const lines=text.trim().split(/\\r?\\n/).filter(Boolean);if(lines.length<2)return[];const headers=lines[0].split(",").map(x=>x.trim());return lines.slice(1).map(line=>{const values=line.split(",");const row={};headers.forEach((h,i)=>row[h]=values[i]?.trim());return row})}
-function startCsv(file){window.externalTelemetryActive=true;const reader=new FileReader();reader.onload=()=>{csvRows=parseCsv(reader.result);csvIndex=0;disconnectTelemetry();playbackTimer=setInterval(()=>{if(csvIndex>=csvRows.length){clearInterval(playbackTimer);playbackTimer=null;return}applyTelemetry(csvRows[csvIndex++],"CSV REPLAY")},200)};reader.readAsText(file)}
+function startCsv(file) {
+ disconnectTelemetry();
+ window.externalTelemetryActive = true;
+ const reader = new FileReader();
+ reader.onload = () => {
+  try {
+   csvRows = parseCsv(String(reader.result ?? ""));
+   if (!csvRows.length) throw new Error("CSV needs a header row and at least one data row.");
+   csvIndex = 0;
+   show("telemetrySourceBadge", "CSV REPLAY READY");
+   playbackTimer = setInterval(() => {
+    if (csvIndex >= csvRows.length) {
+     clearInterval(playbackTimer); playbackTimer = null;
+     show("telemetrySourceBadge", "CSV REPLAY COMPLETE");
+     return;
+    }
+    const row = csvRows[csvIndex++];
+    const normalized = new Map(Object.entries(row).map(([key, value]) => [key.toLowerCase().replace(/[^a-z0-9]/g, ""), value]));
+    const read = (...keys) => {
+     for (const key of keys) {
+      const raw = normalized.get(key.toLowerCase().replace(/[^a-z0-9]/g, ""));
+      if (raw !== undefined && String(raw).trim() !== "") {
+       const n = Number(raw); if (Number.isFinite(n)) return n;
+      }
+     }
+     return null;
+    };
+    let speed = read("speedKmh", "speed_kmh", "speed", "vehicleSpeed", "velocity");
+    const speedMs = read("speedMs", "speed_m_s", "velocityMs");
+    if (speed === null && speedMs !== null) speed = speedMs * 3.6;
+    if (speed === null || speed < 0) { show("telemetrySourceBadge", "CSV ROW SKIPPED · INVALID SPEED"); return; }
+    const timestamp = read("timeSeconds", "elapsedSeconds", "time", "timestamp");
+    applyTelemetry({
+     speedKmh: speed,
+     rpm: read("rpm", "engineRpm") ?? 0,
+     gear: read("gear", "currentGear") ?? 1,
+     throttlePercent: read("throttlePercent", "throttle") ?? 0,
+     brakePercent: read("brakePercent", "brake") ?? 0,
+     steeringDeg: read("steeringDeg", "steering") ?? 0,
+     lateralG: read("lateralG", "latG") ?? 0,
+     longitudinalG: read("longitudinalG", "longG") ?? 0,
+     timeSeconds: timestamp !== null && timestamp >= 0 ? timestamp : csvIndex * 0.2,
+     lat: read("lat", "latitude"), lon: read("lon", "longitude")
+    }, "CSV REPLAY");
+   }, 200);
+  } catch (error) {
+   window.externalTelemetryActive = false;
+   show("telemetrySourceBadge", "CSV ERROR");
+   show("trackSource", error.message || "Could not read CSV");
+  }
+ };
+ reader.onerror = () => { window.externalTelemetryActive = false; show("telemetrySourceBadge", "CSV READ FAILED"); };
+ reader.readAsText(file);
+}
 
 function integratedModel(){
- const m=num("imMass"),r=num("imRadius"),mu=num("imMu"),cl=num("imCl"),A=num("imArea"),rho=num("imRho"),speed=num("imSpeed"),frontAero=num("imFrontAero"),decel=num("imBrakeG"),h=num("imCg"),L=num("imWheelbase"),frontStatic=num("imStaticFront");
+ const m=num("imMass"),r=num("imRadius"),mu=num("imMu"),cl=num("imCdf"),A=num("imArea"),rho=num("imRho"),speed=num("imSpeed"),frontAero=num("imFrontAero"),decel=num("imBrakeG"),h=num("imCg"),L=num("imWheelbase"),frontStatic=num("imStaticFront");
  if([m,r,mu,cl,A,rho,speed,frontAero,decel,h,L,frontStatic].some(x=>!Number.isFinite(x)||x<=0)||frontAero>100||frontStatic>100){show("imDownforce","Check inputs");return}
  const g=9.81,v=speed/3.6,k=.5*rho*cl*A,df=k*v*v,den=m-mu*r*k;
  const cornerV=den>0?Math.sqrt(mu*r*m*g/den):NaN;
  const cornerG=(cornerV*cornerV/r)/g;
  const frontDf=df*frontAero/100,transfer=m*decel*g*h/L;
  const frontBrake=(m*g*frontStatic/100+frontDf+transfer)/(m*g+df)*100;
- show("imDownforce",\`${df.toFixed(0)} N\`);show("imCornerSpeed",Number.isFinite(cornerV)?\`${(cornerV*3.6).toFixed(1)} km/h\`:"Aero limit");show("imCornerG",Number.isFinite(cornerG)?\`${cornerG.toFixed(2)} g\`:"—");show("imBrakeBias",\`${Math.min(100,Math.max(0,frontBrake)).toFixed(1)}% F / ${(100-Math.min(100,Math.max(0,frontBrake))).toFixed(1)}% R\`);
+ show("imDownforce",`${df.toFixed(0)} N`);show("imCornerSpeed",Number.isFinite(cornerV)?`${(cornerV*3.6).toFixed(1)} km/h`:"Aero limit");show("imCornerG",Number.isFinite(cornerG)?`${cornerG.toFixed(2)} g`:"—");show("imBrakeBias",`${Math.min(100,Math.max(0,frontBrake)).toFixed(1)}% F / ${(100-Math.min(100,Math.max(0,frontBrake))).toFixed(1)}% R`);
 }
 
 function captureSetup(){
@@ -111,8 +221,8 @@ function captureSetup(){
 }
 function getSetups(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]")}catch{return[]}}
 function saveSetup(){const list=getSetups();list.push(captureSetup());localStorage.setItem(STORAGE_KEY,JSON.stringify(list.slice(-10)));renderSetups()}
-function renderSetups(){const list=getSetups();const el=document.getElementById("snapshotList");if(!el)return;el.innerHTML=list.length?list.map((s,i)=>\`<div class="snapshot"><span>Setup ${i+1}<br><small>${new Date(s.timestamp).toLocaleString()}</small></span><strong>${Object.keys(s.values).length} parameters</strong></div>\`).join(""):"<div class='snapshot'><small>No saved setups yet.</small></div>"}
-function compareSetups(){const list=getSetups();if(list.length<2){show("setupComparison","Save at least two setups to compare.");return}const a=list.at(-2).values,b=list.at(-1).values;const keys=[...new Set([...Object.keys(a),...Object.keys(b)])];const changed=keys.filter(k=>a[k]!==b[k]);show("setupComparison",changed.length?\`Last two setups differ in: ${changed.join(", ")}\`:"The last two setups are identical.")}
+function renderSetups(){const list=getSetups();const el=document.getElementById("snapshotList");if(!el)return;el.innerHTML=list.length?list.map((s,i)=>`<div class="snapshot"><span>Setup ${i+1}<br><small>${new Date(s.timestamp).toLocaleString()}</small></span><strong>${Object.keys(s.values).length} parameters</strong></div>`).join(""):"<div class='snapshot'><small>No saved setups yet.</small></div>"}
+function compareSetups(){const list=getSetups();if(list.length<2){show("setupComparison","Save at least two setups to compare.");return}const a=list.at(-2).values,b=list.at(-1).values;const keys=[...new Set([...Object.keys(a),...Object.keys(b)])];const changed=keys.filter(k=>a[k]!==b[k]);show("setupComparison",changed.length?`Last two setups differ in: ${changed.join(", ")}`:"The last two setups are identical.")}
 function exportJson(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
 
 document.addEventListener("DOMContentLoaded",()=>{
@@ -124,8 +234,20 @@ document.addEventListener("DOMContentLoaded",()=>{
  document.getElementById("saveSetup").onclick=saveSetup;
  document.getElementById("compareSetups").onclick=compareSetups;
  document.getElementById("exportSetups").onclick=()=>exportJson(getSetups(),"race-engineer-setups.json");
- document.getElementById("exportTelemetry").onclick=()=>exportJson({exportedAt:new Date().toISOString(),vehicle:raceState.vehicle,lap:raceState.lap,telemetry:window.raceTelemetry||null},"race-engineer-session.json");
+ document.getElementById("exportTelemetry").onclick=()=>exportJson({exportedAt:new Date().toISOString(),vehicle:raceState.vehicle,lap:raceState.lap,telemetry:{current:raceState.telemetry.current,history:raceState.telemetry.history}},"race-engineer-session.json");
  document.getElementById("clearSetups").onclick=()=>{localStorage.removeItem(STORAGE_KEY);renderSetups();show("setupComparison","Saved setups cleared.")};
  document.getElementById("telemetryWsUrl").disabled=true;document.getElementById("telemetryCsv").disabled=true;
- setInterval(()=>{if(!socket&&document.getElementById("telemetrySource")?.value==="demo"&&window.raceTelemetry)applyTelemetry(window.raceTelemetry,"DEMO SIMULATION")},500);
+ setInterval(() => {
+  if (socket || document.getElementById("telemetrySource")?.value !== "demo" || !window.raceTelemetry) return;
+  // Demo telemetry is already recorded by generateTelemetry(); update only the
+  // track/source display here so a single sample is never appended twice.
+  const telemetry = window.raceTelemetry;
+  show("telemetrySourceBadge", "DEMO SIMULATION");
+  show("trackSource", "DEMO SIMULATION");
+  const lat = telemetry.lat ?? telemetry.latitude, lon = telemetry.lon ?? telemetry.longitude;
+  const hasGps = lat !== null && lat !== undefined && lon !== null && lon !== undefined && Number.isFinite(Number(lat)) && Number.isFinite(Number(lon));
+  show("trackPosition", hasGps ? `${Number(lat).toFixed(5)}, ${Number(lon).toFixed(5)}` : "No GPS");
+  show("spatialStatus", hasGps ? "GPS LIVE" : "SIMULATED");
+  updateTrack(telemetry);
+}, 500);
 });

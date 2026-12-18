@@ -82,7 +82,6 @@ function updateDashboard() {
     const rpm = readNumber("rpm");
     const throttle = readNumber("throttle");
     const brake = readNumber("brake");
-    const sessionSeconds = readNumber("sessionTimer");
     phase2State.maxSpeed = Math.max(phase2State.maxSpeed, speed);
     phase2State.maxRpm = Math.max(phase2State.maxRpm, rpm);
     phase2State.throttleTotal += throttle;
@@ -93,9 +92,6 @@ function updateDashboard() {
     document.getElementById("sessionPeakRpm").textContent = `${Math.round(phase2State.maxRpm)} RPM`;
     document.getElementById("sessionAverageThrottle").textContent = `${Math.round(phase2State.throttleTotal / phase2State.samples)}%`;
     document.getElementById("sessionBrakingEvents").textContent = String(phase2State.brakingEvents);
-    const seconds = Math.floor(sessionSeconds);
-    const sector = (seconds % 60) < 20 ? 1 : (seconds % 60) < 40 ? 2 : 3;
-    document.getElementById("currentSector").textContent = `Sector ${sector}`;
 }
 
 function resetSession() {

@@ -105,11 +105,11 @@ button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
 @media (max-width:700px) { .rulebook-heading { flex-direction:column; } .rulebook-controls { grid-template-columns:1fr; } }
 
 
-.main-tabs { display:flex; gap:8px; margin:0 0 22px; padding:8px; background:#0d1116; border:1px solid var(--border); border-radius:10px; }
+.main-tabs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; padding:8px; background:#0d1116; border:1px solid var(--border); border-radius:10px; }
 .main-tab { margin:0; padding:11px 18px; background:transparent; border:1px solid transparent; border-radius:7px; color:var(--muted); font-size:13px; }
 .main-tab:hover { background:#1b222b; color:var(--text); transform:none; }
 .main-tab.active { background:var(--accent); border-color:var(--accent); color:#fff; }
-@media (max-width:700px) { .main-tabs { width:100%; } .main-tab { flex:1; } }
+@media (max-width:700px) { .main-tabs { width:100%; flex-wrap:wrap; } .main-tab { flex:1 1 135px; min-width:0; padding:10px 9px; } .cards { grid-template-columns:repeat(auto-fit,minmax(min(100%,125px),1fr)); } }
 
 
 .all-tools-section { margin:0 0 24px; background:linear-gradient(145deg,#171d25,#10151b); border:1px solid var(--border); border-radius:14px; padding:clamp(18px,3vw,28px); }

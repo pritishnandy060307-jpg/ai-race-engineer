@@ -107,6 +107,7 @@ function init() {
     const section = $("aeroLabSection");
     if (!tab || !section) return;
     tab.addEventListener("click", () => {
+        window.setMainView?.("aero");
         section.hidden = false;
         section.scrollIntoView({ behavior: "smooth", block: "start" });
     });

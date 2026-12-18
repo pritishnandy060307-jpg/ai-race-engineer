@@ -1,56 +1,22 @@
 const RULEBOOKS = [
-  {
-    id:"fs", series:"Formula Student", title:"Formula Student UK 2026 Rules",
-    version:"2026 • V1.0", description:"IMechE Formula Student UK rules covering administration, technical requirements, EV systems, inspections, static events and dynamic events.",
-    tags:["T1–T14","EV","Aero","Scrutineering","Dynamic"],
-    url:"https://www.imeche.org/docs/default-source/1-oscar/formula-student/2026/rules/fsuk-2026-rules---v1-09e21118e54216d0c8310ff0100d05193.pdf?sfvrsn=2",
-    official:"https://www.imeche.org/events/formula-student"
-  },
-  {
-    id:"f1", series:"Formula 1", title:"FIA Formula 1 Regulations",
-    version:"2026 • Live FIA hub", description:"Use the FIA Formula One regulation hub for the current 2026 General, Sporting, Technical, Financial and Operational sections. Revisions can change during the season.",
-    tags:["Sporting","Technical","2026","FIA"],
-    url:"https://www.fia.com/regulation/category/110",
-    official:"https://www.fia.com/regulation/category/110"
-  },
-  {
-    id:"nascar", series:"NASCAR", title:"NASCAR 2026 Competition & Technical Rules",
-    version:"2026 • NASCAR Cup / National Series", description:"NASCAR competition and technical rules, including 2026 technical updates and series procedures. The official NASCAR source should be checked for the latest revision and applicable series package.",
-    tags:["Stock Car","Cup","Technical","Sporting"],
-    url:"https://www.nascar.com/news-media/2025/11/14/nascar-2026-rule-book-technical-updates/",
-    official:"https://www.nascar.com/"
-  },
-  {
-    id:"indycar", series:"INDYCAR", title:"NTT INDYCAR SERIES Rulebook",
-    version:"2026 • Rulebook", description:"Official 2026 NTT INDYCAR SERIES Rulebook covering sporting, technical, safety, aero, powertrain and event regulations.",
-    tags:["Open Wheel","Technical","Aero","Hybrid"],
-    url:"https://epaddock.indycar.com/docs/default-source/rules-regulations-and-policies/2026-indycar-rulebook.pdf?sfvrsn=56785b60_42",
-    official:"https://www.indycar.com/Fan-Info/INDYCAR-101"
-  },
-  {
-    id:"daytona", series:"Daytona", title:"Daytona International Speedway",
-    version:"2026 • Daytona / Superspeedway", description:"Daytona-specific reference for the 2.5-mile superspeedway, including official NASCAR event information and current Daytona Cup rules-package updates.",
-    tags:["2.5 mi","Superspeedway","NASCAR","Aero Package"],
-    url:"https://www.nascar.com/news-media/2026/07/15/nascar-announces-rule-changes-for-summer-cup-race-at-daytona/",
-    official:"https://www.nascar.com/nascar-tracks/daytona-international-speedway/"
-  },
-  {
-    id:"fe", series:"Formula E", title:"FIA Formula E Regulations",
-    version:"2026–2027 • Season 13", description:"Current FIA Formula E regulation hub, including Sporting Regulations and Technical Regulations for the 2026–2027 season.",
-    tags:["Sporting","Technical","2026–27","FIA"],
-    url:"https://www.fia.com/regulation/category/109",
-    official:"https://www.fia.com/regulation/category/109"
-  }
+  {id:"fs",series:"Formula Student UK",title:"Formula Student UK 2027 Rules",version:"2027 • Official event hub",description:"2027 Formula Student UK regulations and supplementary event information. The 2027 ruleset was announced on 16 December 2026; use the event hub for the current downloadable revision.",tags:["T1–T14","EV","Aero","Scrutineering","Dynamic","2027"],url:"https://www.imeche.org/events/formula-student",official:"https://www.imeche.org/news/news-article/formula-student-2027-is-now-more-closely-aligned-with-european-competitions"},
+  {id:"fsg",series:"Formula Student Germany",title:"Formula Student Germany 2027 Rules",version:"2027 • V1.1 · 25 Nov 2026",description:"Official Formula Student Germany 2027 rules and event documents. The organiser's rule page may require a team login; check subsequent revisions and event bulletins before design freeze.",tags:["EV","CV","Aero","Scrutineering","Dynamic","2027","V1.1"],url:"https://www.formulastudent.de/fsg/rules/tid/405",official:"https://www.formulastudent.de/fsg/rules"},
+  {id:"f1",series:"Formula 1",title:"FIA Formula 1 Regulations",version:"2027 • Latest sections issued 10 Dec 2026",description:"Official FIA Formula One regulatory hub. Current 2027 Sections A–F are listed here; Section C (Technical) is Issue 05. Use the FIA hub to check the latest section and revision.",tags:["Sporting","Technical","2027","FIA"],url:"https://www.fia.com/regulation/category/110",official:"https://www.fia.com/regulation/category/110"},
+  {id:"nascar",series:"NASCAR",title:"NASCAR Competition & Technical Information",version:"Official series hub • verify current event package",description:"NASCAR's official news and competition-information hub. Series-specific rulebooks and technical bulletins may be distributed through competitor channels; verify the applicable season, series and event package with officials.",tags:["Stock Car","Cup","Technical","Sporting","Competition"],url:"https://www.nascar.com/news-media/",official:"https://www.nascar.com/"},
+  {id:"indycar",series:"INDYCAR",title:"NTT INDYCAR SERIES Rulebook (2026 archive)",version:"2026 • Archive; verify 2027 release",description:"Official 2026 NTT INDYCAR SERIES Rulebook archive. Do not treat this as the 2027 rulebook; check INDYCAR's current competitor publications for amendments and the next season's release.",tags:["Open Wheel","Technical","Aero","Hybrid","Archive"],url:"https://epaddock.indycar.com/docs/default-source/rules-regulations-and-policies/2026-indycar-rulebook.pdf?sfvrsn=56785b60_42",official:"https://www.indycar.com/Fan-Info/INDYCAR-101"},
+  {id:"daytona",series:"Daytona",title:"Daytona International Speedway — Venue Reference",version:"Venue information • not a rulebook",description:"Official track and event reference for Daytona International Speedway. This is a venue page, not a competition rulebook; check NASCAR's applicable series/event technical package separately.",tags:["2.5 mi","Superspeedway","NASCAR","Venue"],url:"https://www.nascar.com/nascar-tracks/daytona-international-speedway/",official:"https://www.nascar.com/"},
+  {id:"fe",series:"Formula E",title:"FIA Formula E Regulations",version:"2026–2027 • Season 13 · Technical V5 published 13 Dec 2026",description:"Official FIA Formula E regulatory hub. The latest listed 2026–2027 Technical Regulations are Version 5, published 13 December 2026; use the hub for sporting and technical revisions.",tags:["Sporting","Technical","2026–27","FIA","V5"],url:"https://www.fia.com/regulation/category/109",official:"https://www.fia.com/regulation/category/109"}
 ];
 
 
 const TOOLBOX = [
-  {category:"Vehicle Dynamics", icon:"🚗", tools:[["Power-to-Weight","Compare power against vehicle mass.","powerToWeightSection"],["Acceleration","Estimate longitudinal acceleration from power, drag and rolling resistance.","accelerationSection"],["Lap Time","Estimate lap time from track length and average speed.","lapTimeSection"],["Lap Delta","Compare current and reference lap times.","lapDeltaSection"],["Weight Transfer","Analyze longitudinal/lateral load transfer.","weightTransferSection"],["Cornering Speed","Estimate theoretical cornering speed from radius and tyre friction.","corneringSpeedSection"],["Lateral G","Calculate lateral acceleration from speed and radius.","lateralGSection"]]} ,
-  {category:"Aerodynamics & CFD", icon:"🌬️", tools:[["Downforce","Calculate aerodynamic downforce and dynamic pressure.","downforceSection"],["Inflation Layer","Estimate first-layer height, boundary-layer thickness and growth ratio.","inflationLayerSection"],["Inlet Turbulence","Calculate k, ω, ε and turbulent viscosity from inlet conditions.","inletTurbulenceSection"],["Particle Settling","Estimate terminal settling velocity with drag correction.","particleSettlingSection"],["Humidity","Calculate humidity quantities from temperature, pressure and RH.","humiditySection"]]} ,
-  {category:"Brakes & Tyres", icon:"🛞", tools:[["Brake Bias","Estimate front/rear braking-force distribution and load transfer.","brakeBiasSection"],["Stopping Distance","Calculate reaction, braking and total stopping distance.","stoppingDistanceSection"],["Tyre Temperature","Analyze inside/middle/outside tread temperature balance.","tyreTemperatureSection"]]} ,
-  {category:"Suspension", icon:"🔩", tools:[["Spring Rate","Calculate effective wheel rate from spring rate and motion ratio.","springRateSection"],["Wheel Rate","Calculate wheel rate from spring rate and motion ratio.","wheelRateSection"],["Ride Frequency","Estimate suspension natural frequency.","rideFrequencySection"],["Damper","Estimate critical and target damping coefficients.","damperSection"],["Roll Stiffness","Estimate axle and total roll stiffness.","rollStiffnessSection"],["CG Height","Estimate CG height from measured load transfer.","cgHeightSection"]]} ,
-  {category:"Powertrain", icon:"⚙️", tools:[["Gear Ratio","Calculate wheel RPM and theoretical vehicle speed.","gearRatioSection"],["Fuel Consumption","Estimate fuel per lap, session use and remaining fuel.","fuelConsumptionSection"]]} ,
-  {category:"Telemetry & Race Analysis", icon:"📡", tools:[["Speed Telemetry","View the speed trace from the active session.","speedTelemetry"],["Lap Comparison","Compare current lap, best lap and delta.","lapComparisonPanel"],["Performance Analysis","Review completed laps, average, fastest lap and consistency.","performanceAnalysis"],["Race Insights","Live rule-based interpretation of vehicle telemetry.","raceInsights"],["AI Race Engineer","Receive telemetry-based engineering guidance.","aiRaceEngineerPanel"]]}
+  {category:"Vehicle Dynamics",icon:"🚗",tools:[["Power-to-Weight","Compare power against vehicle mass.","powerToWeightSection"],["Acceleration","Estimate acceleration from power, drag and rolling resistance.","accelerationSection"],["Lap Time","Estimate lap time from track length and average speed.","lapTimeSection"],["Lap Delta","Compare current and reference lap times.","lapDeltaSection"],["Weight Transfer","Analyze longitudinal and lateral load transfer.","weightTransferSection"],["Cornering Speed","Estimate theoretical cornering speed from radius and tyre friction.","corneringSpeedSection"],["Lateral G","Calculate lateral acceleration from speed and radius.","lateralGSection"]]},
+  {category:"Aerodynamics",icon:"🌬️",tools:[["Downforce","Calculate aerodynamic downforce and dynamic pressure.","downforceSection"],["Inflation Layer","Estimate first-layer height, boundary-layer thickness and growth ratio.","inflationLayerSection"],["Inlet Turbulence","Calculate k, ω, ε and turbulent viscosity from inlet conditions.","inletTurbulenceSection"]]},
+  {category:"Fluid & CFD",icon:"💧",tools:[["Particle Settling","Estimate terminal settling velocity with drag correction.","particleSettlingSection"],["Humidity","Calculate humidity ratio, vapour mass fraction and absolute humidity.","humiditySection"]]},
+  {category:"Brakes & Tyres",icon:"🛞",tools:[["Brake Bias","Estimate front/rear braking-force distribution and load transfer.","brakeBiasSection"],["Stopping Distance","Calculate reaction, braking and total stopping distance.","stoppingDistanceSection"],["Tyre Load Transfer","Estimate front/rear lateral wheel loads using roll-stiffness distribution.","tyreLoadTransferSection"],["Tyre Temperature","Analyze inside/middle/outside tread temperature balance.","tyreTemperatureSection"]]},
+  {category:"Suspension",icon:"🔩",tools:[["Spring Rate","Calculate wheel rate from spring rate and motion ratio.","springRateSection"],["Wheel Rate","Calculate wheel rate from spring rate and motion ratio.","wheelRateSection"],["Ride Frequency","Estimate suspension natural frequency.","rideFrequencySection"],["Damper","Estimate critical and target damping coefficients.","damperSection"],["Roll Stiffness","Estimate axle and total roll stiffness.","rollStiffnessSection"],["CG Height","Estimate CG height from measured load transfer.","cgHeightSection"],["Weight Distribution","Convert static front/rear weight distribution into axle loads.","weightDistributionSection"]]},
+  {category:"Powertrain",icon:"⚙️",tools:[["Gear Ratio","Calculate wheel RPM and theoretical vehicle speed.","gearRatioSection"],["Fuel Consumption","Estimate fuel per lap, session use and remaining fuel.","fuelConsumptionSection"]]},
+  {category:"Telemetry & Race Analysis",icon:"📡",tools:[["Speed Telemetry","View the speed trace from the active session.","speedTelemetry"],["Lap Comparison","Compare current lap, best lap and delta.","lapComparisonPanel"],["Performance Analysis","Review completed laps, average, fastest lap and consistency.","performanceAnalysis"],["Race Insights","Live rule-based interpretation of vehicle telemetry.","raceInsights"],["AI Race Engineer","Receive telemetry-based engineering guidance.","aiRaceEngineerPanel"]]}
 ];
 let activeToolCategory = "All";
 
@@ -61,6 +27,7 @@ let activeToolCategory = "All";
  */
 const RULEBOOK_TOPIC_INDEX = {
   fs: ["brake","brakes","braking","brake pedal","brake system","brake test","master cylinder","caliper","rotor","disc","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","accumulator","battery","tractive system","electrical","ev","scrutineering","chassis","frame","cockpit","driver","safety","rain","noise","powertrain","motor","shutdown","insulation","ground clearance","cost","design","endurance","skidpad","autocross","efficiency"],
+  fsg: ["brake","brakes","braking","brake pedal","brake system","master cylinder","caliper","rotor","disc","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","accumulator","battery","tractive system","electrical","ev","scrutineering","chassis","frame","cockpit","driver","safety","powertrain","motor","shutdown","ground clearance","design","endurance","skidpad","autocross"],
   f1: ["brake","brakes","braking","brake system","brake-by-wire","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","drag","floor","wing","power unit","engine","ers","energy recovery","fuel","safety","crash","halo","cockpit","sporting","technical","parc ferme","pit lane","penalty","qualifying"],
   nascar: ["brake","brakes","braking","brake system","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","engine","powertrain","safety","roll cage","stock car","competition","technical","pit road","inspection"],
   indycar: ["brake","brakes","braking","brake system","suspension","steering","tyre","tire","wheel","aerodynamics","aero","downforce","engine","hybrid","powertrain","safety","chassis","cockpit","technical","sporting","pit lane"],
@@ -165,7 +132,7 @@ function setMainView(view) {
   const cards = document.querySelector(".cards");
   const sessionControls = document.querySelector(".session-controls");
   const toolNavigation = document.querySelector("#toolNavigation");
-  const mainContent = document.querySelectorAll(".cards, .telemetry-section, .calculator-section, .status, .timer, #sessionButton, .session-controls, .engineering-upgrades, .tool-category-title, #paddockNewsSection");
+  const mainContent = document.querySelectorAll(".cards, .telemetry-section, .calculator-section, .status, .timer, #sessionButton, .session-controls, .engineering-upgrades, .tool-category-title, #paddockNewsSection, #aeroLabSection, #telemetryImportPanel");
 
   mainContent.forEach(el => { el.hidden = true; });
   document.querySelectorAll(".engineering-upgrades > .upgrade-panel").forEach(el => { el.hidden = true; });
@@ -177,6 +144,7 @@ function setMainView(view) {
   if (view === "dashboard") {
     if (cards) cards.hidden = false;
     if (sessionControls) sessionControls.hidden = false;
+    document.getElementById("phase2Dashboard")?.removeAttribute("hidden");
   }
 
   if (view === "setup") {
@@ -211,6 +179,16 @@ function setMainView(view) {
     if (rulebook) rulebook.hidden = false;
   }
 
+  if (view === "import") {
+    const panel = document.getElementById("telemetryImportPanel");
+    if (panel) { panel.hidden = false; panel.scrollIntoView({behavior:"smooth",block:"start"}); }
+  }
+
+  if (view === "aero") {
+    const section = document.getElementById("aeroLabSection");
+    if (section) { section.hidden = false; section.scrollIntoView({behavior:"smooth",block:"start"}); }
+  }
+
   if (view === "paddock") {
     if (paddock) paddock.hidden = false;
     window.initPaddockNews?.();
@@ -235,6 +213,8 @@ function showEngineeringTool(target) {
   section.hidden = false;
   section.scrollIntoView({behavior:"smooth", block:"start"});
 }
+
+window.setMainView = setMainView;
 
 document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("rulebookSection")?.setAttribute("hidden", "");

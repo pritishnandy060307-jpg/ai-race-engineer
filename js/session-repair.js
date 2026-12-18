@@ -30,6 +30,7 @@ function startSession() {
 
     telemetryTimer = setInterval(() => {
         if (!raceState.session.active) return;
+        if (window.externalTelemetryActive) return;
         const telemetry = generateTelemetry(raceState.session.elapsedSeconds);
         raceState.telemetry.current = telemetry;
         window.raceTelemetry = telemetry;

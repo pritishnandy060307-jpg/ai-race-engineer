@@ -12,7 +12,7 @@ if (dashboard && !document.querySelector('#phase2Details')) {
     details.id = 'phase2Details';
     details.className = 'phase2-details';
     details.innerHTML = `
-        <div class="phase2-panel" aria-label="Sector information"><h2>Sector Information</h2><div class="phase2-grid"><div><span>Current Sector</span><strong id="currentSector">S1</strong></div><div><span>Sector Time</span><strong id="sectorTime">00:00.000</strong></div><div><span>Sector Status</span><strong id="sectorStatus">READY</strong></div></div></div>
+        <div class="phase2-panel" aria-label="Sector information"><h2>Sector Information</h2><div class="phase2-grid"><div><span>Current Sector</span><strong id="phase2DetailsCurrentSector">S1</strong></div><div><span>Sector Time</span><strong id="sectorTime">00:00.000</strong></div><div><span>Sector Status</span><strong id="sectorStatus">READY</strong></div></div></div>
         <div class="phase2-panel" aria-label="Driver information"><h2>Driver Information</h2><div class="phase2-grid"><div><span>Driver</span><strong id="driverName">Demo Driver</strong></div><div><span>Driving Mode</span><strong id="drivingMode">Simulation</strong></div><div><span>Session State</span><strong id="driverSessionState">OFFLINE</strong></div></div></div>
         <div class="phase2-panel" aria-label="Vehicle information"><h2>Vehicle Information</h2><div class="phase2-grid"><div><span>Vehicle</span><strong id="vehicleName">Demo Race Car</strong></div><div><span>Mass</span><strong id="vehicleMass">Not set</strong></div><div><span>Wheelbase</span><strong id="vehicleWheelbase">Not set</strong></div></div></div>
         <div class="phase2-panel" aria-label="Session summary"><h2>Session Summary</h2><div class="phase2-grid"><div><span>Session Duration</span><strong id="summaryDuration">00:00:00</strong></div><div><span>Peak Speed</span><strong id="summaryPeakSpeed">0 km/h</strong></div><div><span>Peak RPM</span><strong id="summaryPeakRpm">0</strong></div></div><button id="resetDashboardButton" type="button">Reset Dashboard</button></div>`;
@@ -28,7 +28,7 @@ function updatePhase2() {
     const sector = Math.min(3, Math.floor(elapsed / 20) + 1);
     peak.speed = Math.max(peak.speed, raceState.vehicle.speedKmh || 0);
     peak.rpm = Math.max(peak.rpm, raceState.vehicle.rpm || 0);
-    text('currentSector', `S${sector}`);
+    text('phase2DetailsCurrentSector', `S${sector}`);
     text('sectorTime', formatSectorTime(elapsed % 20));
     text('sectorStatus', raceState.session.active ? 'LIVE' : 'READY');
     text('driverSessionState', raceState.session.active ? 'ACTIVE' : 'OFFLINE');
@@ -43,7 +43,7 @@ function updatePhase2() {
 function resetDashboard() {
     peak.speed = 0;
     peak.rpm = 0;
-    text('currentSector', 'S1');
+    text('phase2DetailsCurrentSector', 'S1');
     text('sectorTime', '00:00.000');
     text('sectorStatus', raceState.session.active ? 'LIVE' : 'READY');
     text('summaryDuration', '00:00:00');
