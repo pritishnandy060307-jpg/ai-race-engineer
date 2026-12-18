@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T22:03:15.797Z",
+  "lastUpdated": "2026-12-18T05:20:45.401Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,16 @@
     }
   ],
   "items": [
+    {
+      "id": "4ab22d4c887481",
+      "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
+      "summary": "The Super Formula grid is set to feature a capacity 26 cars next season as Toyota has confirmed an expanded 15-car stable for the upcoming campaign. Following the news of Honda’s 11-car lineup on Tuesday, Toyota officialised its team and driver line-ups, including the arrival of newcomer Victor Martins at Team Impul. Martins will be taking on a double programme across Super Formula and ... Keep reading",
+      "link": "https://www.autosport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883578/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YE9E5LqY/s6/start-action.jpg",
+      "source": "Autosport",
+      "category": "General Motorsport",
+      "publishedAt": "2026-12-18T03:37:26.000Z"
+    },
     {
       "id": "51df8dfc8104cd",
       "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
@@ -912,16 +922,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-12T11:40:02.000Z"
-    },
-    {
-      "id": "eefafac1d6b362",
-      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
-      "summary": "McLaren has lost its bid to overturn Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, meaning Red Bull retains third place in the 2026 Formula 1 constructors' championship. The Woking-based team submitted footage from Norris's 360-degree onboard camera as new evidence, but the stewards ruled that, while new and relevant, it was neither significant nor unavailable at the time of ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-12T09:03:53.000Z"
     }
   ]
 }
