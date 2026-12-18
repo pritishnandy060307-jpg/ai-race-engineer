@@ -10,6 +10,11 @@ function out(id, text) {
     if (el) el.textContent = text;
 }
 
+function formatWheelRate(value) {
+    // Avoid binary-float tie drift for positive engineering values (e.g. 78.125 -> 78.13).
+    return (Math.round((value + 1e-9) * 100) / 100).toFixed(2);
+}
+
 function addSuspensionSection(section) {
     section.className = "calculator-section";
     document.querySelector("main")?.appendChild(section);
@@ -65,7 +70,7 @@ function buildSuspensionTools() {
         if (!(k > 0 && mr > 0)) { out("springError", "Enter positive spring rate and motion ratio."); return; }
         const result = calculateWheelRate({ springRateNPerMm: k, motionRatio: mr });
         const wheel = result.wheelRateNPerMm;
-        out("springError", ""); out("springWheelRate", `${wheel.toFixed(2)} N/mm`); out("springWheelRateNm", `${(wheel * 1000).toFixed(0)} N/m`);
+        out("springError", ""); out("springWheelRate", `${formatWheelRate(wheel)} N/mm`); out("springWheelRateNm", `${(wheel * 1000).toFixed(0)} N/m`);
     });
 
     document.querySelector("#calculateWheelRateButton")?.addEventListener("click", () => {
@@ -73,7 +78,7 @@ function buildSuspensionTools() {
         if (!(k > 0 && mr > 0)) { out("wheelError", "Enter positive spring rate and motion ratio."); return; }
         const result = calculateWheelRate({ springRateNPerMm: k, motionRatio: mr });
         const wheel = result.wheelRateNPerMm;
-        out("wheelError", ""); out("wheelRateResult", `${wheel.toFixed(2)} N/mm`); out("wheelRateNm", `${(wheel * 1000).toFixed(0)} N/m`);
+        out("wheelError", ""); out("wheelRateResult", `${formatWheelRate(wheel)} N/mm`); out("wheelRateNm", `${(wheel * 1000).toFixed(0)} N/m`);
     });
 
     document.querySelector("#calculateRideFrequencyButton")?.addEventListener("click", () => {
