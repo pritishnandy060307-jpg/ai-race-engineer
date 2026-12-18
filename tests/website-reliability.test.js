@@ -42,6 +42,14 @@ test("session telemetry history is larger than the chart display buffer and demo
  assert.match(upgrades,/history\[key\]\.length > 50000/);
  assert.doesNotMatch(upgrades,/applyTelemetry\(window\.raceTelemetry,"DEMO SIMULATION"\)/);
 });
+test("session storage schema includes all dashboard thermal and electrical channels", async () => {
+ const state=await readFile(new URL("../js/state.js",import.meta.url),"utf8");
+ const telemetry=await readFile(new URL("../js/telemetry.js",import.meta.url),"utf8");
+ for (const channel of ["engineTemp","coolantTemp","oilTemp","batteryVoltage","batteryCurrent"]) {
+  assert.match(state,new RegExp(channel));
+  assert.match(telemetry,new RegExp(channel));
+ }
+});
 test("mobile main navigation wraps", async () => {
  const css=await readFile(new URL("../style.css",import.meta.url),"utf8");
  assert.match(css,/\.main-tabs\s*\{[^}]*flex-wrap:\s*wrap/s);
