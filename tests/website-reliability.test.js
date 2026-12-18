@@ -39,8 +39,8 @@ test("session telemetry history is larger than the chart display buffer and demo
  const telemetry=await readFile(new URL("../js/telemetry.js",import.meta.url),"utf8");
  const upgrades=await readFile(new URL("../js/engineering-upgrades.js",import.meta.url),"utf8");
  assert.match(telemetry,/HISTORY_LIMIT=50000/);
- assert.match(upgrades,/history\\[key\\]\\.length > 50000/);
- assert.doesNotMatch(upgrades,/applyTelemetry\\(window\\.raceTelemetry,"DEMO SIMULATION"\\)/);
+ assert.match(upgrades,/history\[key\]\.length > 50000/);
+ assert.doesNotMatch(upgrades,/applyTelemetry\(window\.raceTelemetry,"DEMO SIMULATION"\)/);
 });
 test("mobile main navigation wraps", async () => {
  const css=await readFile(new URL("../style.css",import.meta.url),"utf8");
@@ -56,10 +56,10 @@ test("all local HTML assets and JavaScript module imports resolve", async () => 
  for(const path of localAssets) await access(resolve(root,path));
 
  const entries=await readdir(root,{recursive:true});
- const jsFiles=entries.filter(path=>/\\.(?:js|mjs)$/.test(path) && !path.startsWith(".git/"));
+ const jsFiles=entries.filter(path=>/\.(?:js|mjs)$/.test(path) && !path.startsWith(".git/"));
  for(const file of jsFiles){
   const source=await readFile(resolve(root,file),"utf8");
-  const imports=[...source.matchAll(/\\bimport\\s+(?:[^'"]+?\\s+from\\s+)?["']([^"']+)["']/g)].map(match=>match[1]);
+  const imports=[...source.matchAll(/\bimport\s+(?:[^'"]+?\s+from\s+)?["']([^"']+)["']/g)].map(match=>match[1]);
   for(const specifier of imports){
    if(!specifier.startsWith(".")) continue;
    const target=resolve(root,dirname(file),specifier.split(/[?#]/)[0]);
