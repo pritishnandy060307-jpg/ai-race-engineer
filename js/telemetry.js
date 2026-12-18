@@ -22,6 +22,6 @@ export function generateTelemetry(sessionSeconds=raceState.session.elapsedSecond
  Object.assign(raceState.vehicle,{speedKmh:telemetry.speedKmh,rpm:telemetry.rpm,gear:telemetry.gear,throttlePercent:telemetry.throttlePercent,brakePercent:telemetry.brakePercent});
  raceState.telemetry.current=telemetry;
  const h=raceState.telemetry.history,timestamp=Number(sessionSeconds.toFixed(1));
- for(const [k,v] of [["speed",telemetry.speedKmh],["rpm",telemetry.rpm],["throttle",telemetry.throttlePercent],["brake",telemetry.brakePercent],["gear",telemetry.gear],["steering",telemetry.steeringDeg],["lateralG",telemetry.lateralG],["longitudinalG",telemetry.longitudinalG],["timestamps",timestamp]])pushSample(h,k,v);
+ for(const [k,v] of [["speed",telemetry.speedKmh],["rpm",telemetry.rpm],["throttle",telemetry.throttlePercent],["brake",telemetry.brakePercent],["gear",telemetry.gear],["steering",telemetry.steeringDeg],["lateralG",telemetry.lateralG],["longitudinalG",telemetry.longitudinalG],["engineTemp",telemetry.engineTempC],["coolantTemp",telemetry.coolantTempC],["oilTemp",telemetry.oilTempC],["batteryVoltage",telemetry.batteryVoltageV],["batteryCurrent",telemetry.batteryCurrentA],["timestamps",timestamp]])pushSample(h,k,v);
  return telemetry;
 }
