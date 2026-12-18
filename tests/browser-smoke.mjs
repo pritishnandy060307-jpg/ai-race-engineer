@@ -41,12 +41,24 @@ const origin = "http://127.0.0.1:" + address.port;
 
 let browser;
 const pageErrors = [];
+const failedRequests = [];
 try {
   browser = await chromium.launch({ headless: true });
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
   page.on("pageerror", error => pageErrors.push(error.message));
+  page.on("requestfailed", request => failedRequests.push({url:request.url(),error:request.failure()?.errorText}));
   await page.goto(origin, { waitUntil: "domcontentloaded" });
-  await page.locator("#phase2Dashboard").waitFor({ state: "attached" });
+  await page.waitForTimeout(1500);
+  const startup = await page.evaluate(() => ({
+    readyState: document.readyState,
+    title: document.title,
+    scripts: [...document.scripts].map(script => script.src),
+    dashboard: Boolean(document.getElementById("phase2Dashboard")),
+    importPanel: Boolean(document.getElementById("telemetryImportPanel"))
+  }));
+  if (!startup.dashboard || !startup.importPanel || pageErrors.length) {
+    throw new Error("Browser startup diagnostics: " + JSON.stringify({startup,pageErrors,failedRequests}));
+  }
   await page.locator("#telemetryImportPanel").waitFor({ state: "attached" });
 
   const view = async name => page.locator('.main-tab[data-view="' + name + '"]').click();
