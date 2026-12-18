@@ -118,6 +118,7 @@ try {
   await page.locator("#calculateDownforceButton").click();
   assert.ok(Number.parseFloat(await page.locator("#downforceN").textContent()) > 300, "Downforce calculator should return a positive physical result");
 
+  await view("engineering-tools");
   await search.fill("Humidity");
   await page.locator("#allToolsGrid .open-tool-button").click();
   await page.locator("#calculateHumidityButton").click();
@@ -125,11 +126,13 @@ try {
   const vapourMassFraction = await page.locator("#humidityMassFraction").textContent();
   assert.notEqual(absoluteHumidity, vapourMassFraction, "Absolute humidity and mass fraction must not display the same quantity");
 
+  await view("engineering-tools");
   await search.fill("Spring Rate");
   await page.locator("#allToolsGrid .open-tool-button").first().click();
   await page.locator("#calculateSpringRateButton").click();
   assert.match(await page.locator("#springWheelRate").textContent(), /78\.13 N\/mm/);
 
+  await view("engineering-tools");
   await search.fill("Tyre Load Transfer");
   await page.locator("#allToolsGrid .open-tool-button").click();
   await page.locator("#calculateTyreLoadTransferButton").click();
