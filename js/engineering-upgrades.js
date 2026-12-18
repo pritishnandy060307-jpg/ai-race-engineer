@@ -118,8 +118,8 @@ function updateTrack(t){
  const pts=[{x:170,y:360},{x:105,y:210},{x:230,y:95},{x:380,y:120},{x:500,y:125},{x:650,y:95},{x:760,y:250},{x:650,y:355},{x:470,y:355},{x:300,y:410}];
  const f=progress*(pts.length-1),i=Math.floor(f),r=f-i,a=pts[i]||pts[0],b=pts[Math.min(i+1,pts.length-1)];
  const x=a.x+(b.x-a.x)*r,y=a.y+(b.y-a.y)*r;
- document.getElementById("trackCar")?.setAttribute("transform",\`translate(${x-170},${y-360})\`);
- show("trackDistance",`${(progress*3).toFixed(2)} km\`);
+ document.getElementById("trackCar")?.setAttribute("transform",`translate(${x-170},${y-360})`);
+ show("trackDistance",`${(progress*3).toFixed(2)} km`);
  show("trackSector",progress<1/3?"S1":progress<2/3?"S2":"S3");
 }
 
@@ -213,7 +213,7 @@ function integratedModel(){
  const cornerG=(cornerV*cornerV/r)/g;
  const frontDf=df*frontAero/100,transfer=m*decel*g*h/L;
  const frontBrake=(m*g*frontStatic/100+frontDf+transfer)/(m*g+df)*100;
- show("imDownforce",\`${df.toFixed(0)} N\`);show("imCornerSpeed",Number.isFinite(cornerV)?\`${(cornerV*3.6).toFixed(1)} km/h\`:"Aero limit");show("imCornerG",Number.isFinite(cornerG)?\`${cornerG.toFixed(2)} g\`:"—");show("imBrakeBias",\`${Math.min(100,Math.max(0,frontBrake)).toFixed(1)}% F / ${(100-Math.min(100,Math.max(0,frontBrake))).toFixed(1)}% R\`);
+ show("imDownforce",`${df.toFixed(0)} N`);show("imCornerSpeed",Number.isFinite(cornerV)?`${(cornerV*3.6).toFixed(1)} km/h`:"Aero limit");show("imCornerG",Number.isFinite(cornerG)?`${cornerG.toFixed(2)} g`:"—");show("imBrakeBias",`${Math.min(100,Math.max(0,frontBrake)).toFixed(1)}% F / ${(100-Math.min(100,Math.max(0,frontBrake))).toFixed(1)}% R`);
 }
 
 function captureSetup(){
@@ -221,8 +221,8 @@ function captureSetup(){
 }
 function getSetups(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]")}catch{return[]}}
 function saveSetup(){const list=getSetups();list.push(captureSetup());localStorage.setItem(STORAGE_KEY,JSON.stringify(list.slice(-10)));renderSetups()}
-function renderSetups(){const list=getSetups();const el=document.getElementById("snapshotList");if(!el)return;el.innerHTML=list.length?list.map((s,i)=>\`<div class="snapshot"><span>Setup ${i+1}<br><small>${new Date(s.timestamp).toLocaleString()}</small></span><strong>${Object.keys(s.values).length} parameters</strong></div>\`).join(""):"<div class='snapshot'><small>No saved setups yet.</small></div>"}
-function compareSetups(){const list=getSetups();if(list.length<2){show("setupComparison","Save at least two setups to compare.");return}const a=list.at(-2).values,b=list.at(-1).values;const keys=[...new Set([...Object.keys(a),...Object.keys(b)])];const changed=keys.filter(k=>a[k]!==b[k]);show("setupComparison",changed.length?\`Last two setups differ in: ${changed.join(", ")}\`:"The last two setups are identical.")}
+function renderSetups(){const list=getSetups();const el=document.getElementById("snapshotList");if(!el)return;el.innerHTML=list.length?list.map((s,i)=>`<div class="snapshot"><span>Setup ${i+1}<br><small>${new Date(s.timestamp).toLocaleString()}</small></span><strong>${Object.keys(s.values).length} parameters</strong></div>`).join(""):"<div class='snapshot'><small>No saved setups yet.</small></div>"}
+function compareSetups(){const list=getSetups();if(list.length<2){show("setupComparison","Save at least two setups to compare.");return}const a=list.at(-2).values,b=list.at(-1).values;const keys=[...new Set([...Object.keys(a),...Object.keys(b)])];const changed=keys.filter(k=>a[k]!==b[k]);show("setupComparison",changed.length?`Last two setups differ in: ${changed.join(", ")}`:"The last two setups are identical.")}
 function exportJson(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
 
 document.addEventListener("DOMContentLoaded",()=>{
