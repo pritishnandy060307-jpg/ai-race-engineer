@@ -1,3 +1,5 @@
+import { calculateWheelRate } from "./engineering-models.js";
+
 function num(id) {
     const el = document.querySelector(`#${id}`);
     return el ? Number.parseFloat(el.value) : NaN;
@@ -19,7 +21,7 @@ function buildSuspensionTools() {
     const spring = document.createElement("section");
     spring.id = "springRateSection";
     spring.setAttribute("aria-label", "Suspension — Spring rate calculator");
-    spring.innerHTML = `<h2>Spring Rate Calculator</h2><p class="calculator-description">Calculate wheel rate and required spring rate from the suspension motion ratio. Motion ratio is wheel travel divided by spring travel.</p><div class="calculator-grid"><label>Spring Rate (N/mm)<input id="springRate" type="number" min="0.01" step="0.1" value="50"></label><label>Motion Ratio (wheel/spring)<input id="springMotionRatio" type="number" min="0.01" step="0.01" value="0.80"></label></div><button id="calculateSpringRateButton" type="button">Calculate</button><div class="calculator-results calculator-results-2"><div class="result-card"><span>Wheel Rate</span><strong id="springWheelRate">—</strong></div><div class="result-card"><span>Wheel Rate (N/m)</span><strong id="springWheelRateNm">—</strong></div></div><p id="springError" class="calculator-error" aria-live="polite"></p>`;
+    spring.innerHTML = `<h2>Spring Rate Calculator</h2><p class="calculator-description">Calculate wheel rate from spring rate and suspension motion ratio. Motion ratio is wheel travel divided by spring travel; wheel rate equals spring rate divided by motion ratio squared.</p><div class="calculator-grid"><label>Spring Rate (N/mm)<input id="springRate" type="number" min="0.01" step="0.1" value="50"></label><label>Motion Ratio (wheel/spring)<input id="springMotionRatio" type="number" min="0.01" step="0.01" value="0.80"></label></div><button id="calculateSpringRateButton" type="button">Calculate</button><div class="calculator-results calculator-results-2"><div class="result-card"><span>Wheel Rate</span><strong id="springWheelRate">—</strong></div><div class="result-card"><span>Wheel Rate (N/m)</span><strong id="springWheelRateNm">—</strong></div></div><p id="springError" class="calculator-error" aria-live="polite"></p>`;
     addSuspensionSection(spring);
 
     const wheel = document.createElement("section");
@@ -61,14 +63,16 @@ function buildSuspensionTools() {
     document.querySelector("#calculateSpringRateButton")?.addEventListener("click", () => {
         const k = num("springRate"), mr = num("springMotionRatio");
         if (!(k > 0 && mr > 0)) { out("springError", "Enter positive spring rate and motion ratio."); return; }
-        const wheel = k * mr * mr;
+        const result = calculateWheelRate({ springRateNPerMm: k, motionRatio: mr });
+        const wheel = result.wheelRateNPerMm;
         out("springError", ""); out("springWheelRate", `${wheel.toFixed(2)} N/mm`); out("springWheelRateNm", `${(wheel * 1000).toFixed(0)} N/m`);
     });
 
     document.querySelector("#calculateWheelRateButton")?.addEventListener("click", () => {
         const k = num("wheelSpringRate"), mr = num("wheelMotionRatio");
         if (!(k > 0 && mr > 0)) { out("wheelError", "Enter positive spring rate and motion ratio."); return; }
-        const wheel = k * mr * mr;
+        const result = calculateWheelRate({ springRateNPerMm: k, motionRatio: mr });
+        const wheel = result.wheelRateNPerMm;
         out("wheelError", ""); out("wheelRateResult", `${wheel.toFixed(2)} N/mm`); out("wheelRateNm", `${(wheel * 1000).toFixed(0)} N/m`);
     });
 

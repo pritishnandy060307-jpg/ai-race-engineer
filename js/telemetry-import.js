@@ -106,6 +106,8 @@ function ensurePanel() {
   section.querySelector("#loadTelemetryDataset").addEventListener("click", loadDataset);
   section.querySelector("#clearTelemetryDataset").addEventListener("click", clearDataset);
   document.getElementById("openTelemetryImport")?.addEventListener("click", () => {
+    window.setMainView?.("import");
+    section.hidden = false;
     section.scrollIntoView({ behavior: "smooth", block: "start" });
     section.querySelector("#telemetryCsvFile")?.focus({ preventScroll: true });
   });
@@ -266,6 +268,7 @@ function renderImportedCharts(rows) {
 }
 function clearDataset() {
   state.loadedRows = []; state.fileName = ""; state.mappings = {};
+  window.clearTelemetryCharts?.();
   state.charts.forEach(chart => chart.destroy()); state.charts = [];
   document.getElementById("importedTelemetryCharts")?.replaceChildren();
   document.getElementById("telemetryImportSummary")?.replaceChildren();

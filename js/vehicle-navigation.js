@@ -1,11 +1,11 @@
-import "./session-repair.js?v=1";
+import "./session-repair.js?v=20261218";
 import "./tyre-temperature.js?v=1";
-import "./suspension-tools.js?v=1";
+import "./suspension-tools.js?v=20261218";
 import "./fuel-consumption.js?v=1";
 import "./race-insights.js?v=1";
 import "./phase2-dashboard.js?v=1";
 import "./performance-analysis.js?v=3";
-import "./phase2-enhancements.js?v=1";
+import "./phase2-enhancements.js?v=20261218";
 import "./lap-comparison.js?v=4";
 import "./ai-race-engineer.js?v=1";
 

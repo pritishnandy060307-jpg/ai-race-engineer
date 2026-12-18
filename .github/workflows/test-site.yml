@@ -1,0 +1,39 @@
+name: Website and engineering regression tests
+
+on:
+  pull_request:
+    paths:
+      - "index.html"
+      - "style.css"
+      - "script.js"
+      - "js/**"
+      - "tests/**"
+      - "docs/**"
+      - ".github/workflows/test-site.yml"
+  push:
+    branches:
+      - main
+      - fix/website-reliability-audit
+    paths:
+      - "index.html"
+      - "style.css"
+      - "script.js"
+      - "js/**"
+      - "tests/**"
+      - "docs/**"
+      - ".github/workflows/test-site.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run engineering and website regression tests
+        run: node --experimental-default-type=module --test tests/*.test.js
