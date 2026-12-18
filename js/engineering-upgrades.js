@@ -95,7 +95,7 @@ function applyTelemetry(t, source = "LIVE") {
  raceState.vehicle.brakePercent = telemetry.brakePercent;
  raceState.telemetry.current = telemetry;
  const history = raceState.telemetry.history;
- const values = { speed: telemetry.speedKmh, rpm: telemetry.rpm, throttle: telemetry.throttlePercent, brake: telemetry.brakePercent, gear: telemetry.gear, steering: telemetry.steeringDeg, lateralG: telemetry.lateralG, longitudinalG: telemetry.longitudinalG, timestamps: sampleTime };
+ const values = { speed: telemetry.speedKmh, rpm: telemetry.rpm, throttle: telemetry.throttlePercent, brake: telemetry.brakePercent, gear: telemetry.gear, steering: telemetry.steeringDeg, lateralG: telemetry.lateralG, longitudinalG: telemetry.longitudinalG, engineTemp: read("engineTempC", "engineTemp"), coolantTemp: read("coolantTempC", "coolantTemp"), oilTemp: read("oilTempC", "oilTemp"), batteryVoltage: read("batteryVoltageV", "batteryVoltage"), batteryCurrent: read("batteryCurrentA", "batteryCurrent"), timestamps: sampleTime };
  for (const [key, value] of Object.entries(values)) {
   if (!Array.isArray(history[key])) history[key] = [];
   history[key].push(value);
