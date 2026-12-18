@@ -35,6 +35,13 @@ test("central navigation handles Import and Aerodynamics Lab views", async () =>
  assert.match(dashboard,/id="currentSector"/);
  assert.doesNotMatch(dashboard,/sessionSeconds % 60/);
 });
+test("session telemetry history is larger than the chart display buffer and demo display does not record samples again", async () => {
+ const telemetry=await readFile(new URL("../js/telemetry.js",import.meta.url),"utf8");
+ const upgrades=await readFile(new URL("../js/engineering-upgrades.js",import.meta.url),"utf8");
+ assert.match(telemetry,/HISTORY_LIMIT=50000/);
+ assert.match(upgrades,/history\\[key\\]\\.length > 50000/);
+ assert.doesNotMatch(upgrades,/applyTelemetry\\(window\\.raceTelemetry,"DEMO SIMULATION"\\)/);
+});
 test("mobile main navigation wraps", async () => {
  const css=await readFile(new URL("../style.css",import.meta.url),"utf8");
  assert.match(css,/\.main-tabs\s*\{[^}]*flex-wrap:\s*wrap/s);
