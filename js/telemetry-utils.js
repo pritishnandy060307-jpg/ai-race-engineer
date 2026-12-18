@@ -1,8 +1,9 @@
 export function parseCsv(text) {
-    const source = String(text ?? "").replace(/^\\uFEFF/, "");
+    const source = String(text ?? "").replace(/^\uFEFF/, "");
     if (!source.trim()) return [];
+
     function delimiterCounts(line) {
-        const counts = { ",": 0, ";": 0, "\\t": 0 };
+        const counts = { ",": 0, ";": 0, "\t": 0 };
         let quoted = false;
         for (let i = 0; i < line.length; i++) {
             const ch = line[i];
@@ -12,7 +13,8 @@ export function parseCsv(text) {
         }
         return counts;
     }
-    const firstLine = source.split(/\\r?\\n/, 1)[0] || "";
+
+    const firstLine = source.split(/\r?\n/, 1)[0] || "";
     const counts = delimiterCounts(firstLine);
     const delimiter = Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0];
     const rows = [];
@@ -22,8 +24,8 @@ export function parseCsv(text) {
         if (ch === '"' && quoted && source[i + 1] === '"') { cell += '"'; i++; }
         else if (ch === '"') quoted = !quoted;
         else if (ch === delimiter && !quoted) { row.push(cell); cell = ""; }
-        else if ((ch === "\\n" || ch === "\\r") && !quoted) {
-            if (ch === "\\r" && source[i + 1] === "\\n") i++;
+        else if ((ch === "\n" || ch === "\r") && !quoted) {
+            if (ch === "\r" && source[i + 1] === "\n") i++;
             row.push(cell); cell = "";
             if (row.some(value => value.trim() !== "")) rows.push(row);
             row = [];
@@ -33,6 +35,7 @@ export function parseCsv(text) {
     row.push(cell);
     if (row.some(value => value.trim() !== "")) rows.push(row);
     if (rows.length < 2) return [];
-    const headers = rows[0].map((value, index) => value.trim() || `column_${index + 1}`);
+
+    const headers = rows[0].map((value, index) => value.trim() || ("column_" + (index + 1)));
     return rows.slice(1).map(values => Object.fromEntries(headers.map((header, index) => [header, (values[index] ?? "").trim()])));
 }
