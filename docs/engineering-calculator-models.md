@@ -20,4 +20,7 @@ The downforce calculator accepts a non-negative downforce-coefficient magnitude 
 ## Suspension motion ratio
 The UI defines motion ratio as wheel travel divided by spring travel. With that convention, `wheelRate = springRate / motionRatio²`. Results are reported in N/mm and N/m.
 
+## Session telemetry storage
+The session JSON export includes the current sample and a rolling history of up to 50,000 samples per channel. The on-screen charts intentionally retain a shorter display window. Demo samples are recorded by the telemetry generator once; the track display must not append a second copy.
+
 These estimates do not replace vehicle-specific multibody models, measured tyre data, suspension kinematics or physical validation.
