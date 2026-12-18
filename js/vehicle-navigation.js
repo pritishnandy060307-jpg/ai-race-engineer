@@ -24,7 +24,7 @@ function moveSessionControls() {
 }
 
 function showVehicleDynamics() {
-    const vehicleIds = ["powerToWeightSection", "accelerationSection", "lapTimeSection", "lapDeltaSection", "weightTransferSection"];
+    const vehicleIds = ["powerToWeightSection", "accelerationSection", "lapTimeSection", "lapDeltaSection", "weightTransferSection", "stoppingDistanceSection", "corneringSpeedSection", "lateralGSection"];
     document.querySelectorAll(".calculator-section, .telemetry-section").forEach(section => {
         section.hidden = !vehicleIds.includes(section.id);
     });
