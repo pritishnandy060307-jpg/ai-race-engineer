@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T05:20:45.401Z",
+  "lastUpdated": "2026-12-18T12:42:53.126Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -23,6 +23,26 @@
     }
   ],
   "items": [
+    {
+      "id": "9d3d12a6823cf0",
+      "title": "How erratic Acosta became one of the most reliable riders in MotoGP",
+      "summary": "When Pedro Acosta burst onto the MotoGP scene as a fresh-faced teenager, he was seen as a raw talent with plenty of potential. No one was surprised by how quickly the Spaniard adapted to 1000cc machinery or how he wasn’t afraid to go toe to toe with champions like Marc Marquez on track. But equally, his aggressive and impulsive approach meant there were plenty of rough edges that needed ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/how-erratic-acosta-became-one-of-the-most-reliable-riders-in-motogp/10883680/",
+      "image": "https://cdn-1.motorsport.com/images/amp/01QNw7Z0/s6/pedro-acosta-red-bull-ktm-fact-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-18T11:07:09.000Z"
+    },
+    {
+      "id": "9cd5533bf56344",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight out of university in 2003. Starting in vehicle dynamics, the 49-year-old grew into the roles of race performance ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-18T09:20:57.000Z"
+    },
     {
       "id": "4ab22d4c887481",
       "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
@@ -902,26 +922,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-12-12T13:00:03.000Z"
-    },
-    {
-      "id": "2869b48d9dcf8e",
-      "title": "Over 40 layouts simulated: how the FIA will unlock Gen4's potential with energy limits",
-      "summary": "Gen4 marks the biggest and most ambitious technical leap in Formula E's history. More power, greater energy recovery capability, more than double the downforce of the Gen3 and increased freedom for manufacturers. Small wonder, then, that drivers have already described it as the \"most advanced race car in motorsport\". While teams and drivers face the challenge of unlocking the car's full ... Keep reading",
-      "link": "https://www.autosport.com/formula-e/news/over-40-layouts-simulated-how-fia-will-unlock-gen-4-potential/10882420/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0Lder1m0/s6/track-action-2.jpg",
-      "source": "Autosport",
-      "category": "Formula E",
-      "publishedAt": "2026-12-12T12:15:02.000Z"
-    },
-    {
-      "id": "200bd75f76fbe2",
-      "title": "McLaren questions consistency in response to rejected right of review",
-      "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday, the FIA stewards handled McLaren's right of review petition against the Briton’s penalty, which lost him fourth to George Russell and cost McLaren enough points to slip behind ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-12T11:40:02.000Z"
     }
   ]
 }
