@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir, access } from "node:fs/promises";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseCsv } from "../js/telemetry-utils.js";
 
 test("CSV parser handles CRLF, quoted commas and escaped quotes", () => {
@@ -36,4 +38,25 @@ test("central navigation handles Import and Aerodynamics Lab views", async () =>
 test("mobile main navigation wraps", async () => {
  const css=await readFile(new URL("../style.css",import.meta.url),"utf8");
  assert.match(css,/\.main-tabs\s*\{[^}]*flex-wrap:\s*wrap/s);
+});
+
+test("all local HTML assets and JavaScript module imports resolve", async () => {
+ const root=fileURLToPath(new URL("..",import.meta.url));
+ const html=await readFile(resolve(root,"index.html"),"utf8");
+ const localAssets=[...html.matchAll(/(?:src|href)="([^"]+)"/g)]
+  .map(match=>match[1].split(/[?#]/)[0])
+  .filter(path=>path && !/^(?:https?:|data:|#)/i.test(path));
+ for(const path of localAssets) await access(resolve(root,path));
+
+ const entries=await readdir(root,{recursive:true});
+ const jsFiles=entries.filter(path=>/\\.(?:js|mjs)$/.test(path) && !path.startsWith(".git/"));
+ for(const file of jsFiles){
+  const source=await readFile(resolve(root,file),"utf8");
+  const imports=[...source.matchAll(/\\bimport\\s+(?:[^'"]+?\\s+from\\s+)?["']([^"']+)["']/g)].map(match=>match[1]);
+  for(const specifier of imports){
+   if(!specifier.startsWith(".")) continue;
+   const target=resolve(root,dirname(file),specifier.split(/[?#]/)[0]);
+   await access(target);
+  }
+ }
 });
