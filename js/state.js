@@ -1,5 +1,5 @@
 // Shared project-wide race data model.
-const createTelemetryHistory = () => ({speed:[],rpm:[],throttle:[],brake:[],gear:[],steering:[],lateralG:[],longitudinalG:[],timestamps:[]});
+const createTelemetryHistory = () => ({speed:[],rpm:[],throttle:[],brake:[],gear:[],steering:[],lateralG:[],longitudinalG:[],engineTemp:[],coolantTemp:[],oilTemp:[],batteryVoltage:[],batteryCurrent:[],timestamps:[]});
 export const raceState = {
   session:{active:false,elapsedSeconds:0,status:"OFFLINE"},
   vehicle:{speedKmh:0,rpm:0,gear:1,throttlePercent:0,brakePercent:0},
