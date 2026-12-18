@@ -47,17 +47,19 @@ try {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
   page.on("pageerror", error => pageErrors.push(error.message));
   page.on("requestfailed", request => failedRequests.push({url:request.url(),error:request.failure()?.errorText}));
-  await page.goto(origin, { waitUntil: "domcontentloaded" });
+  const homeResponse = await page.goto(origin, { waitUntil: "domcontentloaded" });
   await page.waitForTimeout(1500);
   const startup = await page.evaluate(() => ({
     readyState: document.readyState,
     title: document.title,
+    url: location.href,
+    bodyText: document.body?.innerText?.slice(0, 500),
     scripts: [...document.scripts].map(script => script.src),
     dashboard: Boolean(document.getElementById("phase2Dashboard")),
     importPanel: Boolean(document.getElementById("telemetryImportPanel"))
   }));
-  if (!startup.dashboard || !startup.importPanel || pageErrors.length) {
-    throw new Error("Browser startup diagnostics: " + JSON.stringify({startup,pageErrors,failedRequests}));
+  if (!homeResponse?.ok() || !startup.dashboard || !startup.importPanel || pageErrors.length) {
+    throw new Error("Browser startup diagnostics: " + JSON.stringify({httpStatus:homeResponse?.status(),startup,pageErrors,failedRequests,root,origin}));
   }
   await page.locator("#telemetryImportPanel").waitFor({ state: "attached" });
 
