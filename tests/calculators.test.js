@@ -1,7 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-globalThis.document = { addEventListener() {}, querySelector() { return null; } };
 const { calculateHumidity, calculateTyreLoadTransfer, calculateDownforce, calculateBrakeBias, calculateInletTurbulence, calculateWeightTransfer } = await import("../js/calculators.js");
 const { calculateWheelRate } = await import("../js/engineering-models.js");
 
