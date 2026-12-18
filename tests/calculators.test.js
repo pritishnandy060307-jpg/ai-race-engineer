@@ -31,9 +31,12 @@ test("tyre load transfer is symmetric at zero lateral acceleration and rejects w
  assert.ok(r); assert.equal(r.frontInside,r.frontOutside); assert.equal(r.rearInside,r.rearOutside);
  assert.equal(calculateTyreLoadTransfer({mass:250,cgHeight:0.8,trackWidth:1,lateralAccelG:2.5,staticFrontPercent:45,frontRollStiffnessPercent:50}),null);
 });
+test("downforce coefficient is a non-negative magnitude", () => {
+ assert.equal(calculateDownforce({speedKmh:60,airDensity:1.225,downforceCoefficient:-2,referenceArea:1}),null);
+});
 test("downforce scales with speed squared", () => {
- const a=calculateDownforce({speedKmh:60,airDensity:1.225,liftCoefficient:2,referenceArea:1});
- const b=calculateDownforce({speedKmh:120,airDensity:1.225,liftCoefficient:2,referenceArea:1});
+ const a=calculateDownforce({speedKmh:60,airDensity:1.225,downforceCoefficient:2,referenceArea:1});
+ const b=calculateDownforce({speedKmh:120,airDensity:1.225,downforceCoefficient:2,referenceArea:1});
  assert.ok(Math.abs(b.downforceN/a.downforceN-4)<1e-12);
 });
 test("brake bias rejects a case that unloads the rear axle", () => {

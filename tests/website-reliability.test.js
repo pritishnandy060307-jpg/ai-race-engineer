@@ -27,8 +27,11 @@ test("central navigation handles Import and Aerodynamics Lab views", async () =>
  assert.match(js,/view === "import"/);
  assert.match(js,/view === "aero"/);
  assert.match(js,/window\.setMainView = setMainView/);
- const extra=await readFile(new URL("../js/phase2-enhancements.js",import.meta.url),"utf8");
- assert.doesNotMatch(extra,/id="currentSector"/);
+ const nav=await readFile(new URL("../js/vehicle-navigation.js",import.meta.url),"utf8");
+ assert.doesNotMatch(nav,/phase2-enhancements/);
+ const dashboard=await readFile(new URL("../js/phase2-dashboard.js",import.meta.url),"utf8");
+ assert.match(dashboard,/id="currentSector"/);
+ assert.doesNotMatch(dashboard,/sessionSeconds % 60/);
 });
 test("mobile main navigation wraps", async () => {
  const css=await readFile(new URL("../style.css",import.meta.url),"utf8");

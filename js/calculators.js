@@ -124,11 +124,11 @@ export function calculateLateralG({ speedKmh, radius }) {
     return { speedMs, lateralAcceleration, lateralG: lateralAcceleration / 9.81 };
 }
 
-export function calculateDownforce({ speedKmh, airDensity, liftCoefficient, referenceArea }) {
-    if (![speedKmh, airDensity, liftCoefficient, referenceArea].every(Number.isFinite) || speedKmh < 0 || airDensity <= 0 || liftCoefficient < 0 || referenceArea <= 0) return null;
+export function calculateDownforce({ speedKmh, airDensity, downforceCoefficient, referenceArea }) {
+    if (![speedKmh, airDensity, downforceCoefficient, referenceArea].every(Number.isFinite) || speedKmh < 0 || airDensity <= 0 || downforceCoefficient < 0 || referenceArea <= 0) return null;
     const speedMs = speedKmh / 3.6;
     const dynamicPressure = 0.5 * airDensity * speedMs * speedMs;
-    const downforceN = dynamicPressure * liftCoefficient * referenceArea;
+    const downforceN = dynamicPressure * downforceCoefficient * referenceArea;
     return { speedMs, dynamicPressure, downforceN, downforceKgf: downforceN / 9.81 };
 }
 
@@ -162,17 +162,20 @@ export function calculateTyreLoadTransfer({ mass, cgHeight, trackWidth, lateralA
     return { totalAxleTransfer, frontTransfer, rearTransfer, frontInside, frontOutside, rearInside, rearOutside };
 }
 
-// Hide dashboard-only session controls when a calculator category is selected.
-document.addEventListener("click", event => {
-    const navButton = event.target.closest(".nav-button");
-    if (!navButton) return;
-    const category = navButton.dataset.category;
-    const dashboardVisible = category === "all" || category === "dashboard";
-    ["#sessionButton", ".status", ".timer"].forEach(selector => {
-        const element = document.querySelector(selector);
-        if (element) element.hidden = !dashboardVisible;
+// Browser-only navigation behavior is installed only when this module runs in a browser.
+if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
+    document.addEventListener("click", event => {
+        const navButton = event.target.closest(".nav-button");
+        if (!navButton) return;
+        const category = navButton.dataset.category;
+        const dashboardVisible = category === "all" || category === "dashboard";
+        ["#sessionButton", ".status", ".timer"].forEach(selector => {
+            const element = document.querySelector(selector);
+            if (element) element.hidden = !dashboardVisible;
+        });
     });
-});
+}
+
 
 function ensureTyreLoadTransferSection() {
     if (document.querySelector("#tyreLoadTransferSection")) return;
@@ -180,7 +183,7 @@ function ensureTyreLoadTransferSection() {
     section.id = "tyreLoadTransferSection";
     section.className = "calculator-section";
     section.setAttribute("aria-label", "Brake bias and tyre load transfer calculator");
-    section.innerHTML = `<h2>Tyre Load Transfer Calculator</h2><p class="calculator-description">Estimate lateral load transfer and the resulting inside/outside tyre loads using front roll-stiffness distribution.</p><div class="calculator-grid"><label>Vehicle Mass (kg)<input id="tltMass" type="number" min="1" step="1" value="250"></label><label>CG Height (m)<input id="tltCgHeight" type="number" min="0.001" step="0.001" value="0.30"></label><label>Track Width (m)<input id="tltTrack" type="number" min="0.01" step="0.01" value="1.20"></label><label>Lateral Acceleration (g)<input id="tltLatG" type="number" min="0" step="0.01" value="1.20"></label><label>Static Front Weight (%)<input id="tltFrontPercent" type="number" min="0.1" max="99.9" step="0.1" value="45"></label><label>Front Roll Stiffness (%)<input id="tltRollPercent" type="number" min="0" max="100" step="1" value="50"></label></div><button id="calculateTyreLoadTransferButton" type="button">Calculate</button><div class="calculator-results calculator-results-6"><div class="result-card"><span>Total Load Transfer</span><strong id="tltTotal">—</strong></div><div class="result-card"><span>Front Axle Transfer</span><strong id="tltFront">—</strong></div><div class="result-card"><span>Rear Axle Transfer</span><strong id="tltRear">—</strong></div><div class="result-card"><span>Front Inside / Outside</span><strong id="tltFrontLoads">—</strong></div><div class="result-card"><span>Rear Inside / Outside</span><strong id="tltRearLoads">—</strong></div><div class="result-card"><span>Transfer Split</span><strong id="tltSplit">—</strong></div></div><p id="tltError" class="calculator-error" aria-live="polite"></p>`;
+    section.innerHTML = `<h2>Tyre Load Transfer Calculator</h2><p class="calculator-description">Estimate lateral load transfer and the resulting inside/outside tyre loads using front roll-stiffness distribution.</p><div class="calculator-grid"><label>Vehicle Mass (kg)<input id="tltMass" type="number" min="1" step="1" value="250"></label><label>CG Height (m)<input id="tltCgHeight" type="number" min="0.001" step="0.001" value="0.30"></label><label>Track Width (m)<input id="tltTrack" type="number" min="0.01" step="0.01" value="1.20"></label><label>Lateral Acceleration (g)<input id="tltLatG" type="number" min="0" step="0.01" value="1.20"></label><label>Static Front Weight (%)<input id="tltFrontPercent" type="number" min="0.1" max="99.9" step="0.1" value="45"></label><label>Front Roll Stiffness (%)<input id="tltRollPercent" type="number" min="0" max="100" step="1" value="50"></label></div><button id="calculateTyreLoadTransferButton" type="button">Calculate</button><div class="calculator-results calculator-results-6"><div class="result-card"><span>Total Outside–Inside Difference</span><strong id="tltTotal">—</strong></div><div class="result-card"><span>Front Axle Difference</span><strong id="tltFront">—</strong></div><div class="result-card"><span>Rear Axle Difference</span><strong id="tltRear">—</strong></div><div class="result-card"><span>Front Inside / Outside</span><strong id="tltFrontLoads">—</strong></div><div class="result-card"><span>Rear Inside / Outside</span><strong id="tltRearLoads">—</strong></div><div class="result-card"><span>Transfer Split</span><strong id="tltSplit">—</strong></div></div><p id="tltError" class="calculator-error" aria-live="polite"></p>`;
     document.querySelector("#weightTransferSection")?.after(section) || document.querySelector("main")?.appendChild(section);
     document.querySelector("#calculateTyreLoadTransferButton")?.addEventListener("click", () => {
         const result = calculateTyreLoadTransfer({ mass: Number.parseFloat(document.querySelector("#tltMass")?.value), cgHeight: Number.parseFloat(document.querySelector("#tltCgHeight")?.value), trackWidth: Number.parseFloat(document.querySelector("#tltTrack")?.value), lateralAccelG: Number.parseFloat(document.querySelector("#tltLatG")?.value), staticFrontPercent: Number.parseFloat(document.querySelector("#tltFrontPercent")?.value), frontRollStiffnessPercent: Number.parseFloat(document.querySelector("#tltRollPercent")?.value) });
@@ -196,4 +199,4 @@ function ensureTyreLoadTransferSection() {
     });
 }
 
-ensureTyreLoadTransferSection();
+if (typeof document !== "undefined" && typeof document.createElement === "function") ensureTyreLoadTransferSection();

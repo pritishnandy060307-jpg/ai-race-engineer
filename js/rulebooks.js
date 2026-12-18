@@ -144,6 +144,7 @@ function setMainView(view) {
   if (view === "dashboard") {
     if (cards) cards.hidden = false;
     if (sessionControls) sessionControls.hidden = false;
+    document.getElementById("phase2Dashboard")?.removeAttribute("hidden");
   }
 
   if (view === "setup") {
