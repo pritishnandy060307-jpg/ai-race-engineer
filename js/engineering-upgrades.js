@@ -99,7 +99,7 @@ function applyTelemetry(t, source = "LIVE") {
  for (const [key, value] of Object.entries(values)) {
   if (!Array.isArray(history[key])) history[key] = [];
   history[key].push(value);
-  if (history[key].length > 240) history[key].shift();
+  if (history[key].length > 50000) history[key].shift();
  }
  window.raceTelemetry = telemetry;
  updateTelemetryUI(telemetry);
@@ -237,5 +237,17 @@ document.addEventListener("DOMContentLoaded",()=>{
  document.getElementById("exportTelemetry").onclick=()=>exportJson({exportedAt:new Date().toISOString(),vehicle:raceState.vehicle,lap:raceState.lap,telemetry:{current:raceState.telemetry.current,history:raceState.telemetry.history}},"race-engineer-session.json");
  document.getElementById("clearSetups").onclick=()=>{localStorage.removeItem(STORAGE_KEY);renderSetups();show("setupComparison","Saved setups cleared.")};
  document.getElementById("telemetryWsUrl").disabled=true;document.getElementById("telemetryCsv").disabled=true;
- setInterval(()=>{if(!socket&&document.getElementById("telemetrySource")?.value==="demo"&&window.raceTelemetry)applyTelemetry(window.raceTelemetry,"DEMO SIMULATION")},500);
+ setInterval(() => {
+  if (socket || document.getElementById("telemetrySource")?.value !== "demo" || !window.raceTelemetry) return;
+  // Demo telemetry is already recorded by generateTelemetry(); update only the
+  // track/source display here so a single sample is never appended twice.
+  const telemetry = window.raceTelemetry;
+  show("telemetrySourceBadge", "DEMO SIMULATION");
+  show("trackSource", "DEMO SIMULATION");
+  const lat = telemetry.lat ?? telemetry.latitude, lon = telemetry.lon ?? telemetry.longitude;
+  const hasGps = lat !== null && lat !== undefined && lon !== null && lon !== undefined && Number.isFinite(Number(lat)) && Number.isFinite(Number(lon));
+  show("trackPosition", hasGps ? `${Number(lat).toFixed(5)}, ${Number(lon).toFixed(5)}` : "No GPS");
+  show("spatialStatus", hasGps ? "GPS LIVE" : "SIMULATED");
+  updateTrack(telemetry);
+}, 500);
 });
