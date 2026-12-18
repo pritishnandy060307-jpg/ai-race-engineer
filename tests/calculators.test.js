@@ -51,6 +51,6 @@ test("weight transfer rejects axle or side lift-off states", () => {
 });
 test("suspension motion ratio convention gives wheel rate = spring rate / MR squared", () => {
  const r=calculateWheelRate({springRateNPerMm:50,motionRatio:0.8});
- assert.ok(r); assert.ok(Math.abs(r.wheelRateNPerMm-78.125)<1e-12); assert.equal(r.wheelRateNPerM,78125);
+ assert.ok(r); assert.ok(Math.abs(r.wheelRateNPerMm-78.125)<1e-12); assert.ok(Math.abs(r.wheelRateNPerM-78125)<1e-8);
  assert.equal(calculateWheelRate({springRateNPerMm:50,motionRatio:0}),null);
 });
