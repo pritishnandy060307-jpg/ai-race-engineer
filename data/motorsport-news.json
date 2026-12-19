@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T12:03:01.431Z",
+  "lastUpdated": "2026-12-19T17:03:19.438Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "5561ac1fc6689a",
+      "title": "Rossi names his favourites for the 2027 MotoGP title",
+      "summary": "Valentino Rossi believes Aprilia duo Marco Bezzecchi and Francesco Bagnaia will be among the favourites for the 2027 MotoGP title under the new 850cc regulations, alongside new Ducati signing Pedro Acosta. In recent weeks, Rossi has mainly been in the headlines for his unflattering comments about Giacomo Agostini and the controversy they subsequently sparked. Last weekend, however, he was ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/rossi-names-his-favourites-for-the-2027-motogp-title/10883955/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoJGdl0/s6/valentino-rossi-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-19T15:26:07.000Z"
+    },
     {
       "id": "94e8284ae4a4ab",
       "title": "Autoliv achieves maximum five-star rating from FIA Road Safety Index",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-12T17:04:09.000Z"
-    },
-    {
-      "id": "d6fe8c60d8db92",
-      "title": "FIA CROWNS 2026 WORLD CHAMPIONS AT SPECTACULAR SHANGHAI AWARDS SHOW",
-      "summary": "Sport news The stars of the 2026 motor sport season have been honoured tonight, 12 December, at the spectacular FIA Awards in Shanghai, People’s Republic of China. Each of the FIA World Champions were crowned during the course of the evening, from the youngest ever FIA Formula One World Champion – Kimi Antonelli – to the karting prodigies following in his footsteps, the FIA Awards is the one night a year that brings ",
-      "link": "https://www.fia.com/news/fia-crowns-2026-world-champions-spectacular-shanghai-awards-show",
-      "image": "",
-      "source": "FIA",
-      "category": "Endurance",
-      "publishedAt": "2026-12-12T16:44:00.000Z"
     }
   ]
 }
