@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:20:30.826Z",
+  "lastUpdated": "2026-12-20T21:35:47.387Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "e0de0a0949117c",
+      "title": "New WRC team reveals 2027 challenger",
+      "summary": "New World Rally Championship team RMC Motorsport has offered a first look at its challenger that is expected to make its debut during the 2027 season. Earlier this year the experienced Spanish team, working in partnership with FIA member club Real Federacion Espanola de Automovilismo (RFEDA), announced plans to design and develop an all-new car built to the WRC’s 2027 technical ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/new-wrc-team-unveils-2027-car/10884099/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6n7b4nA0/s6/wrt-rally1-spain.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-20T18:00:08.000Z"
+    },
     {
       "id": "953fb4e949c306",
       "title": "F1 2027 pre-season testing: All dates, details and key information",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "Endurance",
       "publishedAt": "2026-12-13T12:30:03.000Z"
-    },
-    {
-      "id": "65ac7edb7353c7",
-      "title": "Reviewing all MotoGP supersubs in 2026",
-      "summary": "Stand-in riders were in high demand in MotoGP this year, with nine of the 22 full-season entrants sidelined from races due to injury or illness at some point. Four other riders withdrew mid-weekend on at least one occasion, but were not replaced, in a season featuring an unusually high number of absences. The situation became so acute that there were discussions about MotoGP making it mandatory ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/reviewing-all-motogp-supersubs-in-2026/10882558/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YWKw8exY/s6/cal-crutchlow-lcr-honda-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-13T10:00:04.000Z"
     }
   ]
 }
