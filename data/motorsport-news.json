@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T12:12:58.155Z",
+  "lastUpdated": "2026-12-20T17:20:30.826Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "953fb4e949c306",
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited testing time to get up to speed and prepare their cars as thoroughly as possible for the upcoming campaign. In this overview, we have compiled all the essential information ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-20T13:00:03.000Z"
+    },
     {
       "id": "0fc6f2ce1f36ba",
       "title": "Inside the engineering rooms of MotoGP's world champion",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-12-13T10:00:04.000Z"
-    },
-    {
-      "id": "32cb1f0db8db71",
-      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-      "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers. The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
-      "source": "Autosport",
-      "category": "Engineering",
-      "publishedAt": "2026-12-13T09:15:24.000Z"
     }
   ]
 }
