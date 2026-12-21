@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T05:38:17.401Z",
+  "lastUpdated": "2026-12-21T15:15:26.824Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,56 @@
     }
   ],
   "items": [
+    {
+      "id": "6da94788b05afc",
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 2024, first joining as group CEO. Following a restructuring at the start of 2025, Cowell took over Mike Krack's team ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-21T13:38:29.000Z"
+    },
+    {
+      "id": "68d6f821a850e0",
+      "title": "Aston Martin reveals contender for Alonso’s Dakar Rally return",
+      "summary": "Aston Martin has taken the covers off the Prodrive-built Dreadnought as it prepares to make its high-profile debut at the Dakar Rally in 2027. After sharing initial renders in November when it announced two-time Formula 1 champion Fernando Alonso will spearhead its three-car attack on Dakar, the British manufacturer has shared the full technical details of its first car built for cross-country ... Keep reading",
+      "link": "https://www.autosport.com/dakar/news/aston-martin-reveals-contender-for-fernando-alonsos-dakar-rally-return/10884205/",
+      "image": "https://cdn-1.motorsport.com/images/amp/63Qa9g42/s6/amr-dreadnought.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-21T13:00:18.000Z"
+    },
+    {
+      "id": "c0d9de89834912",
+      "title": "Skoda set for WRC top class comeback in 2027",
+      "summary": "Skoda appears set to return to the World Rally Championship’s top tier next year after Toksport WRT named two drivers to compete in the WRC1 category. As previously revealed, the Czech manufacturer has been evaluating the development of an FIA Kit to upgrade its Skoda Fabia RS Rally2 machine to Rally1 Kit car status to compete for the WRC’s ultimate prize in 2027. It appears that plan ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/skoda-set-for-wrc-top-class-comeback-in-2027/10884186/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0ZqAvVd6/s6/roberto-dapra-luca-guglielmett.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-21T12:22:44.000Z"
+    },
+    {
+      "id": "9b14e2253e5e0c",
+      "title": "Why Aprilia may live to regret letting Fernandez go",
+      "summary": "Marc Marquez’s retirement opened a door Raul Fernandez had been waiting years to walk through. Ducati’s decision to sign the Madrid-born rider for its factory team raises a question that goes beyond his ability to take on such a challenge: why did Aprilia, the manufacturer that knows Fernandez best, not put its faith in him in the way its main rival has now done? Clearly, had it not been ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/why-aprilia-may-live-to-regret-letting-fernandez-go/10884161/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0qgKAgQY/s6/raul-fernandez-trackhouse-raci-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-21T11:00:02.000Z"
+    },
+    {
+      "id": "3930deabb23581",
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton Keynes-based team entered the new era of regulations knowing it would be on the backfoot having developed deep into 2025 to support Max Verstappen’s world title battle ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-21T09:24:17.000Z"
+    },
     {
       "id": "e0de0a0949117c",
       "title": "New WRC team reveals 2027 challenger",
@@ -877,56 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-14T09:26:22.000Z"
-    },
-    {
-      "id": "3a2db3d7409337",
-      "title": "MotoGP to introduce exclusive paddock from 2027",
-      "summary": "MotoGP’s promoter has officially informed teams in the junior categories of its decision to separate the premier class paddock from next season, in a transition that will be implemented gradually. The measure is not new to the championship, having already been introduced a decade ago, although it proved short-lived at the time. While the change had been in the pipeline for several months and ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/motogp-to-introduce-exclusive-paddock-from-2027/10882688/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-14T09:00:50.000Z"
-    },
-    {
-      "id": "bc24c1b8ddf130",
-      "title": "Antonelli’s record-breaking F1 campaign in numbers",
-      "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/",
-      "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-14T08:11:25.000Z"
-    },
-    {
-      "id": "a8b15b6af67432",
-      "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
-      "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 run by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi. The deal ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-13T19:33:21.000Z"
-    },
-    {
-      "id": "8071cd8b60b703",
-      "title": "The story behind F1's world championship trophy",
-      "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions. Engraved on its surface are the names of the drivers who have shaped the championship, creating a connection between past, present and ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-13T16:00:03.000Z"
-    },
-    {
-      "id": "d7fa787333672c",
-      "title": "The key details of the Aston Martin Valkyrie evo update for 2027",
-      "summary": "Aston Martin is set to introduce the first major upgrade to its Valkyrie Le Mans Hypercar in 2027, incorporating a host of developments ahead of its third season in both the World Endurance Championship and the IMSA SportsCar Championship. While the V12-powered challenger showed strong potential throughout 2026, it fell short of scoring a podium in either series, managing a best result of ... Keep reading",
-      "link": "https://www.autosport.com/wec/news/the-key-details-of-the-aston-martin-valkyrie-evo-update-for-2027/10882563/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zpq32/s6/aston-martin-valkyrie-silverst.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-13T12:30:03.000Z"
     }
   ]
 }
