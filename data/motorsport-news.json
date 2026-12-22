@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T13:58:25.312Z",
+  "lastUpdated": "2026-12-22T23:04:34.591Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "e8b737802cb67b",
+      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+      "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual blue hue as it takes on the Gucci branding, with a gold, green, and red concoction anticipated for the A527 chassis. Fittingly, the new scheme will be unveiled in Milan, a day ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
+      "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-22T15:18:48.000Z"
+    },
     {
       "id": "b10a351e2dd534",
       "title": "Top five roles on Motorsport Jobs this week",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "General Motorsport",
       "publishedAt": "2026-12-15T11:34:07.000Z"
-    },
-    {
-      "id": "8f9c3a77b994ac",
-      "title": "Lorenzo: Rossi 'damaging his reputation' by fixating over MotoGP 2015 title battle",
-      "summary": "Jorge Lorenzo says it is clear beyond doubt that he won the 2015 MotoGP title on merit, criticising Valentino Rossi for 'belittling' his achievements. Last week, an interview with Rossi on a popular Italian podcast went viral after he was asked about Marc Marquez's 10th world title celebrations and the involvement of Giacomo Agostini. Once again, the Italian revisited the events of 2015, when ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/lorenzo-rossi-damaging-his-reputation-by-fixating-over-2015-motogp-title-battle/10882899/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/jarvis-erinnert-sich-an-rossi--3.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-15T09:26:48.000Z"
     }
   ]
 }
