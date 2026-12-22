@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T00:33:53.879Z",
+  "lastUpdated": "2026-12-22T13:58:25.312Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,36 @@
     }
   ],
   "items": [
+    {
+      "id": "b10a351e2dd534",
+      "title": "Top five roles on Motorsport Jobs this week",
+      "summary": "1. Pirelli Motorsport - Graduate Trainee Motorsport Trackside Engineer - Didcot Pirelli Motorsport has an opportunity for a Graduate Trainee Motorsport Trackside Engineer. You will get the chance to analyse and interpret race and tyre performance data or Pirelli and allocated motorsport teams, identifying opportunities for continuous improvement and prepare clear, accurate and factual ... Keep reading",
+      "link": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10884388/10884388/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-22T12:02:31.000Z"
+    },
+    {
+      "id": "9d46aa9abb953d",
+      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
+      "summary": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been mentioned, although he is believed to have turned down the opportunity, as he has reportedly done in the past. Andrea Stella, meanwhile, appears to be out of reach given his long-term ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-22T11:48:45.000Z"
+    },
+    {
+      "id": "6df6b145dfa065",
+      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+      "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the limit. In fact, before that problem even really presented itself Piastri had already been on the back foot by missing the first two grand prix starts. Piastri crashed ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-22T09:25:53.000Z"
+    },
     {
       "id": "6da94788b05afc",
       "title": "Cowell leaves Aston Martin as former Honda engineer joins",
@@ -897,36 +927,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-12-15T09:26:48.000Z"
-    },
-    {
-      "id": "966392fead65e0",
-      "title": "Honda reveals expanded Super Formula roster for 2027",
-      "summary": "Honda has revealed its driver line-ups for the 2027 Super Formula season, confirming that Kakunoshin Ohta will defend his title as well as an expansion to 11 cars. Ohta will continue for a fifth successive season at the Dandelion Racing squad alongside Tadasuke Makino as he aims for back-to-back crowns in Japan's top single-seater championship. The IndyCar hopeful, who is aiming for a ... Keep reading",
-      "link": "https://www.autosport.com/super-formula/news/honda-reveals-expanded-super-formula-roster-for-2027/10882890/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0R7BBwM2/s6/kakunoshin-ohta-docomo-team-da-2.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-15T08:31:16.000Z"
-    },
-    {
-      "id": "ab44e3347f8cad",
-      "title": "Ducati selects Fernandez to replace retired Marquez",
-      "summary": "Raul Fernandez will join Ducati to replace the retired Marc Marquez after the Italian manufacturer and Trackhouse reached an agreement to release the Spaniard from his MotoGP contract. Fernandez had committed to the American outfit until the end of 2028 in an agreement announced on 5 August, but will now join Ducati on a two-year deal. According to several sources consulted by Autosport, the ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757/",
-      "image": "https://cdn-1.motorsport.com/images/amp/24QeLoNY/s6/marc-marquez-ducati-team-raul-.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-14T15:00:02.000Z"
-    },
-    {
-      "id": "137b0d77668230",
-      "title": "Vasseur resigns as Ferrari F1 team principal",
-      "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto Vigna will assume his duties on an interim basis, as it assesses candidates ahead of the 2027 season. Vasseur joined ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-14T09:26:22.000Z"
     }
   ]
 }
