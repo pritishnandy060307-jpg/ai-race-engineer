@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T13:46:06.266Z",
+  "lastUpdated": "2026-12-23T22:55:00.777Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,26 @@
     }
   ],
   "items": [
+    {
+      "id": "aa4e53bfa6df26",
+      "title": "Toyota: Move to single Hypercar platform won’t solve all WEC’s problems",
+      "summary": "Toyota says the move to a unified Hypercar platform in 2030 will not be a magic bullet for the World Endurance Championship, insisting that there are other issues that the rulemakers should also address. The WEC will adopt a single set of technical Hypercar regulations from the start of the next decade, marking a major departure from the current convergence era that allows cars built to LMDh ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/toyota-says-move-to-single-hypercar-platform-wont-solve-all-wecs-problems/10884600/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5PXo1Y/s6/race-start-2.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-23T16:30:01.000Z"
+    },
+    {
+      "id": "b4a7c00e9bda31",
+      "title": "Trackhouse signs Moto2 champion Gonzalez to complete 2027 MotoGP grid",
+      "summary": "Trackhouse has signed Manuel Gonzales to replace the Ducati-bound Raul Fernandez in its 2027 MotoGP line-up. Gonzalez had looked set to miss out on a promotion to MotoGP for a second year running, despite beating Pramac signing Izan Guevara to the 2026 Moto2 title. But Marc Marquez’s surprise decision to retire from MotoGP at last month’s Valencia Grand Prix caused a domino effect ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/trackhouse-signs-moto2-champion-manu-gonzalez-to-complete-2027-motogp-grid/10884644/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0rVP4mP0/s6/86880f90a4772a9754cfc76f93e73f.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-23T15:30:25.000Z"
+    },
     {
       "id": "ab5c793aa4d908",
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
@@ -907,26 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-15T14:13:12.000Z"
-    },
-    {
-      "id": "56a8897096d57c",
-      "title": "Lancia to end 34-year hiatus from WRC's top class in 2027",
-      "summary": "Lancia will graduate to the World Rally Championship’s top tier next year following confirmation of a plan to field two Rally1 Kit cars in 2027. The famous Italian brand, that has won a record 10 manufacturers' crowns, has opted to upgrade its Ypsilon Rally2 HF Integrale to 2027 Rally1 specification through the development of an FIA Rally1 update kit. As the WRC ushers in new technical ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/lancia-steps-up-to-wrc-top-class-in-2027/10882963/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6l9JQzk0/s6/miki-biasion-tiziano-siviero-l-2.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-15T13:04:45.000Z"
-    },
-    {
-      "id": "16d181e72fe37b",
-      "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
-      "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-15T12:01:34.000Z"
     }
   ]
 }
