@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T13:50:56.457Z",
+  "lastUpdated": "2026-12-24T22:52:36.762Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,26 @@
     }
   ],
   "items": [
+    {
+      "id": "de062124a87aef",
+      "title": "“All MotoGP teams agree on introducing a transfer window\" - Carlos Ezpeleta",
+      "summary": "The rider market for the 2027 MotoGP season was arguably the earliest to get under way and also the latest to close. Fabio Quartararo, Jorge Martin and Pedro Acosta committed to Honda, Yamaha and Ducati respectively before the season had even begun, while Manuel Gonzalez and Trackhouse waited until 23 December to announce their agreement, a move prompted by the domino effect of Marc Marquez’s ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6AlvlZwY/s6/carlos-ezpeleta-ceo-de-dorna-s-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-24T15:00:02.000Z"
+    },
+    {
+      "id": "8f3382a7cb5cb6",
+      "title": "How to go from WRC fan to Rally1 driver in five years",
+      "summary": "If you told avid World Rally Championship fan Romet Jurgenson five years ago that he would swap watching on the sidelines and directly compete against his compatriot and rallying hero Ott Tanak, he simply wouldn’t have believed you. But life is funny like that; a lot of the time it's unpredictable. But Jurgenson’s incredible story is proof that you should never give up on dreams. Next ... Keep reading",
+      "link": "https://www.autosport.com/wrc/news/how-to-go-from-wrc-fan-to-rally1-driver-in-five-years/10884811/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25d3DpQ0/s6/romet-jurgenson-siim-oja-m-spo.jpg",
+      "source": "Autosport",
+      "category": "Rally",
+      "publishedAt": "2026-12-24T13:59:39.000Z"
+    },
     {
       "id": "aa4e53bfa6df26",
       "title": "Toyota: Move to single Hypercar platform won’t solve all WEC’s problems",
@@ -907,26 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-15T16:42:19.000Z"
-    },
-    {
-      "id": "c5981a7d24b604",
-      "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
-      "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo from 11-28 February, with a handful of display cars from the team's history, including a showcar with the 2027 livery. The ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-15T15:36:15.000Z"
-    },
-    {
-      "id": "426d0631323055",
-      "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
-      "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world champion after a dominant 2026 by taking the crown with four rounds remaining, while third-placed Russell finished 148 points behind. Mercedes mastering the regulation ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-15T14:13:12.000Z"
     }
   ]
 }
