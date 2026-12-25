@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:43:56.536Z",
+  "lastUpdated": "2026-12-25T22:52:53.084Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "0e8b52a395b891",
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third places in Las Vegas and Qatar preceded a second in Abu Dhabi - a race which could have resulted in victory, had the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-25T15:30:05.000Z"
+    },
     {
       "id": "6320bd1845f7c5",
       "title": "The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-16T10:09:26.000Z"
-    },
-    {
-      "id": "a7f081036f35a6",
-      "title": "Cadillac F1 overhaul continues as Hynes and Symonds leave",
-      "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, joined Cadillac full-time ahead of its 2026 debut campaign as chief racing officer. But as first reported by Racer and ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-16T08:13:10.000Z"
     }
   ]
 }
