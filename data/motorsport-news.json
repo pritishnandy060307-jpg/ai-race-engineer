@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T05:51:02.463Z",
+  "lastUpdated": "2026-12-26T12:59:46.772Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "5805a0b14335f2",
+      "title": "Honda details the reasons behind its struggles in F1 2026",
+      "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total of 23 retirements in 2026, a retirement rate of no less than 50%. In an exclusive end-of-year interview with Autosport, Honda went into greater detail about the underlying ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-26T09:35:49.000Z"
+    },
     {
       "id": "0e8b52a395b891",
       "title": "Oscar Piastri: First time in my career I had to adapt so much",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-16T11:15:09.000Z"
-    },
-    {
-      "id": "abe138c283ce5d",
-      "title": "Top five roles on Motorsport Jobs this week",
-      "summary": "1. Williams F1 Team - Content Editor - Grove The Williams F1 Team is recruiting a Content Editor. You will be delivering edits across short-form social content, long-form features, YouTube content and integrated brand campaigns, owning some projects from initial creative concept through to final delivery. The ideal candidate will have at least four years of industry experience delivering ... Keep reading",
-      "link": "https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10883151/10883151/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBenXdB2/s6/motorsport-jobs-of-the-week.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-16T10:09:26.000Z"
     }
   ]
 }
