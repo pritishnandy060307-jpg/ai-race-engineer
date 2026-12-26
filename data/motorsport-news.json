@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:59:46.772Z",
+  "lastUpdated": "2026-12-26T21:48:38.339Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,36 @@
     }
   ],
   "items": [
+    {
+      "id": "725771dc42bb3d",
+      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+      "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth. Just to get two cars to the grid for the Melbourne opener required the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-26T15:00:02.000Z"
+    },
+    {
+      "id": "55193019cce6e5",
+      "title": "The evolution of MotoGP’s 1000cc bikes between 2012 and 2026",
+      "summary": "MotoGP has changed so much over the last 15 years that it’s easy to forget that the core technical regulations governing the championship have remained largely stable. It was in 2012 that MotoGP introduced the 1000cc formula, with the new generation of bikes immediately proving quicker than the much-maligned 800cc prototypes they replaced. Continuous development brought further ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/the-evolution-of-motogps-1000cc-bikes-between-2012-and-2026/10885037/",
+      "image": "https://cdn-1.motorsport.com/images/amp/68yNz9x0/s6/british-grand-prix-silverstone-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-26T14:00:02.000Z"
+    },
+    {
+      "id": "18133025893a59",
+      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+      "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as Red Bull’s Renault engine lacked power and, early on, reliability. Ricciardo’s team-mate, reigning ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-26T13:00:03.000Z"
+    },
     {
       "id": "5805a0b14335f2",
       "title": "Honda details the reasons behind its struggles in F1 2026",
@@ -897,36 +927,6 @@
       "source": "Autosport",
       "category": "MotoGP",
       "publishedAt": "2026-12-16T14:00:04.000Z"
-    },
-    {
-      "id": "7144c9ec3d2eec",
-      "title": "M-Sport explains its plan for Virves in WRC",
-      "summary": "M-Sport-Ford has explained the reasons why new signing Robert Virves will contest 10 of the 15 World Rally Championship rounds in 2027. The Ford squad has signed a two-year deal with the highly-rated reigning WRC2 champion, who will be part of a five-driver Ford Fiesta Rally1 Kit car line-up for next year’s new look WRC, featuring new technical regulations. Read ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/m-sport-explains-its-plan-for-virves-in-wrc/10883224/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6AlvMXGY/s6/robert-virves.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-16T13:37:38.000Z"
-    },
-    {
-      "id": "9b73aa0c8af8c4",
-      "title": "M-Sport Ford bolsters driver line-up for WRC 2027",
-      "summary": "Reigning WRC2 champion Robert Virves will join M-Sport Ford as part of a five-driver line-up for the 2027 World Rally Championship. The British squad, which will morph into the factory Ford Racing outfit from 2028, will field up to five of its newly homologated Ford Fiesta Rally1 Kit cars as the WRC ushers in new technical regulations for 2027. Highly-rated Virves will graduate to the top ... Keep reading",
-      "link": "https://www.autosport.com/wrc/news/m-sport-ford-bolsters-driver-line-up-for-wrc-2027/10883211/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVjNgnY/s6/josh-mcerlean-m-sport.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-16T13:04:47.000Z"
-    },
-    {
-      "id": "e0892c3093e988",
-      "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
-      "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row at Lusail, and the new world champion pushed his team-mate hard until Wolff intervened – as early as lap four – to secure the 1-2, though Russell did end up second ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GdwQvVY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-16T11:15:09.000Z"
     }
   ]
 }
