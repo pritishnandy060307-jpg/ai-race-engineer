@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T05:42:40.275Z",
+  "lastUpdated": "2026-12-27T13:14:23.490Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,26 @@
     }
   ],
   "items": [
+    {
+      "id": "44302b719040ef",
+      "title": "Verstappen seriously considered F1 retirement in 2026",
+      "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams. The Dutchman had been linked with McLaren – something that was blown rather out of proportion in some quarters – but particularly during the opening months of 2026, he questioned whether his future should lie in the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/",
+      "image": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-27T11:34:37.000Z"
+    },
+    {
+      "id": "bfa4731ecbbb6d",
+      "title": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
+      "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become more artificial due to the increased focus on electrical power and the fact that the 2026 cars are fundamentally ‘energy starved’. Secondly, there were concerns about one ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5PwE7Y/s6/charles-leclerc-ferrari-lewis--3.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-27T09:54:44.000Z"
+    },
     {
       "id": "725771dc42bb3d",
       "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
@@ -907,26 +927,6 @@
       "source": "Autosport",
       "category": "General Motorsport",
       "publishedAt": "2026-12-16T15:25:58.000Z"
-    },
-    {
-      "id": "2099f7fd91ee68",
-      "title": "MOMENTOUS DEAL SECURES LONG-TERM FUTURE FOR FIA RALLY-RAID WORLD CHAMPIONSHIP",
-      "summary": "Sport news The Fédération Internationale de l'Automobile (FIA), the global governing body for motor sport and the federation for mobility organisations worldwide, has reached a landmark agreement with Amaury Sport Organisation (A.S.O.), cementing a strong and successful future for the FIA Rally-Raid World Championship. The deal, which marks a five-year renewal of the existing promoter agreement, builds on the strong ",
-      "link": "https://www.fia.com/news/momentous-deal-secures-long-term-future-fia-rally-raid-world-championship",
-      "image": "",
-      "source": "FIA",
-      "category": "Endurance",
-      "publishedAt": "2026-12-16T15:18:00.000Z"
-    },
-    {
-      "id": "2950cf03840ef4",
-      "title": "What Steiner learned from his first season as a MotoGP team boss",
-      "summary": "After becoming a household name during his time in Formula 1 thanks to the popularity of the Netflix series Drive to Survive, Guenther Steiner has adopted a much lower profile in his new job in MotoGP. The Italian officially took over the reins of Tech3 at the start of 2026, five months after a consortium he led bought KTM’s satellite team from its founder Herve Poncharal. Having never ... Keep reading",
-      "link": "https://www.autosport.com/motogp/news/what-steiner-learned-from-his-first-season-as-a-motogp-team-boss/10883197/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YE9EwWwY/s6/guenther-steiner-2.jpg",
-      "source": "Autosport",
-      "category": "MotoGP",
-      "publishedAt": "2026-12-16T14:00:04.000Z"
     }
   ]
 }
