@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T13:14:23.490Z",
+  "lastUpdated": "2026-12-27T22:15:14.619Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "e9976a1e0daaa8",
+      "title": "Aston Martin warns against a budget cap in WEC",
+      "summary": "Aston Martin is unsure whether it would be practical to implement a budget cap in the World Endurance Championship, as discussions about the 2030 Hypercar regulations continue. Formula 1 set an example for other motorsport championships by introducing a cost cap in 2021, putting strict restrictions on how much money teams can spend in a given season. The measure has played a key role in ... Keep reading",
+      "link": "https://www.autosport.com/wec/news/aston-martin-warns-against-wec-budget-cap/10885140/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEo7DLY/s6/007-aston-martin-thor-team-ast-2.jpg",
+      "source": "Autosport",
+      "category": "Endurance",
+      "publishedAt": "2026-12-27T16:00:03.000Z"
+    },
     {
       "id": "44302b719040ef",
       "title": "Verstappen seriously considered F1 retirement in 2026",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-16T16:49:01.000Z"
-    },
-    {
-      "id": "6a78476fda6282",
-      "title": "F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up",
-      "summary": "Dale Coyne Racing has completed its 2027 driver line-up by signing Formula 2 champion Alex Dunne to drive the #18 Kingspan Honda entry for the full IndyCar season. The move brings Dunne to North American open-wheel racing after his 2026 title run and makes him the first Irish driver in the series since Adam Carroll in 2010. Dunne advances to IndyCar following a steady climb up the European ... Keep reading",
-      "link": "https://www.autosport.com/indycar/news/f2-champion-dunne-joins-dale-coyne-2027-indycar-line-up/10883272/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YpbAJ1W0/s6/alex-dunne-rodin-motorsport.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-16T15:25:58.000Z"
     }
   ]
 }
