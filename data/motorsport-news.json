@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T06:27:58.158Z",
+  "lastUpdated": "2026-12-28T22:26:30.498Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,26 @@
     }
   ],
   "items": [
+    {
+      "id": "ddfdfbdd276487",
+      "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
+      "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic. Sergio Perez won five grands prix with Red Bull but was dropped at the end of 2024 after a season wrestling with the recalcitrant RB20 yielded just one GP podium finish ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/",
+      "image": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-28T15:00:03.000Z"
+    },
+    {
+      "id": "6c149df6ef9459",
+      "title": "The factors behind Red Bull's slow start to F1 2026",
+      "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this year. It’s because Red Bull suffered a slow start to the 2026 regulation switch with no podiums across the opening four rounds, while Verstappen sat as low as sixth for much of the year amid Mercedes ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-28T09:14:06.000Z"
+    },
     {
       "id": "e9976a1e0daaa8",
       "title": "Aston Martin warns against a budget cap in WEC",
@@ -907,26 +927,6 @@
       "source": "Autosport",
       "category": "Formula 1",
       "publishedAt": "2026-12-16T17:03:19.000Z"
-    },
-    {
-      "id": "0f472a904c4637",
-      "title": "Ferrari reveals name and launch date for 2027 F1 car",
-      "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Autosport, at the Scuderia's headquarters in Maranello. F1 is holding its second mass ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-16T17:00:02.000Z"
-    },
-    {
-      "id": "41c5981e8c3189",
-      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-      "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September. Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-16T16:49:01.000Z"
     }
   ]
 }
