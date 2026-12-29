@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T07:03:47.707Z",
+  "lastUpdated": "2026-12-29T19:56:54.509Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,46 @@
     }
   ],
   "items": [
+    {
+      "id": "943231c3d71b52",
+      "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+      "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on the Strip as a Tour de France stage, with the Grand Prix producing an all-time record of 352 overtakes. The combination of the slipstream and overtake mode proved ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-29T15:34:20.000Z"
+    },
+    {
+      "id": "1ae5307ba30c06",
+      "title": "Marquez ready to help MotoGP take better care of riders: \"If they need my advice, I will try to help\"",
+      "summary": "Marc Marquez says the increasingly intense schedule was not a major factor in his decision to retire from the sport - but repeated his warning that it would shorten careers for others. A growing injury toll and cases of illness have made the demands placed on riders a talking point since the summer break. During this time, Marquez led calls for promotional appearances to be kept in check ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/marc-marquez-ready-to-help-motogp-take-better-care-of-riders-if-they-need-my-advice-i-will-try-to-h/10885445/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2eZxe1lY/s6/carmelo-ezpeleta-the-ceo-of-mo.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2026-12-29T13:45:22.000Z"
+    },
+    {
+      "id": "02a589f4d81561",
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and Patrick Head built from humble beginnings became one of the most successful outfits in F1. Williams collected nine ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-29T11:55:55.000Z"
+    },
+    {
+      "id": "7888e53b84d181",
+      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+      "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031. Following the conclusion of the 2026 Formula 1 season, Red Bull has announced ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-29T08:56:45.000Z"
+    },
     {
       "id": "ddfdfbdd276487",
       "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
@@ -887,46 +927,6 @@
       "source": "Autosport",
       "category": "Formula E",
       "publishedAt": "2026-12-17T08:15:18.000Z"
-    },
-    {
-      "id": "272f0099e63023",
-      "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
-      "summary": "Hamlin was the regular season champion, and scored more points than any other driver during this season. Unfortunately, misfortune once again found him during the 10-race Chase for the championship, but he still ended the year third in the final standings with four wins. Three of those came in rapid succession in June, eclipsing Kyle Busch for ninth on the all-time wins list. Hamlin also ended ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0kZX4JD6/s6/top-50-2026-dotcom8.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-17T08:15:00.000Z"
-    },
-    {
-      "id": "cd1084920cec86",
-      "title": "Autosport Top 50 of 2026: #7 Elfyn Evans",
-      "summary": "After finishing runner-up on five occasions, the stars aligned for Evans in 2026 as his impressive speed, meticulous preparation and metronomic consistency were rewarded with a maiden World Rally Championship title. The Toyota driver, co-driven by Scott Martin, managed to overcome the disadvantage of starting first on the road for the majority of the year to deny team-mate Oliver Solberg in ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-7-elfyn-evans/10883293/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GdKkEQY/s6/top-50-2026-dotcom7.jpg",
-      "source": "Autosport",
-      "category": "Rally",
-      "publishedAt": "2026-12-17T08:14:44.000Z"
-    },
-    {
-      "id": "1ce0d5c960c7c5",
-      "title": "Autosport Top 50 of 2026: #6 Kyle Larson",
-      "summary": "Larson became a three-time champion after a remarkable turnaround for the Hendrick Motorsports team. He entered the Chase as the number seven seed, and faced a winless streak that eclipsed 50 races before it finally ended. During those final 10 races, Larson won three times, including a remarkable 11th-to-first drive on the final lap of the Talladega contest. He was able to clinch the title by ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-6-kyle-larson/10883296/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YK15k9B0/s6/top-50-2026-dotcom6.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-17T08:14:29.000Z"
-    },
-    {
-      "id": "782895d64db8cd",
-      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
-      "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session. A new team principal will be named, but the impression is that Vigna, who ... Keep reading",
-      "link": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/",
-      "image": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
-      "source": "Autosport",
-      "category": "Formula 1",
-      "publishedAt": "2026-12-16T17:03:19.000Z"
     }
   ]
 }
