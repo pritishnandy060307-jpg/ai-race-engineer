@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T06:22:19.666Z",
+  "lastUpdated": "2026-12-30T19:29:55.279Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "a51d474f1e49c7",
+      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example. The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2026-12-30T09:13:33.000Z"
+    },
     {
       "id": "943231c3d71b52",
       "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "General Motorsport",
       "publishedAt": "2026-12-17T08:15:33.000Z"
-    },
-    {
-      "id": "1fcec1e7b52804",
-      "title": "Autosport Top 50 of 2026: #9 Pascal Wehrlein",
-      "summary": "Wehrlein clinched the Formula E title in controversial circumstances by clattering into Jake Dennis in the London finale late on, after winning the previous day’s race with help from Porsche team-mate Nico Muller. But during the season he still showed why he is Formula E’s best, having taken the most victories (three) and poles (four) to claim the crown despite six non-scores. Some of those ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-9-pascal-wehrlein/10883290/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2eZx4J3Y/s6/top-50-2026-dotcom9.jpg",
-      "source": "Autosport",
-      "category": "Formula E",
-      "publishedAt": "2026-12-17T08:15:18.000Z"
     }
   ]
 }
