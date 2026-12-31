@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T06:18:33.814Z",
+  "lastUpdated": "2026-12-31T19:49:45.222Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,26 @@
     }
   ],
   "items": [
+    {
+      "id": "84f0c0a7099ce7",
+      "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+      "summary": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of Indianapolis, as well as ramping up to design and build its own power units in Charlotte, North Carolina. At the ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YXyp3RR6/s6/sergio-perez-cadillac-racing-2.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-31T16:30:04.000Z"
+    },
+    {
+      "id": "4d4a244ecc4035",
+      "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+      "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the internal combustion engine was assessed rather than the entire power unit. Toto Wolff subsequently acknowledged that ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/",
+      "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2026-12-31T12:00:03.000Z"
+    },
     {
       "id": "a51d474f1e49c7",
       "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
@@ -907,26 +927,6 @@
       "source": "Autosport",
       "category": "Endurance",
       "publishedAt": "2026-12-17T08:16:18.000Z"
-    },
-    {
-      "id": "091d18cf67dc83",
-      "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
-      "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrunners and the midfield, Lawson was consistently excellent through the season – to the point where he successfully forced Racing Bulls to reconsider putting Nikola ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/",
-      "image": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-17T08:15:52.000Z"
-    },
-    {
-      "id": "b3fbb82900e71d",
-      "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
-      "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but returned to form after adopting Carbone Industrie components. He remains a spectacular driver who gives it his all during qualifying and races. Some aspects of his ability to play ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/",
-      "image": "https://cdn-1.motorsport.com/images/amp/2wlK48WY/s6/top-50-2026-dotcom10.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-17T08:15:33.000Z"
     }
   ]
 }
