@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T06:51:45.180Z",
+  "lastUpdated": "2027-01-01T19:50:54.373Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,36 @@
     }
   ],
   "items": [
+    {
+      "id": "b78327b712d060",
+      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+      "summary": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter with the updated regulations. The dominance of battery charge in the early rounds of 2026 prompted the FIA to make a series of tweaks, ultimately in three stages: emergency changes ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+      "source": "Autosport",
+      "category": "Engineering",
+      "publishedAt": "2027-01-01T16:59:22.000Z"
+    },
+    {
+      "id": "851667bc7d5b31",
+      "title": "Farewell to the great Marc Marquez",
+      "summary": "The composure with which Ducati absorbed the blow of Marquez’s sudden retirement was almost as striking as the manner of the announcement itself. A week after clinching his eighth MotoGP title in Portimao, the champion brought the curtain down on a legendary career in Valencia with a series of handwritten signs held up to the camera, just minutes before heading out on track for Friday’s free ... Keep reading",
+      "link": "https://www.autosport.com/motogp/news/farewell-to-the-great-marc-marquez/10885844/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YBVjgVMY/s6/marc-marquez-ducati-team-2.jpg",
+      "source": "Autosport",
+      "category": "MotoGP",
+      "publishedAt": "2027-01-01T12:01:59.000Z"
+    },
+    {
+      "id": "1229a4e421cdb5",
+      "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+      "summary": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Autosport – the eventual outcome proved to be considerably more positive, including for F1 as a whole. Ahead of his final home race at Zandvoort, Verstappen announced a contract extension with Red Bull ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/",
+      "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2027-01-01T09:12:13.000Z"
+    },
     {
       "id": "84f0c0a7099ce7",
       "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
@@ -897,36 +927,6 @@
       "source": "Autosport",
       "category": "General Motorsport",
       "publishedAt": "2026-12-17T08:17:00.000Z"
-    },
-    {
-      "id": "316da2a8136eb0",
-      "title": "Autosport Top 50 of 2026: #14 Mitch Evans",
-      "summary": "Evans almost enjoyed a fairytale finish to his 10-season stint with Jaguar by finally claiming the maiden title that has eluded Formula E’s race wins record holder. But an untimely virtual safety car in the London finale’s opening contest left him off the podium and with too much ground to make up in race two ahead of his Opel move for Gen4. But it was still a great campaign from the Kiwi ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-14-mitch-evans/10883278/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6O7zvVX6/s6/top-50-2026-dotcom14.jpg",
-      "source": "Autosport",
-      "category": "Formula E",
-      "publishedAt": "2026-12-17T08:16:47.000Z"
-    },
-    {
-      "id": "b231b4960f43f2",
-      "title": "Autosport Top 50 of 2026: #13 George Russell",
-      "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With a ruleset that appeared not to suit his style, Russell was sometimes able to pull something out of the bag on ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-17T08:16:35.000Z"
-    },
-    {
-      "id": "42c9ba5a5e77e6",
-      "title": "Autosport Top 50 of 2026: #12 Jack Aitken",
-      "summary": "An amazing 2026 for Aitken could have been even better but for the failure of a five-quid part. The Cadillac driver claimed the IMSA GTP title with Action Express Racing and might have won Le Mans, too, had not the power steering on his Jota Caddy failed. Probably his best race came with a majestic performance on the streets to Detroit, the first of his two IMSA wins: his run to the title owed as ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-12-jack-aitken/10883282/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6x7L4BrY/s6/top-50-2026-dotcom12.jpg",
-      "source": "Autosport",
-      "category": "Endurance",
-      "publishedAt": "2026-12-17T08:16:18.000Z"
     }
   ]
 }
