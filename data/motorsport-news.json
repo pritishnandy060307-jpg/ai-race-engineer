@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T06:08:52.510Z",
+  "lastUpdated": "2027-01-02T13:41:13.914Z",
   "feeds": [
     {
       "name": "Formula 1",
@@ -28,6 +28,16 @@
     }
   ],
   "items": [
+    {
+      "id": "bca874b52b001d",
+      "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+      "summary": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced its first F1 car for 2026 and, while performance was always expected to be somewhere near the rear of the field given its status as an all-new entity, reliability ... Keep reading",
+      "link": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/",
+      "image": "https://cdn-1.motorsport.com/images/amp/YP74kwX2/s6/valtteri-bottas-cadillac-racin-2.jpg",
+      "source": "Autosport",
+      "category": "Formula 1",
+      "publishedAt": "2027-01-02T11:00:11.000Z"
+    },
     {
       "id": "b78327b712d060",
       "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
@@ -917,16 +927,6 @@
       "source": "Autosport",
       "category": "Endurance",
       "publishedAt": "2026-12-17T08:17:14.000Z"
-    },
-    {
-      "id": "752020fdaae981",
-      "title": "Autosport Top 50 of 2026: #15 Kakunoshin Ohta",
-      "summary": "Four wins and four other podiums from 12 Super Formula races, and both of those figures could have been higher with more luck. Nobody – not consistently, anyway – could lay a glove on a new, improved Ohta, who delivered Honda-aligned Dandelion Racing its first drivers’ title since 2020. His return to Super GT with the works-branded HRC ARTA squad was not the success he hoped, but he was ... Keep reading",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-15-kakunoshin-ohta/10883266/",
-      "image": "https://cdn-1.motorsport.com/images/amp/6VyKk3wY/s6/top-50-2026-dotcom15.jpg",
-      "source": "Autosport",
-      "category": "General Motorsport",
-      "publishedAt": "2026-12-17T08:17:00.000Z"
     }
   ]
 }
